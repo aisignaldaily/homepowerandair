@@ -36,7 +36,7 @@ description: Estimate how many hours a power station or home battery will run yo
 <script>
 (function(){
 var DB={{products_json}};var $=function(i){return document.getElementById(i)};
-var s=$("rt-model");DB.products.slice().sort(function(a,b){return a.wh-b.wh}).forEach(function(p){var o=document.createElement("option");o.value=p.wh;o.textContent=p.brand+" "+p.model+": "+p.wh.toLocaleString()+" Wh";s.appendChild(o)});
+var s=$("rt-model");DB.products.filter(function(p){return p.wh}).sort(function(a,b){return a.wh-b.wh}).forEach(function(p){var o=document.createElement("option");o.value=p.wh;o.textContent=p.brand+" "+p.model+": "+p.wh.toLocaleString()+" Wh";s.appendChild(o)});
 var c=document.createElement("option");c.value="custom";c.textContent="Enter my own";s.appendChild(c);
 var first=DB.products.filter(function(p){return p.id==="ecoflow-delta-3-plus"})[0];if(first){s.value=first.wh}
 function v(i){return parseFloat($(i).value)||0}

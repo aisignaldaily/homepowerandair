@@ -25,4 +25,6 @@ Method: owner complaints that recur across several brands, from owner forums (DI
 - What we do: guides "Pre-charged DIY mini split: can you really install it yourself?" and "MRCOOL DIY vs Pioneer vs Senville" with a warranty-rules column and line-set length column; always note the dedicated circuit and local code.
 
 ## Topic log (chosen / runner-up)
+- 2026-12-11 published: "What size power station do I need to run a refrigerator?" (seeds "what size power station to run a refrigerator" and "power station to run refrigerator" appear on both Google and Bing autocomplete).
+- Runner-ups: "power station to run refrigerator and freezer" (Google), "best power station for camping fridge" / "power station to run 12v fridge" (both engines), "how much power to run a refrigerator" (Bing).
 - (daily task appends here)

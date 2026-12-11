@@ -1,0 +1,67 @@
+---
+title: What Size Power Station Do I Need? Size Calculator | Home Power and Air
+description: Pick the appliances you want to run in an outage and get running watts, surge watts and watt-hours per day, plus the power stations that can handle them.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Power station size</p>
+<h1>What size power station do I need?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Add the things you want to keep running. The calculator adds up running watts, the biggest motor start-up surge and the watt-hours you use per day, then shows which power stations in our database can carry the load. Wattages are typical figures; the label on your own appliance is more accurate.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div id="ps-rows"></div>
+<div class="calc-out" aria-live="polite">
+<div><b id="ps-run">–</b><span>running watts (all on at once)</span></div>
+<div><b id="ps-surge">–</b><span>peak watts while the largest motor starts</span></div>
+<div><b id="ps-wh">–</b><span>watt-hours per day</span></div>
+<div><b id="ps-cap">–</b><span>battery size for one day (at 85% usable)</span></div>
+</div>
+<p class="calc-note" id="ps-note"></p>
+</div>
+<h2>Power stations that fit this load</h2>
+<p>From our product database (prices and specs checked on the date shown). A model is listed when its continuous AC output covers your running watts and its surge rating (or continuous output, when no surge is published) covers the start-up peak.</p>
+<div class="table-wrap"><table id="ps-table"><thead><tr><th>Model</th><th>Battery (Wh)</th><th>AC output / surge (W)</th><th>Hours at your load</th><th>Price checked</th></tr></thead><tbody></tbody></table></div>
+<h2>How the calculator works</h2>
+<ul>
+<li><strong>Running watts:</strong> the sum of every device's running watts × quantity. Your power station's continuous AC output must be at least this.</li>
+<li><strong>Peak watts:</strong> running watts plus the extra start-up surge of the single largest motor (fridge, freezer, pump, air conditioner). Motors rarely start at the exact same moment, so only the largest is added.</li>
+<li><strong>Watt-hours per day:</strong> running watts × hours per day for each device. Fridges and freezers cycle on and off, so their default is 8 hours of running a day; change it if you know better.</li>
+<li><strong>Usable capacity:</strong> we assume about 85% of the rated battery is usable after inverter and conversion losses. That is an estimate, not a brand figure.</li>
+</ul>
+<p>Typical wattages come from <a href="https://powerequipment.honda.com/generators/generator-wattage-estimation-guide">Honda's wattage estimation guide</a> (Energy Star fridge, sump pump, window AC, microwave) and <a href="https://dam.generac.com/ImConvServlet/imconv/b807fd2cc096c5464d1d28bc6f16d391f505a6b5/original">Generac's wattage worksheet</a> (TV, laptop), and the <a href="https://www.lowes.com/pdf/portable_generator_wattage_chart.pdf">Lowe's</a> and <a href="https://scene7.samsclub.com/is/content/samsclub/0085001386210_PDF">Sam's Club</a> generator wattage charts (well pump, furnace fan, space heater, coffee maker). LED bulbs, routers and phone chargers use our own typical estimates. For a CPAP or any medical device, check the power figures with the device maker or your doctor before relying on a battery.</p>
+<p><strong>Safety:</strong> never connect a power station or generator to your home wiring without a transfer switch or interlock installed by a licensed electrician.</p>
+<h2>Related tools</h2>
+<ul>
+<li><a href="/outage-runtime-calculator/">How long will a power station last? Run-time calculator</a></li>
+<li><a href="/battery-vs-generator-cost-calculator/">Battery vs generator 10-year cost calculator</a></li>
+<li><a href="/mini-split-size-and-cost-calculator/">Mini split BTU and running cost calculator</a></li>
+</ul>
+</div>
+<script>
+(function(){
+var DB={{products_json}};
+var D=[["Refrigerator (Energy Star)",190,1010,8,1],["Freezer (Energy Star)",190,1010,8,0],["LED light bulb",10,0,6,4],["Wi-Fi router and modem",20,0,24,1],["Phone charging",10,0,3,2],["Laptop",75,0,4,0],["LED TV",120,0,4,0],["CPAP without humidifier (check your device)",40,0,8,0],["Microwave (1,000 W)",1000,0,0.25,0],["Coffee maker",1000,0,0.2,0],["Sump pump 1/2 HP",1050,1100,2,0],["Well pump 1/2 HP",1000,2100,2,0],["Window AC 10,000 BTU",1500,700,6,0],["Space heater",1800,0,4,0],["Furnace fan blower 1/2 HP",800,2350,8,0]];
+var $=function(i){return document.getElementById(i)};
+var rows=$("ps-rows");
+D.forEach(function(d,i){var r=document.createElement("div");r.className="calc-grid";r.style.marginBottom="10px";
+r.innerHTML='<div><label>'+d[0]+'</label><input type="number" min="0" step="1" value="'+d[4]+'" data-k="q" aria-label="Quantity"><div class="hint">quantity</div></div>'+
+'<div><label>&nbsp;</label><input type="number" min="0" value="'+d[1]+'" data-k="w" aria-label="Running watts"><div class="hint">running watts each</div></div>'+
+'<div><label>&nbsp;</label><input type="number" min="0" value="'+d[2]+'" data-k="s" aria-label="Extra start-up watts"><div class="hint">extra start-up watts</div></div>'+
+'<div><label>&nbsp;</label><input type="number" min="0" step="0.25" value="'+d[3]+'" data-k="h" aria-label="Hours per day"><div class="hint">hours running per day</div></div>';
+rows.appendChild(r)});
+function num(x){return Math.round(x).toLocaleString()}
+function calc(){var run=0,wh=0,maxs=0;
+ Array.prototype.forEach.call(rows.children,function(r){var g=function(k){return parseFloat(r.querySelector('[data-k="'+k+'"]').value)||0};
+ var q=g("q");if(q<=0)return;run+=g("w")*q;wh+=g("w")*q*g("h");if(g("s")>maxs)maxs=g("s")});
+ var peak=run+maxs,cap=wh/0.85;
+ $("ps-run").textContent=num(run)+" W";$("ps-surge").textContent=num(peak)+" W";$("ps-wh").textContent=num(wh)+" Wh";$("ps-cap").textContent=num(cap)+" Wh";
+ $("ps-note").textContent=run>7200?"That load is beyond any single power station in our database; look at whole-home systems with a transfer switch, or trim the list to essentials.":"Estimate only. Hours at your load assume everything runs continuously at the running watts shown.";
+ var tb=$("ps-table").querySelector("tbody");tb.innerHTML="";
+ var fit=DB.products.filter(function(p){return p.ac_w>=run&&(p.surge_w||p.ac_w)>=peak}).sort(function(a,b){return a.wh-b.wh});
+ if(!fit.length){tb.innerHTML='<tr><td colspan="5">No model in our database covers this load. Trim it to essentials or see whole-home backup.</td></tr>';return}
+ fit.forEach(function(p){var hrs=run>0?(p.wh*0.85/run):0;var tr=document.createElement("tr");
+ tr.innerHTML='<td><a href="'+p.url+'" rel="nofollow">'+p.brand+' '+p.model+'</a></td><td>'+num(p.wh)+'</td><td>'+num(p.ac_w)+' / '+(p.surge_w?num(p.surge_w):'not stated')+'</td><td>'+(run>0?hrs.toFixed(1):'–')+'</td><td>'+(p.price?'$'+p.price.toLocaleString():'see brand page')+' ('+p.checked+')</td>';tb.appendChild(tr)});
+}
+rows.addEventListener("input",calc);calc();
+})();
+</script>

@@ -1,0 +1,51 @@
+---
+title: How Long Will a Power Station Last? Run-Time Calculator | Home Power and Air
+description: Estimate how many hours a power station or home battery will run your fridge, CPAP, Wi-Fi or other devices, with the math shown.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Run-time calculator</p>
+<h1>How long will a power station run my devices?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Pick a power station (or enter its watt-hours) and the average watts you will draw. You get an estimated run time, with the math shown underneath.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div class="calc-grid">
+<div><label for="rt-model">Power station</label><select id="rt-model"></select>
+<input id="rt-wh" type="number" min="0" value="1024" style="margin-top:8px" aria-label="Battery capacity in watt-hours"><div class="hint">Battery capacity in watt-hours (Wh)</div></div>
+<div><label for="rt-w">Average load (watts)</label><input id="rt-w" type="number" min="1" value="150"><div class="hint">Example: Energy Star fridge cycling (about 65 W averaged) + router (20 W) + four LED bulbs (40 W) + phones (20 W). Use the <a href="/power-station-size-calculator/">size calculator</a> to add up yours.</div></div>
+<div><label for="rt-eff">Usable share of the battery (%)</label><input id="rt-eff" type="number" min="50" max="100" value="85"><div class="hint">About 85% after inverter and conversion losses (our estimate). Running DC devices directly loses less.</div></div>
+<div><label for="rt-solar">Solar recharge per day (Wh)</label><input id="rt-solar" type="number" min="0" value="0"><div class="hint">Optional. Example: a 200 W panel × 4 sun-hours × 75% real-world ≈ 600 Wh.</div></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="rt-h">–</b><span>hours on one charge</span></div>
+<div><b id="rt-d">–</b><span>days on one charge</span></div>
+<div><b id="rt-ds">–</b><span>days with daily solar</span></div>
+</div>
+<p class="calc-note" id="rt-note"></p>
+</div>
+<h2>The math</h2>
+<p>Hours = battery Wh × usable share ÷ average watts. For example, 1,024 Wh × 0.85 ÷ 150 W ≈ 5.8 hours. A fridge does not draw its running watts all day; it cycles on and off, so its average draw is far lower than the number on a wattage chart. Your fridge's yearly kWh on its yellow EnergyGuide label ÷ 8,760 hours gives a good average (for example, 570 kWh a year ≈ 65 W).</p>
+<p>These are estimates. Cold weather, an older battery and high loads all shorten real run time. For a CPAP or other medical device, confirm power needs with the device maker or your doctor and keep a backup plan.</p>
+<p>Power station capacities come from our product database (checked on the date shown in the list); see each brand page for current figures.</p>
+<h2>Related tools</h2>
+<ul>
+<li><a href="/power-station-size-calculator/">What size power station do I need?</a></li>
+<li><a href="/battery-vs-generator-cost-calculator/">Battery vs generator 10-year cost</a></li>
+</ul>
+</div>
+<script>
+(function(){
+var DB={{products_json}};var $=function(i){return document.getElementById(i)};
+var s=$("rt-model");DB.products.slice().sort(function(a,b){return a.wh-b.wh}).forEach(function(p){var o=document.createElement("option");o.value=p.wh;o.textContent=p.brand+" "+p.model+": "+p.wh.toLocaleString()+" Wh";s.appendChild(o)});
+var c=document.createElement("option");c.value="custom";c.textContent="Enter my own";s.appendChild(c);
+var first=DB.products.filter(function(p){return p.id==="ecoflow-delta-3-plus"})[0];if(first){s.value=first.wh}
+function v(i){return parseFloat($(i).value)||0}
+function calc(){var usable=v("rt-wh")*v("rt-eff")/100,w=v("rt-w");if(w<=0)return;var h=usable/w;
+$("rt-h").textContent=h.toFixed(1);$("rt-d").textContent=(h/24).toFixed(1);
+var need=w*24,sol=v("rt-solar");
+if(sol<=0){$("rt-ds").textContent="–"}else if(sol>=need){$("rt-ds").textContent="Indefinite"}else{$("rt-ds").textContent=(usable/(need-sol)).toFixed(1)}
+$("rt-note").textContent="Estimate: "+v("rt-wh").toLocaleString()+" Wh × "+v("rt-eff")+"% ÷ "+w+" W = "+h.toFixed(1)+" hours.";}
+s.addEventListener("change",function(){if(this.value!=="custom"){$("rt-wh").value=this.value}calc()});
+["rt-wh","rt-w","rt-eff","rt-solar"].forEach(function(i){$(i).addEventListener("input",calc)});calc();
+})();
+</script>

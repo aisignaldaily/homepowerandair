@@ -1,0 +1,62 @@
+---
+title: Battery vs Generator Cost Calculator (10-Year Cost to Own) | Home Power and Air
+description: Compare the 10-year cost of a home battery or power station with a gas generator: purchase, installation, fuel, maintenance and recharging, with your own numbers.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Battery vs generator</p>
+<h1>Battery vs generator: which costs less over 10 years?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Enter what each option costs you to buy and install, and how often your power goes out. The calculator adds fuel, maintenance and recharging over ten years. Every default is an example to replace with your own quotes.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<h3 style="margin-top:0">Battery or power station</h3>
+<div class="calc-grid">
+<div><label for="bg-bp">Purchase price ($)</label><input id="bg-bp" type="number" min="0" value="2799"><div class="hint">Example: EcoFlow DELTA Pro 3 at $2,799 on December 11, 2026.</div></div>
+<div><label for="bg-bi">Transfer switch and install ($)</label><input id="bg-bi" type="number" min="0" value="0"><div class="hint">Get an electrician's quote if you'll connect it to your panel.</div></div>
+<div><label for="bg-bkwh">Energy used per outage hour (kWh)</label><input id="bg-bkwh" type="number" min="0" step="0.1" value="0.5"><div class="hint">Recharging cost is based on this.</div></div>
+<div><label for="bg-rate">Electricity price ($/kWh)</label><input id="bg-rate" type="number" min="0" step="0.01" value="0.18"><div class="hint">US average residential price was 18.17¢ in September 2026 (<a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a">EIA</a>).</div></div>
+<div><label for="bg-bm">Upkeep per year ($)</label><input id="bg-bm" type="number" min="0" value="0"></div>
+</div>
+<h3>Gas generator</h3>
+<div class="calc-grid">
+<div><label for="bg-gp">Purchase price ($)</label><input id="bg-gp" type="number" min="0" value="1000"><div class="hint">Enter the generator you're considering.</div></div>
+<div><label for="bg-gi">Transfer switch or interlock and install ($)</label><input id="bg-gi" type="number" min="0" value="0"></div>
+<div><label for="bg-gph">Fuel use (gallons per hour)</label><input id="bg-gph" type="number" min="0" step="0.05" value="0.5"><div class="hint">Check your generator's spec sheet; it usually lists run time on a full tank at a given load.</div></div>
+<div><label for="bg-fuel">Fuel price ($/gallon)</label><input id="bg-fuel" type="number" min="0" step="0.01" value="3.81"><div class="hint">US regular gasoline averaged $3.805 in the week of November 16, 2026 (<a href="https://www.eia.gov/petroleum/gasdiesel/">EIA</a>).</div></div>
+<div><label for="bg-gm">Maintenance per year ($)</label><input id="bg-gm" type="number" min="0" value="60"><div class="hint">Example for oil, spark plug, filter and fuel stabilizer. Use your own.</div></div>
+</div>
+<h3>Your outages</h3>
+<div class="calc-grid">
+<div><label for="bg-n">Outages per year</label><input id="bg-n" type="number" min="0" value="3"></div>
+<div><label for="bg-h">Average hours per outage</label><input id="bg-h" type="number" min="0" value="8"></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="bg-ob">–</b><span>battery, 10-year cost</span></div>
+<div><b id="bg-og">–</b><span>generator, 10-year cost</span></div>
+<div><b id="bg-od">–</b><span>difference</span></div>
+</div>
+<p class="calc-note" id="bg-note"></p>
+</div>
+<h2>How the calculator works</h2>
+<ul>
+<li><strong>Battery:</strong> purchase + install + (outages × hours × kWh per hour × electricity price) × 10 + upkeep × 10.</li>
+<li><strong>Generator:</strong> purchase + install + (outages × hours × gallons per hour × fuel price) × 10 + maintenance × 10.</li>
+<li>It leaves out things that are hard to price: the battery's daily use for solar or time-of-use savings, a generator's ability to run for days if you have fuel, battery wear, and resale value.</li>
+</ul>
+<p><strong>Safety:</strong> gas generators produce carbon monoxide. Run them outdoors only, far from windows, doors and vents, and never in a garage. Never connect either option to your home's wiring without a transfer switch or interlock installed by a licensed electrician.</p>
+<h2>Related tools</h2>
+<ul>
+<li><a href="/power-station-size-calculator/">What size power station do I need?</a></li>
+<li><a href="/outage-runtime-calculator/">Run-time calculator</a></li>
+</ul>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};function v(i){return parseFloat($(i).value)||0}
+function m(x){return (x<0?"−$":"$")+Math.round(Math.abs(x)).toLocaleString()}
+function calc(){var hrs=v("bg-n")*v("bg-h");
+var b=v("bg-bp")+v("bg-bi")+(hrs*v("bg-bkwh")*v("bg-rate")+v("bg-bm"))*10;
+var g=v("bg-gp")+v("bg-gi")+(hrs*v("bg-gph")*v("bg-fuel")+v("bg-gm"))*10;
+$("bg-ob").textContent=m(b);$("bg-og").textContent=m(g);$("bg-od").textContent=m(Math.abs(b-g));
+$("bg-note").textContent=(b<g?"The battery costs less":"The generator costs less")+" over 10 years at these numbers ("+Math.round(hrs)+" outage hours a year). Estimate only.";}
+document.querySelectorAll(".calc input").forEach(function(i){i.addEventListener("input",calc)});calc();})();
+</script>

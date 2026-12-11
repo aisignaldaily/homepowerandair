@@ -1,0 +1,55 @@
+---
+title: Mini Split Size Calculator (BTU) and Running Cost | Home Power and Air
+description: What size mini split do I need? Enter room size, sun and occupants to get BTU using the ENERGY STAR sizing chart, then estimate monthly running cost.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Mini split size and cost</p>
+<h1>What size mini split do I need, and what will it cost to run?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Room size gives a starting BTU from the ENERGY STAR sizing chart, adjusted for sun, people and kitchens. Then estimate the monthly electricity cost from the unit's SEER2 rating.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div class="calc-grid">
+<div><label for="ms-sqft">Room size (sq ft)</label><input id="ms-sqft" type="number" min="100" value="500"><div class="hint">Length × width. The chart assumes 8-foot ceilings.</div></div>
+<div><label for="ms-sun">Sun exposure</label><select id="ms-sun"><option value="1">Normal</option><option value="0.9">Heavily shaded (−10%)</option><option value="1.1">Very sunny (+10%)</option></select></div>
+<div><label for="ms-ppl">People who regularly use the room</label><input id="ms-ppl" type="number" min="1" value="2"><div class="hint">+600 BTU for each person beyond two.</div></div>
+<div><label for="ms-kit">Kitchen?</label><select id="ms-kit"><option value="0">No</option><option value="4000">Yes (+4,000 BTU)</option></select></div>
+<div><label for="ms-seer">Unit's SEER2 rating</label><input id="ms-seer" type="number" min="10" step="0.1" value="20"><div class="hint">From the maker's spec sheet (the maker's rating).</div></div>
+<div><label for="ms-hrs">Hours running per day</label><input id="ms-hrs" type="number" min="0" max="24" value="8"></div>
+<div><label for="ms-load">Average output (% of full)</label><input id="ms-load" type="number" min="10" max="100" value="60"><div class="hint">Inverter mini splits slow down once the room is cool; 50–70% is a reasonable starting guess.</div></div>
+<div><label for="ms-rate">Electricity price ($/kWh)</label><input id="ms-rate" type="number" min="0" step="0.01" value="0.18"><div class="hint">US average 18.17¢ in September 2026 (<a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a">EIA</a>).</div></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="ms-btu">–</b><span>BTU per hour needed</span></div>
+<div><b id="ms-size">–</b><span>common mini split size to look at</span></div>
+<div><b id="ms-kwh">–</b><span>kWh per month (cooling)</span></div>
+<div><b id="ms-cost">–</b><span>per month</span></div>
+</div>
+<p class="calc-note" id="ms-note"></p>
+</div>
+<h2>How the calculator works</h2>
+<ul>
+<li><strong>BTU:</strong> the <a href="https://www.energystar.gov/products/room_air_conditioners">ENERGY STAR room air conditioner sizing chart</a> (for example, 450–550 sq ft → 12,000 BTU), then −10% for heavy shade, +10% for a very sunny room, +600 BTU per person beyond two and +4,000 BTU for a kitchen, as that page recommends. It is a starting point; a load calculation (Manual J) by an HVAC pro is more accurate, especially for heating in cold climates, high ceilings or poor insulation.</li>
+<li><strong>Running cost:</strong> kWh = BTU × hours × average output ÷ SEER2 ÷ 1,000, × 30 days. SEER2 is a seasonal average, so real use varies with weather.</li>
+</ul>
+<p><strong>Install note:</strong> mini splits need a dedicated circuit that follows local electrical code, and most people need an electrician for it. Some brands require professional installation for the full warranty, even on "DIY" pre-charged units, so check before you buy.</p>
+<h2>Related tools</h2>
+<ul>
+<li><a href="/power-station-size-calculator/">Can a power station run it? Size calculator</a></li>
+<li><a href="/battery-vs-generator-cost-calculator/">Battery vs generator 10-year cost</a></li>
+</ul>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};function v(i){return parseFloat($(i).value)||0}
+var C=[[150,5000],[250,6000],[300,7000],[350,8000],[400,9000],[450,10000],[550,12000],[700,14000],[1000,18000],[1200,21000],[1400,23000],[1500,24000],[2000,30000],[2500,34000]];
+var S=[6000,9000,12000,18000,24000,30000,36000];
+function calc(){var a=v("ms-sqft"),base=null;for(var i=0;i<C.length;i++){if(a<=C[i][0]){base=C[i][1];break}}
+if(base===null){$("ms-btu").textContent="2,500+ sq ft";$("ms-size").textContent="Multi-zone";$("ms-note").textContent="Beyond the chart: spaces over 2,500 sq ft need a pro load calculation and usually several heads.";$("ms-kwh").textContent="–";$("ms-cost").textContent="–";return}
+var btu=base*v("ms-sun")+Math.max(0,v("ms-ppl")-2)*600+v("ms-kit");btu=Math.round(btu/100)*100;
+var size=S.filter(function(s){return s>=btu})[0]||"36,000+";
+var kwh=btu*v("ms-hrs")*v("ms-load")/100/v("ms-seer")/1000*30;
+$("ms-btu").textContent=btu.toLocaleString();$("ms-size").textContent=(typeof size==="number"?size.toLocaleString():size)+" BTU";
+$("ms-kwh").textContent=Math.round(kwh).toLocaleString();$("ms-cost").textContent="$"+(kwh*v("ms-rate")).toFixed(2);
+$("ms-note").textContent="Estimate for cooling. Heating use in winter can be higher, especially in cold climates.";}
+document.querySelectorAll(".calc input,.calc select").forEach(function(i){i.addEventListener("input",calc);i.addEventListener("change",calc)});calc();})();
+</script>

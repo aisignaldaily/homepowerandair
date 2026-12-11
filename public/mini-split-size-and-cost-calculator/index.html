@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini Split Size Calculator (BTU) and Running Cost | Home Power and Air</title>
+<meta name="description" content="What size mini split do I need? Enter room size, sun and occupants to get BTU using the ENERGY STAR sizing chart, then estimate monthly running cost.">
+<link rel="canonical" href="https://homepowerandair.com/mini-split-size-and-cost-calculator/">
+<meta property="og:title" content="Mini Split Size Calculator (BTU) and Running Cost | Home Power and Air">
+<meta property="og:description" content="What size mini split do I need? Enter room size, sun and occupants to get BTU using the ENERGY STAR sizing chart, then estimate monthly running cost.">
+<meta property="og:url" content="https://homepowerandair.com/mini-split-size-and-cost-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Home Power and Air">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
+gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+try{var c=localStorage.getItem('sws-consent');if(c)gtag('consent','update',{analytics_storage:c});}catch(e){}
+gtag('js',new Date());gtag('config','G-XXXXXXXXXX');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+</head>
+<body>
+<div class="disclose">Independent and reader-supported. If you buy through our links we may earn a commission, at no extra cost to you. It never decides our rankings.</div>
+
+<header class="wrap site-header">
+<a class="brand" href="/" aria-label="Home Power and Air home">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#B4651E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="7" width="16" height="22" rx="3"></rect><path d="M14 4h6"></path><path d="M18 11l-4 7h6l-4 7"></path></svg>
+<span>Home Power and Air</span>
+</a>
+<nav class="nav" aria-label="Main">
+<a href="/power-stations/">Power stations</a><a href="/home-backup/">Home backup</a><a href="/solar-generators/">Solar generators</a><a href="/outage-prep/">Outage prep</a><a href="/mini-splits/">Mini splits</a><a href="/guides/">Guides</a><a href="/tools/">Tools</a><a href="/deals/">Deals</a>
+</nav>
+</header>
+
+<main>
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Mini split size and cost</p>
+<h1>What size mini split do I need, and what will it cost to run?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Room size gives a starting BTU from the ENERGY STAR sizing chart, adjusted for sun, people and kitchens. Then estimate the monthly electricity cost from the unit's SEER2 rating.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div class="calc-grid">
+<div><label for="ms-sqft">Room size (sq ft)</label><input id="ms-sqft" type="number" min="100" value="500"><div class="hint">Length × width. The chart assumes 8-foot ceilings.</div></div>
+<div><label for="ms-sun">Sun exposure</label><select id="ms-sun"><option value="1">Normal</option><option value="0.9">Heavily shaded (−10%)</option><option value="1.1">Very sunny (+10%)</option></select></div>
+<div><label for="ms-ppl">People who regularly use the room</label><input id="ms-ppl" type="number" min="1" value="2"><div class="hint">+600 BTU for each person beyond two.</div></div>
+<div><label for="ms-kit">Kitchen?</label><select id="ms-kit"><option value="0">No</option><option value="4000">Yes (+4,000 BTU)</option></select></div>
+<div><label for="ms-seer">Unit's SEER2 rating</label><input id="ms-seer" type="number" min="10" step="0.1" value="20"><div class="hint">From the maker's spec sheet (the maker's rating).</div></div>
+<div><label for="ms-hrs">Hours running per day</label><input id="ms-hrs" type="number" min="0" max="24" value="8"></div>
+<div><label for="ms-load">Average output (% of full)</label><input id="ms-load" type="number" min="10" max="100" value="60"><div class="hint">Inverter mini splits slow down once the room is cool; 50–70% is a reasonable starting guess.</div></div>
+<div><label for="ms-rate">Electricity price ($/kWh)</label><input id="ms-rate" type="number" min="0" step="0.01" value="0.18"><div class="hint">US average 18.17¢ in September 2026 (<a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a">EIA</a>).</div></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="ms-btu">–</b><span>BTU per hour needed</span></div>
+<div><b id="ms-size">–</b><span>common mini split size to look at</span></div>
+<div><b id="ms-kwh">–</b><span>kWh per month (cooling)</span></div>
+<div><b id="ms-cost">–</b><span>per month</span></div>
+</div>
+<p class="calc-note" id="ms-note"></p>
+</div>
+<h2>How the calculator works</h2>
+<ul>
+<li><strong>BTU:</strong> the <a href="https://www.energystar.gov/products/room_air_conditioners">ENERGY STAR room air conditioner sizing chart</a> (for example, 450–550 sq ft → 12,000 BTU), then −10% for heavy shade, +10% for a very sunny room, +600 BTU per person beyond two and +4,000 BTU for a kitchen, as that page recommends. It is a starting point; a load calculation (Manual J) by an HVAC pro is more accurate, especially for heating in cold climates, high ceilings or poor insulation.</li>
+<li><strong>Running cost:</strong> kWh = BTU × hours × average output ÷ SEER2 ÷ 1,000, × 30 days. SEER2 is a seasonal average, so real use varies with weather.</li>
+</ul>
+<p><strong>Install note:</strong> mini splits need a dedicated circuit that follows local electrical code, and most people need an electrician for it. Some brands require professional installation for the full warranty, even on "DIY" pre-charged units, so check before you buy.</p>
+<h2>Related tools</h2>
+<ul>
+<li><a href="/power-station-size-calculator/">Can a power station run it? Size calculator</a></li>
+<li><a href="/battery-vs-generator-cost-calculator/">Battery vs generator 10-year cost</a></li>
+</ul>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};function v(i){return parseFloat($(i).value)||0}
+var C=[[150,5000],[250,6000],[300,7000],[350,8000],[400,9000],[450,10000],[550,12000],[700,14000],[1000,18000],[1200,21000],[1400,23000],[1500,24000],[2000,30000],[2500,34000]];
+var S=[6000,9000,12000,18000,24000,30000,36000];
+function calc(){var a=v("ms-sqft"),base=null;for(var i=0;i<C.length;i++){if(a<=C[i][0]){base=C[i][1];break}}
+if(base===null){$("ms-btu").textContent="2,500+ sq ft";$("ms-size").textContent="Multi-zone";$("ms-note").textContent="Beyond the chart: spaces over 2,500 sq ft need a pro load calculation and usually several heads.";$("ms-kwh").textContent="–";$("ms-cost").textContent="–";return}
+var btu=base*v("ms-sun")+Math.max(0,v("ms-ppl")-2)*600+v("ms-kit");btu=Math.round(btu/100)*100;
+var size=S.filter(function(s){return s>=btu})[0]||"36,000+";
+var kwh=btu*v("ms-hrs")*v("ms-load")/100/v("ms-seer")/1000*30;
+$("ms-btu").textContent=btu.toLocaleString();$("ms-size").textContent=(typeof size==="number"?size.toLocaleString():size)+" BTU";
+$("ms-kwh").textContent=Math.round(kwh).toLocaleString();$("ms-cost").textContent="$"+(kwh*v("ms-rate")).toFixed(2);
+$("ms-note").textContent="Estimate for cooling. Heating use in winter can be higher, especially in cold climates.";}
+document.querySelectorAll(".calc input,.calc select").forEach(function(i){i.addEventListener("input",calc);i.addEventListener("change",calc)});calc();})();
+</script>
+
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<div class="foot-cols">
+<div style="flex:1 1 320px;min-width:0">
+<p style="margin:0 0 12px;font-family:var(--serif);font-size:26px;color:var(--ground);font-weight:600">Home Power and Air</p>
+<p style="margin:0;line-height:1.7;max-width:380px">Home Power and Air is reader-supported. When you buy through links on our site, we may earn an affiliate commission. It never changes which products we recommend.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:56px">
+<div class="col"><span class="foot-title">Explore</span><a href="/power-stations/">Power stations</a><a href="/home-backup/">Home backup</a><a href="/solar-generators/">Solar generators</a><a href="/outage-prep/">Outage prep</a><a href="/mini-splits/">Mini splits</a><a href="/tools/">Tools</a><a href="/deals/">Deals</a></div>
+<div class="col"><span class="foot-title">About</span><a href="/about/">About us</a><a href="/how-we-review/">How we review</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></div>
+</div>
+</div>
+<p class="copy">© 2026 Home Power and Air · Information only. Never backfeed a home without a transfer switch or interlock installed by a licensed electrician.</p>
+</div>
+</footer>
+<div id="consent" class="consent" hidden>
+<p>We use Google Analytics cookies to see which guides are useful. <a href="/privacy/">Privacy policy</a></p>
+<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied" class="ghost">Decline</button>
+</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('/go/')===0){gtag('event','affiliate_click',{brand:h.split('/')[2]||'',link_url:h,page_path:location.pathname,transport_type:'beacon'});}
+else if(/^https?:/.test(h)&&a.hostname!==location.hostname&&a.closest('.prose')){gtag('event','brand_link_click',{link_domain:a.hostname,link_url:h,page_path:location.pathname,transport_type:'beacon'});}});
+(function(){var s;try{s=localStorage.getItem('sws-consent');}catch(e){}var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+if(s||(tz.indexOf('Europe/')!==0&&tz!=='Atlantic/Reykjavik'))return;var b=document.getElementById('consent');b.hidden=false;
+b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-c');if(!v)return;try{localStorage.setItem('sws-consent',v);}catch(x){}gtag('consent','update',{analytics_storage:v});b.hidden=true;});})();
+</script>
+</body>
+</html>

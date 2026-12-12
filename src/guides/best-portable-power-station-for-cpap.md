@@ -10,7 +10,7 @@ minutes: 10
 
 The best portable power station for a CPAP is one with **at least 500Wh of LiFePO4 battery, a published low fan-noise figure, and a 12V DC port** so you can skip the inverter. Turn the humidifier off and a 500Wh station runs a typical machine for about a week of nights; leave the humidifier and heated tube on and the same station gives you less than two. This guide is researched from maker specifications, prices checked on December 11, 2026, and owner feedback; we have not tested these units in person.
 
-**Medical note:** a power station is not a medical device, and EcoFlow's own page says its UPS function is not meant for medical or life-support equipment. Confirm your machine's power needs and backup plan with your doctor or the CPAP maker, especially if you rely on it every night.
+Medical note: a power station is not a medical device, and EcoFlow's own page says its UPS function is not meant for medical or life-support equipment. Confirm your machine's power needs and backup plan with your doctor or the CPAP maker, especially if you rely on it every night.
 
 ## How many watts does a CPAP machine use?
 
@@ -22,7 +22,7 @@ Your machine will differ. Higher pressure, a higher humidity setting and a cold 
 
 Nights per charge ≈ battery Wh × 0.85 ÷ (CPAP watts × 8 hours). The 0.85 is our estimate of usable capacity after inverter and conversion losses, not a maker figure.
 
-Worked example for a 512Wh station with the humidifier on (22W): 512 × 0.85 ÷ (22 × 8) = 435 ÷ 176 ≈ **2.5 nights**. With the humidifier off (7W): 435 ÷ 56 ≈ **7.8 nights**.
+Worked example for a 512Wh station with the humidifier on (22W): 512 × 0.85 ÷ (22 × 8) = 435 ÷ 176 ≈ **2.5 nights**. With the humidifier off (7W): 435 ÷ 56 ≈ 7.8 nights.
 
 That's why the single biggest lever is not the station but the humidifier. ResMed's battery guidance says the converter route is also more efficient than an inverter, so running the CPAP from a DC port with the maker's DC converter usually stretches these numbers a little further. Try your own figures in the [outage run-time calculator](/outage-runtime-calculator/).
 
@@ -44,8 +44,8 @@ Nights assume 8 hours a night and 85% usable capacity. Noise and UPS switchover 
 A few things the table doesn't show:
 
 - **DC ports.** The Jackery Explorer 300 v2 lists a 12V 10A car port and the EcoFlow RIVER 520 Gen4 a 12.6V 10A car port. BLUETTI's Elite 30 V2 page lists a car port but its rating is unclear, so check before buying a DC cable. Most CPAP makers sell a DC converter or cable for their machine.
-- **Charging noise.** BLUETTI's 45 dB figures are for "silent charging" mode. Owners across brands often say the fan is loudest while the station is recharging, so recharge during the day, not beside the bed at night.
-- **Pre-order.** The RIVER 520 Gen4 isn't shipping until mid-January 2027, per EcoFlow's page.
+- Charging noise. BLUETTI's 45 dB figures are for "silent charging" mode. Owners across brands often say the fan is loudest while the station is recharging, so recharge during the day, not beside the bed at night.
+- Pre-order. The RIVER 520 Gen4 isn't shipping until mid-January 2027, per EcoFlow's page.
 
 ## Why does fan noise matter for a CPAP power station?
 
@@ -54,24 +54,24 @@ Fan noise matters because the station sits a few feet from your head all night. 
 What helps, based on that owner feedback (a pattern, not our test):
 
 - **A bigger station at a small load usually runs its fan less.** A 30W CPAP is a tiny load for a 1,000Wh unit.
-- **Don't charge it overnight.** Charging generates more heat than a light load.
-- **Use the DC port.** Leaving the AC inverter off can reduce heat and idle draw on many stations.
+- Don't charge it overnight. Charging generates more heat than a light load.
+- Use the DC port. Leaving the AC inverter off can reduce heat and idle draw on many stations.
 
 ## What size power station do I need for a CPAP?
 
 For most people, **500-1,000Wh** is the sweet spot:
 
-- **One or two nights camping, humidifier off:** a 288Wh unit (BLUETTI Elite 30 V2, Jackery Explorer 300 v2) is enough and weighs under 10 lb.
-- **A long weekend, or outages with the humidifier on:** 512-768Wh (EcoFlow RIVER 520 Gen4, BLUETTI AC70).
-- **Multi-day outages, or CPAP plus phone, lights and a fan:** about 1,000Wh (Jackery Explorer 1000 v2, EcoFlow DELTA 3 Plus, BLUETTI AC180), or a smaller unit with a solar panel.
+- One or two nights camping, humidifier off: a 288Wh unit (BLUETTI Elite 30 V2, Jackery Explorer 300 v2) is enough and weighs under 10 lb.
+- A long weekend, or outages with the humidifier on: 512-768Wh (EcoFlow RIVER 520 Gen4, BLUETTI AC70).
+- Multi-day outages, or CPAP plus phone, lights and a fan: about 1,000Wh (Jackery Explorer 1000 v2, EcoFlow DELTA 3 Plus, BLUETTI AC180), or a smaller unit with a solar panel.
 
 Running a fridge too? See [what size power station you need for a refrigerator](/guides/what-size-power-station-to-run-a-refrigerator/), then add everything up in the [power station size calculator](/power-station-size-calculator/).
 
 ### Good for / Skip it if
 
-- **288Wh class (Elite 30 V2, Explorer 300 v2).** Good for: travel and camping without the humidifier. Skip it if: you need the humidifier and heated tube; you get less than one night.
-- **512-768Wh class (RIVER 520 Gen4, AC70).** Good for: weekend trips and short outages with the humidifier on low. Skip it if: you need it this month (the RIVER 520 Gen4 is a pre-order), or noise matters most to you (BLUETTI lists 45 dB for the AC70 in silent charging mode).
-- **1,000Wh class (Explorer 1000 v2, DELTA 3 Plus, C1000, AC180).** Good for: several nights in an outage, plus other small loads. Skip it if: you're carrying it far; these weigh about 24-35 lb.
+- 288Wh class (Elite 30 V2, Explorer 300 v2). Good for: travel and camping without the humidifier. Skip it if: you need the humidifier and heated tube; you get less than one night.
+- 512-768Wh class (RIVER 520 Gen4, AC70). Good for: weekend trips and short outages with the humidifier on low. Skip it if: you need it this month (the RIVER 520 Gen4 is a pre-order), or noise matters most to you (BLUETTI lists 45 dB for the AC70 in silent charging mode).
+- 1,000Wh class (Explorer 1000 v2, DELTA 3 Plus, C1000, AC180). Good for: several nights in an outage, plus other small loads. Skip it if: you're carrying it far; these weigh about 24-35 lb.
 
 ## What does a CPAP power station cost to own?
 

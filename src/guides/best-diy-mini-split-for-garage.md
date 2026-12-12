@@ -16,9 +16,9 @@ Most garages need **12,000 BTU (about 400-550 sq ft) or 18,000 BTU (about 700-1,
 
 Garages are harder to heat and cool than a bedroom: the big door leaks air, walls are often uninsulated, and the slab is cold. ENERGY STAR's chart assumes a normal room, so treat it as a minimum for a garage. Insulating and weather-stripping the door usually does more than buying a bigger unit, and a load calculation (Manual J) by an HVAC pro is the accurate answer. Try your numbers in our [mini split size and cost calculator](/mini-split-size-and-cost-calculator/).
 
-- **1-car garage (about 250-300 sq ft):** 12,000 BTU leaves room for poor insulation.
-- **2-car garage (about 400-600 sq ft), insulated:** 12,000 BTU.
-- **2-car garage, uninsulated, very hot or very cold climate, or a 3-car garage:** 18,000 BTU, or insulate first.
+- 1-car garage (about 250-300 sq ft): 12,000 BTU leaves room for poor insulation.
+- 2-car garage (about 400-600 sq ft), insulated: 12,000 BTU.
+- 2-car garage, uninsulated, very hot or very cold climate, or a 3-car garage: 18,000 BTU, or insulate first.
 
 ## Which DIY mini splits are best for a garage? (8 units compared)
 
@@ -38,29 +38,29 @@ SEER2 and HSPF2 are the makers' ratings as listed by the retailer. "Lowest heati
 Notes from the listings:
 
 - The MRCOOL DIY Easy Pro 18K page lists **17,000 BTU cooling** in its spec table and 18,000 in the description; plan on the lower figure.
-- The Sylvane pages for the MRCOOL 5th Gen units say **some areas may require professional testing or installation for the warranty to be valid**. Check your local rules and MRCOOL's warranty page before you start.
-- The Pioneer and Senville units cost less but the retailer lists them as **professional install**, so add an HVAC installer's fee. They're here because they're common garage picks, not DIY options.
+- The Sylvane pages for the MRCOOL 5th Gen units say some areas may require professional testing or installation for the warranty to be valid. Check your local rules and MRCOOL's warranty page before you start.
+- The Pioneer and Senville units cost less but the retailer lists them as professional install, so add an HVAC installer's fee. They're here because they're common garage picks, not DIY options.
 
 ## Should I get a 115V or 230V mini split for a garage?
 
-Get **115V if your garage only has standard outlets nearby and you want 12,000 BTU or less**; get **230V for 18,000 BTU and up, or for the best cold-weather model** (the Hyper Heat 12K is 230V only). Either way, a mini split needs its own dedicated circuit; you don't plug it into an existing garage outlet. The Easy Pro 12K listing calls for a 20-amp breaker on the outdoor unit. A 230V circuit usually costs more to run from the panel, so get an electrician's quote before you choose.
+Get **115V if your garage only has standard outlets nearby and you want 12,000 BTU or less**; get 230V for 18,000 BTU and up, or for the best cold-weather model (the Hyper Heat 12K is 230V only). Either way, a mini split needs its own dedicated circuit; you don't plug it into an existing garage outlet. The Easy Pro 12K listing calls for a 20-amp breaker on the outdoor unit. A 230V circuit usually costs more to run from the panel, so get an electrician's quote before you choose.
 
 ## Can I really install a DIY mini split in my garage myself?
 
 Yes, the pre-charged MRCOOL DIY units are sold for homeowner installation: you mount the indoor and outdoor units, drill one wall hole, route the line set, tighten the quick-connect fittings and open the valves, with no vacuum pump or refrigerant gauges. The two traps owners run into:
 
 - **Line set length.** Pre-charged line sets come in fixed lengths and can't be cut or shortened; cutting one releases refrigerant and can void the warranty ([AC Direct](https://www.acdirect.com/blog/mrcool-diy-installation-mistakes), [The Furnace Outlet](https://thefurnaceoutlet.com/blogs/hvac-tips/avoid-these-common-diy-mistakes-when-working-with-mrcool-pre-charged-linesets)). Measure the route, including the path down the wall to the outdoor unit, before you order.
-- **"DIY" vs "Tech-Install" models.** MRCOOL says its Tech-Install units are [not designed for self-installation](https://support.mrcool.com/hc/en-us/articles/36828528767892). Check the model name, and check each brand's warranty rules: they differ ([The Furnace Outlet's warranty explainer](https://thefurnaceoutlet.com/diy-mini-split-warranties-explained-can-self-installation-affect-your-coverage/)).
+- "DIY" vs "Tech-Install" models. MRCOOL says its Tech-Install units are [not designed for self-installation](https://support.mrcool.com/hc/en-us/articles/36828528767892). Check the model name, and check each brand's warranty rules: they differ ([The Furnace Outlet's warranty explainer](https://thefurnaceoutlet.com/diy-mini-split-warranties-explained-can-self-installation-affect-your-coverage/)).
 
 The electrical side follows local code and most people need a licensed electrician for the dedicated circuit and disconnect.
 
 ### Good for / Skip it if
 
-- **MRCOOL DIY Select 12K.** Good for: the lowest-cost true DIY unit for a garage you use a few hours a week. Skip it if: you want a long warranty (2-year compressor, 1-year parts) or need more than 11.5 ft of line set.
-- **MRCOOL DIY Easy Pro 12K.** Good for: most insulated 1- and 2-car garages on 115V. Skip it if: winters regularly fall well below 0°F.
-- **MRCOOL DIY 5th Gen 12K / Hyper Heat 12K.** Good for: garages used daily (a workshop or gym), and cold climates (Hyper Heat rated to -22°F). Skip it if: the garage is used occasionally; the higher price takes many years to earn back.
-- **MRCOOL DIY Easy Pro 18K.** Good for: large or poorly insulated 2-car and 3-car garages with 230V. Skip it if: you want a long warranty or a published HSPF2.
-- **Pioneer Quantum Ultra 12K / Senville Leto.** Good for: lower unit cost when you're paying a pro to install anyway. Skip it if: you want to do it yourself; the retailer says professional installation is required.
+- MRCOOL DIY Select 12K. Good for: the lowest-cost true DIY unit for a garage you use a few hours a week. Skip it if: you want a long warranty (2-year compressor, 1-year parts) or need more than 11.5 ft of line set.
+- MRCOOL DIY Easy Pro 12K. Good for: most insulated 1- and 2-car garages on 115V. Skip it if: winters regularly fall well below 0°F.
+- MRCOOL DIY 5th Gen 12K / Hyper Heat 12K. Good for: garages used daily (a workshop or gym), and cold climates (Hyper Heat rated to -22°F). Skip it if: the garage is used occasionally; the higher price takes many years to earn back.
+- MRCOOL DIY Easy Pro 18K. Good for: large or poorly insulated 2-car and 3-car garages with 230V. Skip it if: you want a long warranty or a published HSPF2.
+- Pioneer Quantum Ultra 12K / Senville Leto. Good for: lower unit cost when you're paying a pro to install anyway. Skip it if: you want to do it yourself; the retailer says professional installation is required.
 
 ## How much does a garage mini split cost to run per month?
 

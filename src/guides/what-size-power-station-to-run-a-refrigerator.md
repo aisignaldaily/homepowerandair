@@ -16,7 +16,7 @@ A refrigerator needs far more power for a split second at start-up than it does 
 
 Anker's own explainer makes the same point owners keep running into: a station with plenty of continuous output can still shut down the moment the compressor kicks on if its surge (peak) rating is too low. That is the most common reason people say their power station "can't run a fridge" (it is one of the pain points we track).
 
-**Check your own fridge:** the label inside the door or on the back lists amps or watts. Multiply amps by 120 to get running watts, then give yourself generous headroom for start-up.
+Check your own fridge: the label inside the door or on the back lists amps or watts. Multiply amps by 120 to get running watts, then give yourself generous headroom for start-up.
 
 ## What size battery (Wh) do I need for a fridge?
 
@@ -24,11 +24,11 @@ The battery size decides how long, not whether. A fridge cycles on and off, so i
 
 The easiest way to estimate it: take the yearly kWh from the yellow **EnergyGuide** label and divide by 8,760 hours.
 
-- Example: a fridge rated **600 kWh per year** averages 600,000 ÷ 8,760 ≈ **68.5W**.
-- Usable battery: we assume about **85%** of the rated capacity after inverter losses (our estimate, not a brand figure).
+- Example: a fridge rated 600 kWh per year averages 600,000 ÷ 8,760 ≈ 68.5W.
+- Usable battery: we assume about 85% of the rated capacity after inverter losses (our estimate, not a brand figure).
 - Hours ≈ battery Wh × 0.85 ÷ average watts.
 
-So a 1,024Wh station runs that example fridge for about 1,024 × 0.85 ÷ 68.5 ≈ **12.7 hours**. Opening the door often, a hot kitchen, or an older fridge shortens that. Put in your own numbers with our [outage run-time calculator](/outage-runtime-calculator/).
+So a 1,024Wh station runs that example fridge for about 1,024 × 0.85 ÷ 68.5 ≈ 12.7 hours. Opening the door often, a hot kitchen, or an older fridge shortens that. Put in your own numbers with our [outage run-time calculator](/outage-runtime-calculator/).
 
 ## Which power stations can run a refrigerator? (11 models compared)
 
@@ -55,16 +55,16 @@ The BLUETTI AC70's 1,500W surge covers Honda's 1,200W Energy Star start-up figur
 Match the size to how long your outages last:
 
 - **A few hours (short outages):** 768-1,152Wh, such as the BLUETTI AC70, Jackery Explorer 1000 v2, EcoFlow DELTA 3 Plus or BLUETTI AC180.
-- **Overnight to a full day:** about 2,000Wh, or a 1,000Wh unit you can recharge from solar during the day.
-- **Several days, or fridge plus freezer, sump pump and lights:** 3,800Wh and up (Anker SOLIX F3800 Plus, EcoFlow DELTA Pro 3 or DELTA Pro Ultra), usually expandable with extra batteries.
+- Overnight to a full day: about 2,000Wh, or a 1,000Wh unit you can recharge from solar during the day.
+- Several days, or fridge plus freezer, sump pump and lights: 3,800Wh and up (Anker SOLIX F3800 Plus, EcoFlow DELTA Pro 3 or DELTA Pro Ultra), usually expandable with extra batteries.
 
 Adding a freezer, Wi-Fi and lights? Use the [power station size calculator](/power-station-size-calculator/), which adds the largest motor's start-up surge to everything else.
 
 ### Good for / Skip it if
 
-- **1,000Wh class (AC70, AC180, Explorer 1000 v2, DELTA 3 Plus).** Good for: a modern fridge through short outages, plus phones and lights. Skip it if: you have an older or side-by-side fridge with a big start-up surge, or outages last more than a day without solar.
-- **2,000Wh class (Explorer 2000 v2, AC200L).** Good for: a full day of fridge plus essentials. Skip it if: you need the maker's surge figure in writing (neither page states one).
-- **Whole-home class (F3800 Plus, DELTA Pro 3, DELTA Pro Ultra).** Good for: multi-day outages and 240V appliances. Skip it if: you only need the fridge; they are far heavier and cost several times more.
+- 1,000Wh class (AC70, AC180, Explorer 1000 v2, DELTA 3 Plus). Good for: a modern fridge through short outages, plus phones and lights. Skip it if: you have an older or side-by-side fridge with a big start-up surge, or outages last more than a day without solar.
+- 2,000Wh class (Explorer 2000 v2, AC200L). Good for: a full day of fridge plus essentials. Skip it if: you need the maker's surge figure in writing (neither page states one).
+- Whole-home class (F3800 Plus, DELTA Pro 3, DELTA Pro Ultra). Good for: multi-day outages and 240V appliances. Skip it if: you only need the fridge; they are far heavier and cost several times more.
 
 ## What does it cost to keep a fridge running on a power station?
 

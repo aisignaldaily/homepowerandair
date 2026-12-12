@@ -8,7 +8,7 @@ Sources:
 
 Front matter: lines of "key: value" between two "---" lines at the top.
 Pages:  title, description, [path]  (index -> /, 404 -> /404.html, others -> /<slug>/)
-Guides: title, description, hub (power-stations|home-backup|solar-generators|outage-prep|mini-splits),
+Guides: title, description, hub (power-stations|home-backup|solar-generators|outage-prep|mini-splits|dehumidifiers),
         type (Buying guide|Comparison|How-to|Deals|Review), date, updated, minutes, [draft: true]
 
 Placeholders usable in page bodies: {{guides:<hub>}} (cards for that hub, or "all"), {{latest:N}}.
@@ -27,7 +27,7 @@ GA_ID = (ROOT / "ga_id.txt").read_text().strip() if (ROOT / "ga_id.txt").exists(
 TEMPLATE = (ROOT / "templates" / "base.html").read_text().replace("{{ga_id}}", GA_ID)
 GUIDES = []
 SITE_NAME = "Home Power and Air"
-HUB_NAMES = {'power-stations': 'Power stations', 'home-backup': 'Home backup', 'solar-generators': 'Solar generators', 'outage-prep': 'Outage prep', 'mini-splits': 'Mini splits'}
+HUB_NAMES = {'power-stations': 'Power stations', 'home-backup': 'Home backup', 'solar-generators': 'Solar', 'outage-prep': 'Outage prep', 'mini-splits': 'Mini splits', 'dehumidifiers': 'Dehumidifiers'}
 
 
 def parse(path):

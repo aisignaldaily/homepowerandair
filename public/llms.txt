@@ -1,6 +1,6 @@
 # Home Power and Air
 
-> Independent guides to portable power stations, home backup batteries, solar generators and DIY mini splits. Run-time math, real costs and who should skip each one.
+> Independent guides to power stations, home batteries, whole house generators, solar, sump pump backup, DIY mini splits and dehumidifiers. The math shown, real costs, who should skip each one.
 
 Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
 
@@ -18,14 +18,15 @@ Independent buying guides by Raheel, researched from maker specifications, price
 - [About Raheel, who runs Home Power and Air](https://homepowerandair.com/author-raheel/): Raheel runs Home Power and Air, an independent site about portable power stations, home backup batteries, solar generators and DIY mini splits. How the guides are researched, what has and hasn't been tried in person, and how to get in touch.
 - [Battery vs Generator Cost Calculator (10-Year Cost to Own) | Home Power and Air](https://homepowerandair.com/battery-vs-generator-cost-calculator/): Compare the 10-year cost of a home battery or power station with a gas generator: purchase, installation, fuel, maintenance and recharging, with your own numbers.
 - [Deals | Home Power and Air](https://homepowerandair.com/deals/): Current sales on portable power stations, home backup batteries, solar generators and DIY mini splits, checked weekly.
+- [Dehumidifiers: crawl space and basement guides | Home Power and Air](https://homepowerandair.com/dehumidifiers/): Crawl space and basement dehumidifiers compared by square footage, pints per day, drain or pump, and monthly running cost.
 - [All guides | Home Power and Air](https://homepowerandair.com/guides/): Every Home Power and Air buying guide, comparison and how-to about portable power stations, home backup batteries, solar generators and DIY mini splits.
-- [Home backup: buying guides and comparisons | Home Power and Air](https://homepowerandair.com/home-backup/): Whole-home battery systems, transfer switches and panels: what they run, what installation costs, and how they compare with a generator.
+- [Home backup: home batteries vs whole house generators | Home Power and Air](https://homepowerandair.com/home-backup/): Home batteries and whole house generators compared: what each runs, installed cost, transfer switches, and when a generator is overkill.
 - [How we review | Home Power and Air](https://homepowerandair.com/how-we-review/): The method behind every Home Power and Air guide: specs, true running costs, owner feedback and honest labels.
 - [Mini Split Size Calculator (BTU) and Running Cost | Home Power and Air](https://homepowerandair.com/mini-split-size-and-cost-calculator/): What size mini split do I need? Enter room size, sun and occupants to get BTU using the ENERGY STAR sizing chart, then estimate monthly running cost.
 - [Mini splits: buying guides and comparisons | Home Power and Air](https://homepowerandair.com/mini-splits/): DIY and pre-charged ductless mini splits compared by BTU, room size, voltage, cold-climate rating, install effort and running cost.
-- [Outage prep: buying guides and comparisons | Home Power and Air](https://homepowerandair.com/outage-prep/): Sizing, run-time math, fridges, CPAP machines, sump and well pumps, and battery vs generator costs.
+- [Outage prep: run-time math, sump pump backup and storm checklists | Home Power and Air](https://homepowerandair.com/outage-prep/): How long a power station runs a fridge, CPAP, furnace or sump pump, sump pump battery backup, and what to set up before a storm.
 - [How Long Will a Power Station Last? Run-Time Calculator | Home Power and Air](https://homepowerandair.com/outage-runtime-calculator/): Estimate how many hours a power station or home battery will run your fridge, CPAP, Wi-Fi or other devices, with the math shown.
 - [What Size Power Station Do I Need? Size Calculator | Home Power and Air](https://homepowerandair.com/power-station-size-calculator/): Pick the appliances you want to run in an outage and get running watts, surge watts and watt-hours per day, plus the power stations that can handle them.
 - [Power stations: buying guides and comparisons | Home Power and Air](https://homepowerandair.com/power-stations/): Portable power stations compared by capacity (Wh), output (W), surge, fan noise, charging speed, UPS switchover and warranty.
-- [Solar generators: buying guides and comparisons | Home Power and Air](https://homepowerandair.com/solar-generators/): Power station and portable solar panel kits: real charging times, panel sizing and when solar is worth it.
+- [Solar: rooftop solar and solar generators | Home Power and Air](https://homepowerandair.com/solar-generators/): Rooftop solar and portable solar kits: payback math by electricity price, how many panels you need, battery or no battery, and getting quotes.
 - [Free Tools: Power Station Size, Run Time, Battery vs Generator, Mini Split BTU | Home Power and Air](https://homepowerandair.com/tools/): Free calculators: what size power station you need, how long it will run your devices, battery vs generator 10-year cost, and mini split BTU and running cost.

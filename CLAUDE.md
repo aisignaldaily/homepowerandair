@@ -2,6 +2,16 @@
 
 Affiliate review site: portable power stations, whole-home backup batteries, solar generators, outage prep, and DIY ductless mini splits (heating and cooling). Owner: Raheel. All site email (hello@homepowerandair.com), notifications and questions go to raheelsohail@gmail.com. Timezone America/Chicago. Sister sites: stillwaterandsteam.com, teeroomjournal.com, lawnandpoolrobots.com, homepowerandair.com, laserengraverbuyer.com, waterfilterbuyer.com (do not cross-link heavily).
 
+## Site vision (updated 2026-12-12, Raheel approved)
+Keep a home powered and comfortable, especially when the grid goes down. Six hubs, live in the nav:
+- Power stations (/power-stations/): portable power stations.
+- Outage prep (/outage-prep/): run-time math for fridge, CPAP, furnace and sump pump; sump pump battery backup; storm checklists.
+- Home backup (/home-backup/): home batteries (Powerwall, Enphase, FranklinWH, EcoFlow) and whole house/standby generators (Generac, Kohler); transfer switches. Generators are the Dec-Mar priority.
+- Solar (/solar-generators/, hub id solar-generators, shown as "Solar"): rooftop solar payback plus portable solar kits.
+- Mini splits (/mini-splits/): DIY ductless heating and cooling.
+- Dehumidifiers (/dehumidifiers/): crawl space and basement dehumidifiers.
+Money: affiliate commission on products sold online, plus installer-quote lead gen for solar, home batteries and generators once a network approves us. Pace: 2 guides/day until 90 (see Launch plan). A separate basement/foundation site was considered and held: revisit at the Feb 15, 2027 review using this site's sump and dehumidifier page impressions.
+
 ## How the site works
 - Static site. Edit sources, run `python3 build.py`, commit BOTH sources and `public/`, push to `main`.
 - Cloudflare Pages serves `public/` (no build command). Pushing to `main` deploys in ~1 minute.

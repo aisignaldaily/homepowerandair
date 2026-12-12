@@ -1,0 +1,29 @@
+# Topic log (Home Power and Air)
+
+Earlier entries live at the end of research/pain-gaps.md ("Topic log"). New entries go here.
+
+## 2026-12-12 (daily run)
+Live guides before this run: 3 (no refresh slot: site under 30 guides, oldest guide 1 day old).
+
+Autocomplete: suggestqueries.google.com and api.bing.com were refused again from the cloud runner (proxy 403, WebFetch permission withdrawn). Topic choice used the phrasing pulled on 2026-12-11 (CLAUDE.md "Standby generators" and "Basement backup power") plus the Bing Webmaster volumes (whole house generator ~4.0K, sump pump battery backup ~824). Both are Dec-Mar season topics.
+
+### Published: "Is a Whole House Generator Worth It?" (home-backup)
+- Exact wording: "is a whole house generator worth it" (Google autocomplete 2026-12-11, plus reddit variant).
+- Top results read: Angi, ConsumerAffairs, HomeAdvisor cost page, Generac support FAQ, Cummins cost page (Bob Vila and Tom's Guide not reachable this run).
+- What they lack: no battery or power station comparison (Angi, ConsumerAffairs); no fuel cost per hour or 10-year math; no outage-frequency break-even; cost ranges contradict each other and mix installation-only with whole-job figures; resale claims without a named study.
+- Our information gain: 10-year cost-to-own with assumptions; "what each source says" table where cost sources disagree; cost-per-outage-hour table from EIA 2024 outage data; cross-type table (3 generators + 2 batteries) with runtime and fuel use; owner-complaint pattern (new pain gap 6); "What we couldn't verify" line.
+- Pain gaps used: surge (AC/well pump start), new gap 6 (service and failure-to-start).
+
+### Published: "Sump Pump Battery Backup vs Power Station" (outage-prep)
+- Exact wording: "sump pump battery backup vs power station" (topic list; Bing Webmaster "sump pump battery backup" ~824 impressions; Google "best sump pump battery backup" seen 2026-12-12 in CLAUDE.md).
+- Top results read: Anker SOLIX blog, Bluetti blog, Jackery and EcoFlow blogs (brand pages dominate the SERP).
+- What they lack: single-brand only, no cross-brand table; no start-up surge math; no 10-year cost incl. battery replacement; runtime math without stated duty cycle; Anker barely mentions primary-pump failure.
+- Our information gain: cross-type table (4 backup pumps + 3 stations) with "covers a dead primary pump?" column; surge math from EWEB; runtime by duty cycle worked example + chart; 10-year cost; sources-disagree note on Wayne ESP25 flow.
+- Pain gaps used: 2 (surge), 3 (UPS switchover), new 7 (battery replacement and runtime).
+
+### Runner-ups for next runs
+- "best crawl space dehumidifier for 1500 sq ft" (dehumidifiers hub has no guides; Bing ~952 for crawl space dehumidifier) — strong next pick.
+- "standby generator sizing calculator" (both engines; tool idea) and "generac vs kohler whole house generator" (Google). Don't write two generator guides in a row.
+- "what size power station to run a sump pump" is now covered inside today's sump guide; refresh rather than duplicate.
+- "best sump pump battery backup system" (Google): partly covered; a narrow follow-up could focus on high-inflow pits.
+- "best mini split for 500 sq ft / 600 sq ft (BTU table)" for the mini-splits hub.

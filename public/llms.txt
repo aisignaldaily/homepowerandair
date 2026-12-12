@@ -7,7 +7,11 @@ Independent buying guides by Raheel, researched from maker specifications, price
 ## Power stations
 - [Best Portable Power Station for CPAP (Nights per Charge, With the Math)](https://homepowerandair.com/guides/best-portable-power-station-for-cpap/): A CPAP uses about 7-34W depending on the humidifier and heated tube, so a 288Wh station lasts about 1-4 nights and a 1,000Wh station about 3-15. Eight quiet models compared, with the math and the fan-noise figures makers publish.
 
+## Home backup
+- [Is a Whole House Generator Worth It? The 10-Year Math vs a Home Battery](https://homepowerandair.com/guides/is-a-whole-house-generator-worth-it/): A 22kW standby generator costs about $13,000 installed and roughly $17,700 to $20,000 over 10 years. It's worth it if you lose power for days at a time or need heat, AC or a well pump through long outages. For a few hours a year, a home battery or power station costs less.
+
 ## Outage prep
+- [Sump Pump Battery Backup vs Power Station: Which Keeps a Basement Dry?](https://homepowerandair.com/guides/sump-pump-battery-backup-vs-power-station/): A dedicated battery backup sump pump ($179 to $719) beats a power station for flood protection because it also covers a failed primary pump and switches on by itself. A 1,000Wh+ power station makes sense if you already want one for the fridge and your pit only runs a few minutes an hour.
 - [What Size Power Station Do I Need to Run a Refrigerator?](https://homepowerandair.com/guides/what-size-power-station-to-run-a-refrigerator/): Most home fridges need a power station with at least 1,000W continuous output, a surge rating that covers the compressor's start-up, and about 1,000-2,000Wh of battery for a day. Here is the math, with 11 models compared.
 
 ## Mini splits

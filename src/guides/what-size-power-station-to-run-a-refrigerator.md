@@ -56,7 +56,7 @@ Match the size to how long your outages last:
 
 - **A few hours (short outages):** 768-1,152Wh, such as the BLUETTI AC70, Jackery Explorer 1000 v2, EcoFlow DELTA 3 Plus or BLUETTI AC180.
 - Overnight to a full day: about 2,000Wh, or a 1,000Wh unit you can recharge from solar during the day.
-- Several days, or fridge plus freezer, sump pump and lights: 3,800Wh and up (Anker SOLIX F3800 Plus, EcoFlow DELTA Pro 3 or DELTA Pro Ultra), usually expandable with extra batteries.
+- Several days, or fridge plus freezer, sump pump and lights: 3,800Wh and up (Anker SOLIX F3800 Plus, EcoFlow DELTA Pro 3 or DELTA Pro Ultra), usually expandable with extra batteries. If your outages run for days, compare that with a standby generator in [is a whole house generator worth it](/guides/is-a-whole-house-generator-worth-it/). Protecting a basement too? See [sump pump battery backup vs a power station](/guides/sump-pump-battery-backup-vs-power-station/).
 
 Adding a freezer, Wi-Fi and lights? Use the [power station size calculator](/power-station-size-calculator/), which adds the largest motor's start-up surge to everything else.
 

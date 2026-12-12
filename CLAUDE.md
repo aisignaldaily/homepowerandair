@@ -76,3 +76,19 @@ Home-backup hub. PRIORITY in Dec-Mar: Bing Webmaster keyword research (Sep 11-De
 
 ## Basement backup power (added 2026-12-12; instead of a separate basement site for now)
 Outage-prep hub, winter-storm and spring-rain season. Google autocomplete shows buying intent: "best sump pump battery backup", "best sump pump battery backup system", "best sump pump for heavy rain", "best sump pump alarm"; also "water in basement after rain". Write power-side guides only: sump pump battery backup systems vs a power station, "what size power station to run a sump pump" (show the start-surge math), sump alarm/Wi-Fi monitors. Plumbing install and pit work by a licensed plumber where code requires; never promise a dry basement. Bing Webmaster (same period, US): "sump pump battery backup" ~820, "crawl space dehumidifier" ~950, "basement dehumidifier" ~330. Dehumidifiers fit the "Air" in this site's name: crawl space and basement dehumidifier buying guides (sized by sq ft and pints/day, energy use math) are in scope; add an air/dehumidifier hub in build.py when the first one is written. Record impressions for these pages: they are the demand test for a possible basement/crawl space site at the Feb 15 review.
+
+## Every-guide gate (added 2026-12-12; must pass before publishing or refreshing)
+Why: Google's 2026 core updates hit affiliate sites hardest. The losers were templated "best X" roundups and spec-scraped pages that add nothing the maker couldn't write. Winners had original data, useful tools and front-loaded answers. AI answer engines cite pages that answer in the first ~100 words, are fresh, and are mentioned elsewhere. If a guide can't pass this gate, skip the topic.
+1. Pain gap (required): use at least one relevant pain gap from research/pain-gaps.md as a table column, an H2 section or the guide's angle (e.g. fan noise, subscription cost, warranty fine print, fumes, waste water). Summarize the owner-complaint pattern in our own words with the evidence links. Never call it our testing. If no pain gap fits, note why in research/topic-log.md. If you find a new recurring complaint (3+ owners, 2+ brands), add it to pain-gaps.md.
+2. Information gain (required): before writing, read the top 3-5 results for the exact query (WebSearch/WebFetch) and list in topic-log.md what they lack. The guide must add at least two of the following:
+   - an original cross-brand table with a column the top results don't have;
+   - cost-to-own math with assumptions shown;
+   - a "what each brand says" table where sources disagree;
+   - the owner-complaint pattern;
+   - a worked example or calculator link;
+   - a clearly labelled "What we couldn't verify" line.
+   No spec dumps; no "best X under $Y" list without its own data.
+3. Answer first (AEO): the first 100 words answer the exact search question with a specific number or recommendation and who it fits. Every H2 is a searcher question answered in its first sentence. FAQ uses searcher wording (FAQPage schema comes from the build). Numbers carry units and a linked source.
+4. Freshness: visible updated date; refreshes re-check every price, spec and link; add a one-line "What changed" note.
+5. Honesty: "researched from specs, prices and owner feedback". No invented testing, reviews, quotes or results. Maker claims are labelled as claims.
+6. After publishing, the guide is reachable from its hub page and from 1-2 related guides, and the social kit includes one helpful forum-style answer with no link.

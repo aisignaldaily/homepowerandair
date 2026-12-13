@@ -86,7 +86,7 @@ That's the honest test. At $161 an hour, you're paying for insurance against the
 
 Buy one if outages in your area regularly run past a day, you're on a well (no power, no water), you work from home and can't lose a day, or someone depends on powered medical equipment. Natural gas service makes it easier: no tank, no refills, no running out on day four.
 
-Skip it if your outages are short and rare, you plan to move within about five years, or you only care about the fridge, the CPAP and the sump. A 1-2 kWh power station covers those for a few hundred dollars; see [what size power station runs a refrigerator](/guides/what-size-power-station-to-run-a-refrigerator/) and our [CPAP picks](/guides/best-portable-power-station-for-cpap/). Basement worries? [Sump pump battery backup vs a power station](/guides/sump-pump-battery-backup-vs-power-station/) walks through that one.
+Skip it if your outages are short and rare, you plan to move within about five years, or you only care about the fridge, the CPAP and the sump. A 1-2 kWh power station covers those for a few hundred dollars (our [home backup power station picks](/guides/best-power-station-for-home-backup/) size it with a furnace too); see [what size power station runs a refrigerator](/guides/what-size-power-station-to-run-a-refrigerator/) and our [CPAP picks](/guides/best-portable-power-station-for-cpap/). Basement worries? [Sump pump battery backup vs a power station](/guides/sump-pump-battery-backup-vs-power-station/) walks through that one.
 
 A middle path many people miss: a smaller battery kit on a smart panel for the short outages, plus a portable generator for the rare long one. It's more hands-on, but cheaper than either big install.
 

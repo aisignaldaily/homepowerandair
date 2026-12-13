@@ -65,7 +65,7 @@ For most people, **500-1,000Wh** is the sweet spot:
 - A long weekend, or outages with the humidifier on: 512-768Wh (EcoFlow RIVER 520 Gen4, BLUETTI AC70).
 - Multi-day outages, or CPAP plus phone, lights and a fan: about 1,000Wh (Jackery Explorer 1000 v2, EcoFlow DELTA 3 Plus, BLUETTI AC180), or a smaller unit with a solar panel.
 
-Running a fridge too? See [what size power station you need for a refrigerator](/guides/what-size-power-station-to-run-a-refrigerator/), then add everything up in the [power station size calculator](/power-station-size-calculator/).
+Running a fridge too? See [what size power station you need for a refrigerator](/guides/what-size-power-station-to-run-a-refrigerator/), then add everything up in the [power station size calculator](/power-station-size-calculator/). Backing up the whole kitchen and the furnace blower too? Our [best power station for home backup](/guides/best-power-station-for-home-backup/) guide does that math.
 
 ### Good for / Skip it if
 

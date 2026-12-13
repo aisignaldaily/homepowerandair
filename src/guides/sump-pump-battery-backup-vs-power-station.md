@@ -87,7 +87,7 @@ Two cautions. EcoFlow itself [describes its EPS mode as meant for non-critical l
 
 Skip it if your basement is finished, your pit runs often even without rain, or you're away from home a lot. Those are the cases where an automatic second pump matters more than more battery. If you already own a power station, keep it, but add a 12V backup pump anyway; they solve different failures.
 
-For long, frequent outages with a busy pit, neither battery option holds out for days. That's where a whole-house setup earns its cost; we ran the numbers in [is a whole house generator worth it](/guides/is-a-whole-house-generator-worth-it/).
+For long, frequent outages with a busy pit, neither battery option holds out for days. That's where a whole-house setup earns its cost; we ran the numbers in [is a whole house generator worth it](/guides/is-a-whole-house-generator-worth-it/). Damp air rather than flooding? See the [best crawl space dehumidifier for 1,500 sq ft](/guides/best-crawl-space-dehumidifier-for-1500-sq-ft/).
 
 **Price check (Dec 12, 2026):** cheapest backup pump we found was the Basement Watchdog Emergency at $179 (Abt, in store or by phone), battery extra. Cheapest station with enough surge for a 1/3 HP pump: BLUETTI AC180 at $499 on Bluetti's site.
 

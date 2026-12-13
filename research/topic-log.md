@@ -29,3 +29,26 @@ Autocomplete: suggestqueries.google.com and api.bing.com were refused again from
 - "best mini split for 500 sq ft / 600 sq ft (BTU table)" for the mini-splits hub.
 
 PRIORITY (revenue review 2026-12-13, storm season): 1) best power station for home backup (whole-fridge-furnace day math) 2) how to prepare for a winter power outage checklist (links to calculators) 3) whole house generator cost installed 4) best crawl space dehumidifier for 1500 sq ft.
+
+## 2026-12-13 (daily run, Sunday: no refresh slot)
+Live guides before this run: 5. Autocomplete: suggestqueries.google.com and api.bing.com were refused again (WebFetch permission request withdrawn, unattended run). Topic choice used the 2026-12-13 revenue-review priority list, Bing Webmaster volumes (portable power station ~4.2K, crawl space dehumidifier ~952) and the stored searcher wording. Both are Dec-Mar season topics; different hubs.
+
+### Published: "Best Power Station for Home Backup: What Size Runs a Day?" (power-stations, becomes the hub pillar)
+- Exact wording: "best power station for home backup" (topic list; revenue review priority 1).
+- Top results read (WebSearch, Dec 13): the first page is dominated by templated "10 Best Portable Power Stations for Home Backup (Month 2026)" roundups on unrelated domains (findingdulcinea, mayfairfarms, ofzenandcomputing, backuppowerhub, acfc.org...).
+- What they lack: no daily-load math, no furnace blower load, no start-up surge check for fridge + furnace together, no price per usable kWh, no stock status, no transfer-switch path per model, surge claims taken at face value.
+- Our information gain: load table with assumptions; hours per charge for 11 models with and without a furnace (chart); 3,600W start-up check column; price-per-usable-kWh table; stock as of Dec 13; "what we couldn't verify" line.
+- Pain gaps used: 2 (surge: Elite 200 V2 resistive-only, F3800 Plus not stated), 3 (switchover).
+
+### Published: "Best Crawl Space Dehumidifier for 1500 Sq Ft (Size + Cost)" (dehumidifiers, first guide in hub = pillar)
+- Exact wording: "best crawl space dehumidifier for 1500 sq ft" (topic list; Bing ~952 for "crawl space dehumidifier").
+- Top results read: Bob Vila, Family Handyman, PopSci, Sylvane "best of 2026".
+- What they lack: running cost per month at an EIA price (Bob Vila only rough); warranty fine print (shipping, labor years); low-temperature limits; 80°F vs 65°F rating explanation for 1,500 sq ft; makers' conflicting coverage claims; owner complaints.
+- Our information gain: cross-brand table with "covers 1,500 by its own claim", low-temp limit and warranty columns; monthly and 5-year cost math (chart); AHAM vs portable test explanation; owner-complaint pattern (new pain gap 8); couldn't-verify line.
+
+### Runner-ups for next runs
+- "whole house generator cost installed" (home-backup; revenue review priority 3) — next run's home-backup slot.
+- "how to prepare for a winter power outage checklist" (outage-prep; priority 2).
+- "best basement dehumidifier" and "crawl space dehumidifier cost to run per month" (dehumidifiers; the second is partly covered in today's guide: link rather than duplicate).
+- "best mini split for 500 sq ft / 600 sq ft" (mini-splits hub has one guide).
+- "best power station under $1,000" (power-stations; today's table has the data).

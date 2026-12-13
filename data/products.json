@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "notes": "Figures from each maker's own product page on the date checked. null = the page did not state it. Prices change often; show them 'as of' the date checked.",
  "products": [
   {
@@ -21,12 +21,12 @@
    "noise": "<30 dB at 600W, <40 dB at 1,200W",
    "weight_lb": 27.6,
    "warranty_yr": 5,
-   "status": "sold out on maker page (pre-order)",
+   "status": "pre-order",
    "url": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station",
    "sources": [
     "https://us.ecoflow.com/products/delta-3-plus-portable-power-station"
    ],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "id": "anker-solix-c1000",
@@ -100,12 +100,12 @@
    "noise": "45 dB in silent charging mode",
    "weight_lb": 35.3,
    "warranty_yr": 5,
-   "status": "in stock",
+   "status": "add to cart",
    "url": "https://www.bluettipower.com/products/ac180",
    "sources": [
     "https://www.bluettipower.com/products/ac180"
    ],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "id": "bluetti-ac70",
@@ -231,13 +231,13 @@
    "weight_lb": 113.54,
    "warranty_yr": 5,
    "warranty_note": "3 standard + 2 with app registration",
-   "status": "sold out",
+   "status": "sold out, restock TBD",
    "expandable_wh": 48000,
    "url": "https://us.ecoflow.com/products/delta-pro-3-portable-power-station",
    "sources": [
     "https://us.ecoflow.com/products/delta-pro-3-portable-power-station"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "id": "ecoflow-delta-pro-ultra",
@@ -258,13 +258,14 @@
    "noise": "silent under 2,000W for up to 30 min (maker)",
    "weight_lb": 181.8,
    "warranty_yr": 5,
-   "status": "in stock",
+   "status": "orderable",
    "url": "https://us.ecoflow.com/products/delta-pro-ultra",
    "sources": [
     "https://us.ecoflow.com/products/delta-pro-ultra",
+    "https://us.ecoflow.com/collections/delta-pro-ultra",
     "https://us.ecoflow.com/collections/delta-pro-ultra"
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-13",
    "bundles": {
     "DELTA Pro Ultra + Extra Battery + Smart Home Panel 2 (12 kWh)": {
      "price": 6999,
@@ -279,7 +280,7 @@
    "brand": "Anker SOLIX",
    "model": "F3800 Plus",
    "category": "home-backup",
-   "price": null,
+   "price": 4799,
    "regular_price": null,
    "wh": 3840,
    "ac_w": 6000,
@@ -293,14 +294,15 @@
    "noise": null,
    "weight_lb": 136.7,
    "warranty_yr": 5,
-   "status": "price varies by bundle",
+   "status": "$4,799 on eufy store; sold out on ankersolix.com; surge not stated",
    "expandable_wh": 53800,
    "url": "https://www.ankersolix.com/products/f3800-plus",
    "sources": [
     "https://www.ankersolix.com/products/f3800-plus",
-    "https://www.ankersolix.com/products/f3800-plus-edm"
+    "https://www.ankersolix.com/products/f3800-plus-edm",
+    "https://www.eufy.com/products/f3800-plus"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "id": "jackery-explorer-300-v2",
@@ -763,6 +765,304 @@
     "https://www.abt.com/Zoeller-Aquanot-Fit-508-Professional-Series-Battery-Backup-Pump-System-5080014/p/143196.html"
    ],
    "checked": "2026-12-12"
+  },
+  {
+   "id": "anker-solix-c2000-gen2",
+   "brand": "Anker SOLIX",
+   "model": "C2000 Gen 2",
+   "category": "power-station",
+   "price": 1498,
+   "regular_price": null,
+   "wh": 2048,
+   "ac_w": 2400,
+   "surge_w": 4000,
+   "volts": "120V",
+   "chemistry": "LFP",
+   "cycles": "4,000 to 80%",
+   "ups_ms": "10",
+   "noise": "30 dB under 1,000W (maker)",
+   "weight_lb": 41.7,
+   "warranty_yr": null,
+   "status": "orders from Dec 1 ship in 8-15 weeks (maker)",
+   "url": "https://www.ankersolix.com/products/c2000-gen2",
+   "sources": [
+    "https://www.ankersolix.com/products/c2000-gen2",
+    "https://www.eufy.com/products/c2000-gen2"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "bluetti-elite-200-v2",
+   "brand": "BLUETTI",
+   "model": "Elite 200 V2",
+   "category": "power-station",
+   "price": 949,
+   "regular_price": null,
+   "wh": 2080,
+   "ac_w": 2600,
+   "surge_w": null,
+   "volts": "120V",
+   "chemistry": "LFP",
+   "cycles": null,
+   "ups_ms": null,
+   "noise": "16 dB at low loads (maker)",
+   "weight_lb": null,
+   "warranty_yr": 5,
+   "status": "ships early January; 3,900W Power Lifting is for resistive loads only",
+   "url": "https://www.bluettipower.com/products/elite-200-v2-portable-power-station",
+   "sources": [
+    "https://www.bluettipower.com/products/elite-200-v2-portable-power-station?aff=2"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "bluetti-apex-300",
+   "brand": "BLUETTI",
+   "model": "Apex 300",
+   "category": "home-backup",
+   "price": 1699,
+   "regular_price": null,
+   "wh": 2764.8,
+   "ac_w": 3840,
+   "surge_w": 7680,
+   "volts": "120V/240V",
+   "chemistry": "LFP",
+   "cycles": "6,000+ to 80%",
+   "ups_ms": "0",
+   "noise": null,
+   "weight_lb": null,
+   "warranty_yr": null,
+   "status": "out of stock",
+   "url": "https://www.bluettipower.com/products/apex-300-500w",
+   "sources": [
+    "https://www.bluettipower.com/products/apex-300-500w",
+    "https://www.bluettipower.com/pages/Apex300-home-backup-power"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "jackery-explorer-3000-v2",
+   "brand": "Jackery",
+   "model": "Explorer 3000 v2",
+   "category": "power-station",
+   "price": 1499,
+   "regular_price": null,
+   "wh": 3072,
+   "ac_w": 3600,
+   "surge_w": 7200,
+   "volts": "120V",
+   "chemistry": "LFP",
+   "cycles": "4,000 to 70%",
+   "ups_ms": "~10 or <=20 (page conflicts)",
+   "noise": null,
+   "weight_lb": 59.52,
+   "warranty_yr": 5,
+   "status": "sold out",
+   "url": "https://www.jackery.com/products/explorer-3000-v2-portable-power-station",
+   "sources": [
+    "https://www.jackery.com/products/explorer-3000-v2-portable-power-station"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "jackery-explorer-5000-plus",
+   "brand": "Jackery",
+   "model": "Explorer 5000 Plus",
+   "category": "home-backup",
+   "price": 3499,
+   "regular_price": null,
+   "wh": 5040,
+   "ac_w": 7200,
+   "surge_w": 14400,
+   "volts": "120V/240V",
+   "chemistry": "LFP",
+   "cycles": "4,000 to 70%",
+   "ups_ms": "<20 (0 ms online UPS)",
+   "noise": "about 30 dB quiet mode, 51.7 dB full load (maker)",
+   "weight_lb": 134.5,
+   "warranty_yr": 5,
+   "status": "unit sold out; $5,159 bundle with two 500W panels orderable",
+   "url": "https://jackery.com/products/jackery-explorer-5000-plus",
+   "sources": [
+    "https://jackery.com/products/jackery-explorer-5000-plus"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "alorair-sentinel-hdi90",
+   "brand": "AlorAir",
+   "model": "Sentinel HDi90",
+   "category": "dehumidifier",
+   "price": 1147,
+   "regular_price": null,
+   "pints_day": 90,
+   "pints_rating": "80°F/60% (AHAM)",
+   "coverage_sqft": 2600,
+   "pump": "built in",
+   "min_temp_f": 33.8,
+   "noise": "under 58 dBA",
+   "watts": null,
+   "l_per_kwh": 2.69,
+   "warranty": "1 yr parts/labor, 3 yr coil, 5 yr compressor (Sylvane); AlorAir site 6-yr limited, labor years 1-2 only",
+   "url": "https://www.sylvane.com/collections/energy-star-dehumidifiers/products/alorair-sentinel-90-pint-crawl-space-basement-water-damage-dehumidifier-2600-square-feet",
+   "sources": [
+    "https://www.sylvane.com/collections/energy-star-dehumidifiers/products/alorair-sentinel-90-pint-crawl-space-basement-water-damage-dehumidifier-2600-square-feet"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "aprilaire-e070",
+   "brand": "Aprilaire",
+   "model": "E070",
+   "category": "dehumidifier",
+   "price": 1395,
+   "regular_price": 1769.99,
+   "pints_day": 70,
+   "pints_rating": "80°F/60% (AHAM)",
+   "coverage_sqft": 2200,
+   "pump": "no (sold separately)",
+   "min_temp_f": 40,
+   "noise": "53 dB",
+   "watts": 696,
+   "l_per_kwh": null,
+   "warranty": "5-year replacement, 1-year parts",
+   "url": "https://www.sylvane.com/collections/large-room-dehumidifiers/products/aprilaire-e070-70-pint-dehumidifier",
+   "sources": [
+    "https://www.sylvane.com/collections/large-room-dehumidifiers/products/aprilaire-e070-70-pint-dehumidifier"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "aprilaire-e080",
+   "brand": "Aprilaire",
+   "model": "E080 (+ Model 76 control bundle)",
+   "category": "dehumidifier",
+   "price": 1727,
+   "regular_price": 1780,
+   "pints_day": 80,
+   "pints_rating": "80°F/60% (AHAM)",
+   "coverage_sqft": 4400,
+   "pump": "no",
+   "min_temp_f": 40,
+   "noise": "45 dBA",
+   "watts": null,
+   "l_per_kwh": 2.8,
+   "warranty": "5 years",
+   "url": "https://www.sylvane.com/products/aprilaire-e080-80-pint-crawlspace-dehumidifier-wall-mount-control",
+   "sources": [
+    "https://www.sylvane.com/products/aprilaire-e080-80-pint-crawlspace-dehumidifier-wall-mount-control"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "santa-fe-compact70",
+   "brand": "Santa Fe",
+   "model": "Compact70",
+   "category": "dehumidifier",
+   "price": 1365,
+   "regular_price": 1689.99,
+   "pints_day": 70,
+   "pints_rating": "80°F/60% (AHAM)",
+   "coverage_sqft": 2600,
+   "pump": "no (optional)",
+   "min_temp_f": 49,
+   "noise": "55 dB",
+   "watts": 580,
+   "l_per_kwh": 1.96,
+   "warranty": "5 yr complete + 6 yr component",
+   "url": "https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/santa-fe-compact70-dehumidifier",
+   "sources": [
+    "https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/santa-fe-compact70-dehumidifier"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "dri-eaz-phd-200",
+   "brand": "Dri-Eaz",
+   "model": "PHD 200",
+   "category": "dehumidifier",
+   "price": 1619.95,
+   "regular_price": 1709,
+   "pints_day": 74,
+   "pints_rating": "80°F/60% (AHAM)",
+   "coverage_sqft": 1300,
+   "pump": "built in, 3 ft lift",
+   "min_temp_f": 45,
+   "noise": "60 dB",
+   "watts": 744,
+   "l_per_kwh": null,
+   "warranty": "1 yr parts and labor",
+   "url": "https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/dri-eaz-phd-200-dehumidifier",
+   "sources": [
+    "https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/dri-eaz-phd-200-dehumidifier"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "alorair-sentinel-hdi65s",
+   "brand": "AlorAir",
+   "model": "Sentinel HDi65S",
+   "category": "dehumidifier",
+   "price": 604.53,
+   "regular_price": 755.66,
+   "pints_day": 55,
+   "pints_rating": "80°F/60% (AHAM)",
+   "coverage_sqft": 1300,
+   "pump": "built in, 19.6 ft lift",
+   "min_temp_f": 33.8,
+   "noise": "50 dBA (AlorAir), 52 dB (Sylvane)",
+   "watts": 472,
+   "l_per_kwh": 2.4,
+   "warranty": "AlorAir: 6-yr limited; Sylvane: 1/3/5 yr",
+   "url": "https://alorair.com/product/alorair-sentinel-hdi65s",
+   "sources": [
+    "https://alorair.com/product/alorair-sentinel-hdi65s"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "alorair-sentinel-hd55s",
+   "brand": "AlorAir",
+   "model": "Sentinel HD55S",
+   "category": "dehumidifier",
+   "price": 648.66,
+   "regular_price": null,
+   "pints_day": 55,
+   "pints_rating": "80°F/60% (AHAM)",
+   "coverage_sqft": 1300,
+   "pump": "no, gravity drain",
+   "min_temp_f": 33.8,
+   "noise": "52 dB",
+   "watts": null,
+   "l_per_kwh": 2.4,
+   "warranty": "1 yr parts/labor, 3 yr coil, 5 yr compressor (Sylvane)",
+   "url": "https://www.sylvane.com/collections/alorair-dehumidifiers/products/alorair-sentinel-55-pint-crawl-space-basement-dehumidifier-drain-hose-1300-square-feet-white",
+   "sources": [
+    "https://www.sylvane.com/collections/alorair-dehumidifiers/products/alorair-sentinel-55-pint-crawl-space-basement-dehumidifier-drain-hose-1300-square-feet-white"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "frigidaire-fhdp5033y1",
+   "brand": "Frigidaire",
+   "model": "FHDP5033Y1 (portable)",
+   "category": "dehumidifier",
+   "price": 299.99,
+   "regular_price": null,
+   "pints_day": 50,
+   "pints_rating": "65°F DOE portable test",
+   "coverage_sqft": 1200,
+   "pump": "built in",
+   "min_temp_f": 41,
+   "noise": "49-51.5 dB",
+   "watts": 593,
+   "l_per_kwh": 2.01,
+   "warranty": "1 yr",
+   "url": "https://www.sylvane.com/collections/energy-star-dehumidifiers/products/frigidaire-high-humidity-50-pint-energy-star-dehumidifier",
+   "sources": [
+    "https://www.sylvane.com/collections/energy-star-dehumidifiers/products/frigidaire-high-humidity-50-pint-energy-star-dehumidifier"
+   ],
+   "checked": "2026-12-13"
   }
  ]
 }

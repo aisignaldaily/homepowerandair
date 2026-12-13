@@ -27,3 +27,5 @@ Autocomplete: suggestqueries.google.com and api.bing.com were refused again from
 - "what size power station to run a sump pump" is now covered inside today's sump guide; refresh rather than duplicate.
 - "best sump pump battery backup system" (Google): partly covered; a narrow follow-up could focus on high-inflow pits.
 - "best mini split for 500 sq ft / 600 sq ft (BTU table)" for the mini-splits hub.
+
+PRIORITY (revenue review 2026-12-13, storm season): 1) best power station for home backup (whole-fridge-furnace day math) 2) how to prepare for a winter power outage checklist (links to calculators) 3) whole house generator cost installed 4) best crawl space dehumidifier for 1500 sq ft.

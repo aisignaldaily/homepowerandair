@@ -1,0 +1,82 @@
+---
+title: Solar Payback Calculator (No Federal Credit in 2026) | Home Power and Air
+description: How many years until rooftop solar pays for itself at your electricity price, now that the 30% federal credit has ended. Your quote, your rate, every assumption shown.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / Solar payback</p>
+<h1>Solar payback calculator: how many years until solar pays for itself?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Put in your installer's quote and your electricity price. You'll get the years to break even and what you'd save over 25 years. The defaults are examples, so swap in your own numbers.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<p><strong>No federal credit for systems you buy.</strong> The 30% federal credit for homeowner-owned solar (section 25D) isn't allowed for any expenditures made after December 31, 2025 (<a href="https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb">IRS</a>). This calculator assumes no federal credit. If your state or utility pays a rebate, enter it below.</p>
+<div class="calc">
+<h3 style="margin-top:0">Your system</h3>
+<div class="calc-grid">
+<div><label for="sp-kw">System size (kW)</label><input id="sp-kw" type="number" min="0" step="0.1" value="8"><div class="hint">Example only. Use the size on your quote.</div></div>
+<div><label for="sp-ppw">Installed price per watt ($/W)</label><input id="sp-ppw" type="number" min="0" step="0.01" value="2.57"><div class="hint">$2.57/W was the median quote on EnergySage in the first half of 2026, before incentives (<a href="https://www.energysage.com/news/home-energy-market-h1-2026-highlights/">EnergySage</a>). Quotes vary a lot by state and installer.</div></div>
+<div><label for="sp-reb">State or utility rebates ($)</label><input id="sp-reb" type="number" min="0" value="0"><div class="hint">Check your state energy office and utility. Leave at 0 if there aren't any.</div></div>
+<div><label for="sp-yield">Yearly production per kW (kWh)</label><input id="sp-yield" type="number" min="0" value="1300"><div class="hint">Placeholder. Get the real figure for your address and roof from NREL's free <a href="https://pvwatts.nrel.gov/">PVWatts</a>: annual kWh ÷ system kW.</div></div>
+</div>
+<h3>Your electricity</h3>
+<div class="calc-grid">
+<div><label for="sp-state">State (fills in the average price)</label><select id="sp-state"></select><div class="hint">Average residential price, January to September 2026 (<a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b">EIA Table 5.6.B</a>). Your bill's rate is better.</div></div>
+<div><label for="sp-rate">Your electricity price (¢/kWh)</label><input id="sp-rate" type="number" min="0" step="0.01" value="18.19"></div>
+<div><label for="sp-credit">Value of your solar power (% of your price)</label><input id="sp-credit" type="number" min="0" max="100" value="100"><div class="hint">100% if your utility credits exports at the full retail rate. Lower it if exports earn less, which is common under newer net metering rules. Ask your utility.</div></div>
+<div><label for="sp-esc">Electricity price rise per year (%)</label><input id="sp-esc" type="number" min="-5" step="0.1" value="2"><div class="hint">An assumption, not a forecast. Try 0% to see the cautious case.</div></div>
+<div><label for="sp-deg">Panel output loss per year (%)</label><input id="sp-deg" type="number" min="0" step="0.1" value="0.5"><div class="hint">An assumption. Check the degradation figure in your panel warranty.</div></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="sp-net">–</b><span>cost after rebates</span></div>
+<div><b id="sp-y1">–</b><span>savings in year 1</span></div>
+<div><b id="sp-pb">–</b><span>years to break even</span></div>
+<div><b id="sp-25">–</b><span>net savings over 25 years</span></div>
+</div>
+<p class="calc-note" id="sp-note"></p>
+<svg id="sp-chart" viewBox="0 0 600 180" role="img" aria-label="Cumulative savings minus system cost, by year" style="width:100%;height:auto;margin-top:8px"></svg>
+<p class="calc-note">Bars show cumulative savings minus what you paid, year by year. Green means solar has paid for itself.</p>
+</div>
+
+<h2>How the math works</h2>
+<ul>
+<li><strong>Cost:</strong> kW × 1,000 × price per watt, minus rebates. No federal credit.</li>
+<li><strong>Year-1 savings:</strong> kW × yearly production per kW × your price × the value percentage.</li>
+<li><strong>Each later year:</strong> output drops by the loss rate and your price rises by the yearly rise.</li>
+<li><strong>Break-even:</strong> the first year cumulative savings pass what you paid.</li>
+</ul>
+<p>Some things are left out because they're hard to price for everyone: loan interest, inverter replacement (often once, around years 10 to 15), roof work, and any change in home value. Each one can push break-even later. If you finance, ask for the total of all payments and use that as your cost.</p>
+
+<h2>When solar usually doesn't pay off</h2>
+<p>It's often a poor deal if your roof is shaded most of the day, your electricity is cheap (much of the middle of the country is around 13 to 15¢), your roof needs replacing in the next few years, or you expect to move before break-even. Run the calculator with 0% price rise and a lower export value to see the cautious case.</p>
+<p>Roof work and connecting to the grid need a licensed installer and your utility's permission (interconnection). Get at least three written quotes and compare them by price per watt.</p>
+
+<h2>Related</h2>
+<ul>
+<li><a href="/solar-generators/">Solar guides</a></li>
+<li><a href="/battery-vs-generator-cost-calculator/">Battery vs generator: 10-year cost</a></li>
+<li><a href="/outage-runtime-calculator/">How long will a power station run?</a></li>
+</ul>
+<p class="small-note">Sources checked December 13, 2026: IRS FAQ on section 25D; EIA Electric Power Monthly Table 5.6.B (residential, year-to-date through September 2026); EnergySage H1 2026 Marketplace Report. Estimates only, not financial advice.</p>
+</div>
+<script>
+(function(){
+var S={"U.S. average":18.19,"Alabama":16.53,"Alaska":27.38,"Arizona":15.30,"Arkansas":13.85,"California":32.35,"Colorado":16.92,"Connecticut":27.44,"Delaware":18.08,"District of Columbia":24.96,"Florida":15.25,"Georgia":15.58,"Hawaii":46.64,"Idaho":13.14,"Illinois":19.22,"Indiana":17.04,"Iowa":14.60,"Kansas":15.33,"Kentucky":14.12,"Louisiana":13.28,"Maine":30.33,"Maryland":21.34,"Massachusetts":30.27,"Michigan":21.88,"Minnesota":16.54,"Mississippi":14.98,"Missouri":14.49,"Montana":14.28,"Nebraska":13.03,"Nevada":13.35,"New Hampshire":27.12,"New Jersey":24.14,"New Mexico":15.53,"New York":29.17,"North Carolina":15.00,"North Dakota":12.62,"Ohio":18.84,"Oklahoma":14.01,"Oregon":15.49,"Pennsylvania":21.24,"Rhode Island":29.14,"South Carolina":15.97,"South Dakota":14.75,"Tennessee":13.73,"Texas":16.01,"Utah":13.21,"Vermont":24.02,"Virginia":17.03,"Washington":14.47,"West Virginia":15.64,"Wisconsin":19.09,"Wyoming":14.09};
+var $=function(i){return document.getElementById(i)};function v(i){return parseFloat($(i).value)||0}
+function m(x){return (x<0?"−$":"$")+Math.round(Math.abs(x)).toLocaleString()}
+var sel=$("sp-state");Object.keys(S).forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=k+" ("+S[k].toFixed(2)+"¢)";sel.appendChild(o)});
+sel.addEventListener("change",function(){$("sp-rate").value=S[sel.value];calc()});
+function calc(){
+var cost=Math.max(0,v("sp-kw")*1000*v("sp-ppw")-v("sp-reb"));
+var kwh=v("sp-kw")*v("sp-yield"),rate=v("sp-rate")/100,val=v("sp-credit")/100,esc=v("sp-esc")/100,deg=v("sp-deg")/100;
+var cum=0,pb=null,y1=0,series=[];
+for(var y=1;y<=25;y++){var s=kwh*Math.pow(1-deg,y-1)*rate*Math.pow(1+esc,y-1)*val;if(y==1)y1=s;cum+=s;if(pb===null&&cum>=cost&&cost>0){var prev=cum-s;pb=(y-1)+(cost-prev)/s}series.push(cum-cost)}
+$("sp-net").textContent=m(cost);$("sp-y1").textContent=m(y1);
+$("sp-pb").textContent=pb===null?"over 25":pb.toFixed(1);$("sp-25").textContent=m(cum-cost);
+$("sp-note").textContent=pb===null?"At these numbers solar doesn't pay for itself within 25 years. Check your production figure and price, or ask about a lower quote.":(pb>15?"Break-even after year 15 is slow; inverter replacement or a move could wipe out the gain.":"At these numbers solar pays for itself in about "+pb.toFixed(1)+" years. Estimate only.");
+var svg=$("sp-chart"),mx=Math.max.apply(null,series.map(Math.abs).concat([1])),h=180,mid=h/2,w=600,bw=w/25;
+var out='<line x1="0" y1="'+mid+'" x2="'+w+'" y2="'+mid+'" stroke="#999" stroke-width="1"/>';
+series.forEach(function(d,i){var bh=Math.abs(d)/mx*(mid-10);var y=d>=0?mid-bh:mid;out+='<rect x="'+(i*bw+2)+'" y="'+y.toFixed(1)+'" width="'+(bw-4).toFixed(1)+'" height="'+bh.toFixed(1)+'" fill="'+(d>=0?'#4E7D5B':'#B4613A')+'"><title>Year '+(i+1)+': '+m(d)+'</title></rect>'});
+out+='<text x="4" y="14" font-size="11" fill="#666">year 1</text><text x="'+(w-48)+'" y="14" font-size="11" fill="#666">year 25</text>';
+svg.innerHTML=out}
+document.querySelectorAll(".calc input").forEach(function(i){i.addEventListener("input",calc)});calc();
+})();
+</script>

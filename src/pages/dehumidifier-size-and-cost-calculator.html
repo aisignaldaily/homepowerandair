@@ -1,0 +1,60 @@
+---
+title: Dehumidifier Size and Running Cost Calculator (Basement and Crawl Space) | Home Power and Air
+description: What size dehumidifier (pints per day) a basement or crawl space needs, from the ENERGY STAR chart, and what it costs to run each month at your electricity price.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / Dehumidifier size and cost</p>
+<h1>What size dehumidifier do I need, and what will it cost to run?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Enter the space and how damp it is to get ENERGY STAR's recommended capacity. Then add your unit's wattage and run hours to see the monthly electricity cost.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<h3 style="margin-top:0">Size</h3>
+<div class="calc-grid">
+<div><label for="dh-sq">Area (sq ft)</label><input id="dh-sq" type="number" min="0" value="1500"><div class="hint">Basement or crawl space floor area.</div></div>
+<div><label for="dh-cond">How damp is it?</label><select id="dh-cond"><option value="0">Slightly to moderately damp: musty smell sometimes (50-75% humidity)</option><option value="1" selected>Very damp: always smells damp, damp spots (75-90%)</option><option value="2">Wet: walls or floor sweat (90-100%)</option></select></div>
+</div>
+<h3>Running cost</h3>
+<div class="calc-grid">
+<div><label for="dh-w">Your unit's power draw (watts)</label><input id="dh-w" type="number" min="0" value="600"><div class="hint">Placeholder. Use the watts on your model's spec sheet or label.</div></div>
+<div><label for="dh-h">Hours it runs per day</label><input id="dh-h" type="number" min="0" max="24" step="0.5" value="12"><div class="hint">Placeholder. A humidistat cycles it on and off, and summer runs longer than winter.</div></div>
+<div><label for="dh-state">State (fills in the average price)</label><select id="dh-state"></select><div class="hint">Average residential price, January to September 2026 (<a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b">EIA Table 5.6.B</a>).</div></div>
+<div><label for="dh-rate">Your electricity price (¢/kWh)</label><input id="dh-rate" type="number" min="0" step="0.01" value="18.19"></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="dh-pints">–</b><span>pints per day (ENERGY STAR)</span></div>
+<div><b id="dh-kwh">–</b><span>kWh per month</span></div>
+<div><b id="dh-mo">–</b><span>per month</span></div>
+<div><b id="dh-yr">–</b><span>per year at this pace</span></div>
+</div>
+<p class="calc-note" id="dh-note"></p>
+</div>
+
+<h2>Where the numbers come from</h2>
+<p>Sizing follows ENERGY STAR's chart: under 2,000 sq ft it recommends 20-30 pints a day for slightly to moderately damp, 25-40 for very damp and 30-50 for wet. Above 2,000 sq ft, go higher still (<a href="https://www.energystar.gov/products/dehumidifiers">ENERGY STAR</a>). Capacity ratings changed under the 2019 federal test, so an older "70-pint" model is roughly a newer 50-pint one. Compare ratings from the same era.</p>
+<p>Running cost is watts × hours a day × 30.4 days ÷ 1,000 × your price. ENERGY STAR certified models use about 20% less energy than similar conventional ones, so check the product finder before you buy.</p>
+
+<h2>When a dehumidifier isn't the fix</h2>
+<p>A dehumidifier controls humidity in the air. It won't stop water coming through a wall or floor, a leaking pipe or a foundation crack. If you see standing water, seepage or new cracks, have a waterproofing contractor or plumber look first. In a crawl space, ask whether a vapor barrier or encapsulation is part of the plan, and pick a unit rated for crawl spaces with a drain or pump so it doesn't need emptying.</p>
+<h2>Related</h2>
+<ul>
+<li><a href="/dehumidifiers/">Dehumidifier guides</a></li>
+<li><a href="/outage-runtime-calculator/">How long will a power station run it in an outage?</a></li>
+</ul>
+<p class="small-note">Sources checked December 13, 2026. Estimates only.</p>
+</div>
+<script>
+(function(){
+var S={"U.S. average":18.19,"Alabama":16.53,"Alaska":27.38,"Arizona":15.30,"Arkansas":13.85,"California":32.35,"Colorado":16.92,"Connecticut":27.44,"Delaware":18.08,"District of Columbia":24.96,"Florida":15.25,"Georgia":15.58,"Hawaii":46.64,"Idaho":13.14,"Illinois":19.22,"Indiana":17.04,"Iowa":14.60,"Kansas":15.33,"Kentucky":14.12,"Louisiana":13.28,"Maine":30.33,"Maryland":21.34,"Massachusetts":30.27,"Michigan":21.88,"Minnesota":16.54,"Mississippi":14.98,"Missouri":14.49,"Montana":14.28,"Nebraska":13.03,"Nevada":13.35,"New Hampshire":27.12,"New Jersey":24.14,"New Mexico":15.53,"New York":29.17,"North Carolina":15.00,"North Dakota":12.62,"Ohio":18.84,"Oklahoma":14.01,"Oregon":15.49,"Pennsylvania":21.24,"Rhode Island":29.14,"South Carolina":15.97,"South Dakota":14.75,"Tennessee":13.73,"Texas":16.01,"Utah":13.21,"Vermont":24.02,"Virginia":17.03,"Washington":14.47,"West Virginia":15.64,"Wisconsin":19.09,"Wyoming":14.09};
+var $=function(i){return document.getElementById(i)};function v(i){return parseFloat($(i).value)||0}
+var sel=$("dh-state");Object.keys(S).forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=k+" ("+S[k].toFixed(2)+"¢)";sel.appendChild(o)});
+sel.addEventListener("change",function(){$("dh-rate").value=S[sel.value];calc()});
+var small=[[20,30],[25,40],[30,50]],large=["30+","40+","50+"];
+function calc(){var c=parseInt($("dh-cond").value),sq=v("dh-sq");
+$("dh-pints").textContent=sq>2000?large[c]:small[c][0]+"–"+small[c][1];
+var kwh=v("dh-w")*v("dh-h")*30.4/1000,mo=kwh*v("dh-rate")/100;
+$("dh-kwh").textContent=Math.round(kwh).toLocaleString();$("dh-mo").textContent="$"+mo.toFixed(2);$("dh-yr").textContent="$"+Math.round(mo*12).toLocaleString();
+$("dh-note").textContent=(sq>2000?"Over 2,000 sq ft, ENERGY STAR just says go larger; one big unit or two smaller ones both work. ":"")+"Year figure assumes the same hours every month; most homes run less in dry months. Estimate only.";}
+document.querySelectorAll(".calc input,.calc select").forEach(function(i){i.addEventListener("input",calc);i.addEventListener("change",calc)});calc();
+})();
+</script>

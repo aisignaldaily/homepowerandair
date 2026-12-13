@@ -1,0 +1,53 @@
+---
+title: Standby Generator Size Calculator: What Size Whole House Generator Do I Need? | Home Power and Air
+description: Pick what you want running in an outage and get the kW a whole house generator needs, using running plus starting watts. Example wattages shown; use your labels.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / Standby generator size</p>
+<h1>What size whole house generator do I need?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Tick what has to keep running in an outage. The calculator adds the running watts, then adds the biggest starting surge, and gives you a kW figure to take to a dealer. Every wattage is an example. Your appliance labels beat ours.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div style="overflow-x:auto"><table class="calc-table" style="width:100%;border-collapse:collapse;font-size:15px">
+<thead><tr><th style="text-align:left">Run it?</th><th style="text-align:left">Appliance</th><th>Running W</th><th>Starting W</th></tr></thead>
+<tbody id="gs-rows"></tbody>
+</table></div>
+<div class="calc-out" aria-live="polite">
+<div><b id="gs-run">–</b><span>running watts</span></div>
+<div><b id="gs-start">–</b><span>biggest starting watts</span></div>
+<div><b id="gs-kw">–</b><span>generator size to ask about</span></div>
+</div>
+<p class="calc-note" id="gs-note"></p>
+</div>
+
+<h2>How the math works</h2>
+<p>We use a common rule of thumb: add up the running watts of everything you ticked, then add the starting watts of the single biggest motor (<a href="https://www.bobvila.com/articles/how-big-of-a-generator-do-i-need">Bob Vila</a> lays out the same formula). Motors like an AC compressor, a well pump or a fridge draw a short burst when they start. That burst, not the running load, is usually what decides the size.</p>
+<p>It's conservative. Generac's own advice is that bigger isn't always better, because every appliance rarely starts at the same second, and load-management modules can shed a big load like the AC while something else starts (<a href="https://www.generac.com/resources/home-management/what-size-generator-do-i-need/">Generac</a>). Generac's air-cooled home standby range runs from 10 kW to 28 kW, so round up to the nearest size a dealer offers.</p>
+<p>The example wattages come from published charts (<a href="https://modernize.com/generators/size">Modernize</a>, <a href="https://poweroutage.us/generators/what-size-generator-do-I-need-for-my-house">PowerOutage.us</a>). Real appliances vary a lot. A 2-ton heat pump and a 5-ton AC are very different loads. Check each nameplate (watts = volts × amps), or ask the dealer to do a load calculation.</p>
+
+<h2>Before you buy</h2>
+<ul>
+<li>A licensed electrician installs the automatic transfer switch, usually with a permit. A licensed plumber or gas fitter runs the natural gas or propane line.</li>
+<li>Generators make carbon monoxide. Standby units sit outside at the maker's required distances from windows, doors and vents. Put CO alarms inside.</li>
+<li>Get at least three written quotes. Installation often costs as much as the unit.</li>
+<li>Compare it with a home battery or a power station if you only need the fridge, lights and Wi-Fi: <a href="/battery-vs-generator-cost-calculator/">battery vs generator 10-year cost</a>.</li>
+</ul>
+<p class="small-note">Sources checked December 13, 2026. Estimates only, not an electrical design. A dealer's load calculation decides the final size.</p>
+</div>
+<script>
+(function(){
+var R=[["Refrigerator/freezer",700,2200,1],["Sump pump (1/2 HP)",1000,2100,1],["Gas furnace fan",800,1600,1],["Lights (about 10)",1000,1000,1],["Wi-Fi router and modem",15,15,1],["Central AC (3 ton)",4500,7500,0],["Electric water heater",4500,4500,0],["Well pump",1000,2100,0],["Space heater",1500,1500,0],["Microwave",1000,1000,0],["Second fridge or chest freezer",700,2200,0]];
+var tb=document.getElementById("gs-rows");
+R.forEach(function(r,i){var tr=document.createElement("tr");tr.innerHTML='<td><input type="checkbox" id="gs-c'+i+'" '+(r[3]?"checked":"")+' aria-label="Include '+r[0]+'"></td><td>'+r[0]+'</td><td><input type="number" min="0" id="gs-r'+i+'" value="'+r[1]+'" style="width:72px"></td><td><input type="number" min="0" id="gs-s'+i+'" value="'+r[2]+'" style="width:72px"></td>';tb.appendChild(tr)});
+function v(id){return parseFloat(document.getElementById(id).value)||0}
+function calc(){var run=0,big=0,bigName="";R.forEach(function(r,i){if(!document.getElementById("gs-c"+i).checked)return;run+=v("gs-r"+i);var s=v("gs-s"+i);if(s>big){big=s;bigName=r[0]}});
+var total=run+big,kw=total/1000;
+document.getElementById("gs-run").textContent=Math.round(run).toLocaleString()+" W";
+document.getElementById("gs-start").textContent=Math.round(big).toLocaleString()+" W";
+document.getElementById("gs-kw").textContent=kw?(Math.ceil(kw*10)/10).toFixed(1)+" kW":"–";
+var n=!kw?"Tick at least one appliance.":(kw<10?"That load is under the smallest air-cooled standby size (10 kW). A home battery, a power station or a portable generator with an interlock may cost far less.":(kw>28?"That's beyond Generac's largest air-cooled model (28 kW). Ask a dealer about load management or a liquid-cooled unit.":"Ask dealers about units at or just above "+(Math.ceil(kw*10)/10).toFixed(1)+" kW. The biggest starting load is "+bigName+"."));
+document.getElementById("gs-note").textContent=n}
+document.querySelectorAll(".calc input").forEach(function(i){i.addEventListener("input",calc);i.addEventListener("change",calc)});calc();
+})();
+</script>

@@ -52,3 +52,24 @@ Live guides before this run: 5. Autocomplete: suggestqueries.google.com and api.
 - "best basement dehumidifier" and "crawl space dehumidifier cost to run per month" (dehumidifiers; the second is partly covered in today's guide: link rather than duplicate).
 - "best mini split for 500 sq ft / 600 sq ft" (mini-splits hub has one guide).
 - "best power station under $1,000" (power-stations; today's table has the data).
+
+## 2026-12-14 (daily run, Monday: no refresh slot)
+Live guides before this run: 7. Autocomplete (suggestqueries.google.com, api.bing.com) refused again from the cloud runner; topics from stored both-engine wording and the 2026-12-13 revenue-review priorities, phrasing confirmed with WebSearch. "whole house generator cost installed" was skipped this run because the Dec 12 worth-it pillar already covers the cost math and source disagreement (would cannibalize); the sizing guide backs the existing calculator instead. Different hubs: home-backup + outage-prep.
+
+### Published: "What Size Standby Generator Do I Need? kW by Home and Load" (home-backup)
+- Exact wording: "what size standby generator do I need" / "standby generator sizing" (stored autocomplete wording "standby generator sizing calculator", both engines, 2026-12-11; autocomplete refused again today). Links the existing /standby-generator-size-calculator/ tool.
+- Top results read (WebSearch Dec 14): Generac "what size generator do I need", Bob Vila, Cummins sizing steps, PowerOutage.us (Consumer Reports paywalled).
+- What they lack: none apply a natural gas derate; none separate running load from motor-start capacity (one summed number); 3-ton AC starting watts disagree (7,000W PowerOutage vs 15-18kW Generac vs a real nameplate 18.5 kVA); no cross-brand table, no prices, no motor-start kVA; Generac's own page contradicts itself (2,000 sq ft = 18-22kW vs 20-22kW; 22kW standard for 2,000 and 3,000 sq ft).
+- Our information gain: two-check method with worked examples (gas-heat 3-ton, all-electric 5-ton + well pump); "what each source says" table for 3-ton AC; 12-unit cross-brand table with gas derate, motor-start kVA, switch-included and $ per gas kW (switch-adjusted); surge chart; "What we couldn't verify" line.
+- Pain gaps used: 2 (surge: AC compressor start), 6 (service and failure-to-start).
+- Products: 12 standby generators added/updated in data/products.json (checked 2026-12-14).
+- Note for a later fix: the standby generator calculator uses 7,500 starting W for a 3-ton AC; nameplate LRA (Goodman GSX13: 77 LRA = ~18.5 kVA) is much higher. Consider a "check your LRA" note or an LRA field in the tool.
+- Runner-ups: "generac vs kohler whole house generator" (Google; today's table has the data), "standby generator transfer switch explained", "whole house generator cost installed" (partly covered by the worth-it pillar: refresh rather than duplicate), "standby generator maintenance cost".
+
+### Published: "How to Prepare for a Winter Power Outage: Checklist + Math" (outage-prep)
+- Exact wording: "how to prepare for a winter power outage" / "winter power outage checklist" (revenue review priority 2, 2026-12-13). Autocomplete endpoints refused again; WebSearch for the exact query returned Tom's Guide, Bob Vila (several versions), Constellation, NPR, PowerOutage.us, Red Cross checklist, AccuWeather and Anker SOLIX blogs, so the phrasing is live.
+- Top results read: Bob Vila (14 tips), Tom's Guide (5 things), PowerOutage.us winter storm guide, Anker SOLIX winter storm blog.
+- What they lack: Bob Vila and Tom's Guide give no watts, runtime, food-safety hours or pipe temperatures; PowerOutage.us has food times but no furnace power or costs; Anker gives furnace blower watts but no surge, no cross-brand options, no costs, pushes its own E10. None explains that a gas furnace stops without power with the start-up surge math, none compares battery vs generator cost per outage day.
+- Our information gain: 12-step timed checklist; daily load table with furnace; furnace start-up surge check (EWEB); 9-option cross-brand table with "starts fridge / starts furnace blower" columns, hours with furnace, price per usable kWh and stock; generator cost per outage day (Champion 25% load figure, EIA gasoline $3.464); food-clock vs battery-size chart; "What we couldn't verify" line.
+- Pain gaps used: 2 (surge: fridge + furnace blower start), noted Elite 200 V2 Power Lifting is resistive-only.
+- Runner-ups: "will my gas furnace work during a power outage" (narrow FAQ-style guide; furnace transfer switch / inlet cost needs electrician quotes), "how to keep pipes from freezing without power", "best power station for furnace", "generator for furnace (what size)".

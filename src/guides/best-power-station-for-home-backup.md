@@ -32,7 +32,7 @@ Run time is battery Wh × 85% ÷ average watts. The 85% is our allowance for inv
 
 <figure><img src="/img/best-power-station-for-home-backup-hours.png" alt="Grouped bar chart: estimated hours per charge for essentials only versus essentials plus a gas furnace blower. BLUETTI AC180 8.8 and 2.8 hours, Elite 200 V2 15.9 and 5.1, Jackery 3000 v2 23.5 and 7.6, EcoFlow DELTA Pro 3 31.4 and 10.1, Jackery 5000 Plus 38.6 and 12.4, EcoFlow DELTA Pro Ultra 47.0 and 15.2" width="1200" height="842" loading="lazy"><figcaption>Our estimates from maker capacities and EWEB's furnace-fan wattage, 85% usable battery. Dec 13, 2026.</figcaption></figure>
 
-Your furnace may run longer than 20 minutes an hour in a deep freeze, and a newer ECM blower may draw far less than 700W. Check the blower's nameplate, then plug your own numbers into the [outage run-time calculator](/outage-runtime-calculator/).
+Your furnace may run longer than 20 minutes an hour in a deep freeze, and a newer ECM blower may draw far less than 700W. Check the blower's nameplate, then plug your own numbers into the [outage run-time calculator](/outage-runtime-calculator/). Getting ready for a storm? Our [winter power outage checklist](/guides/how-to-prepare-for-a-winter-power-outage/) covers the free steps, the food clock and frozen pipes.
 
 ## Will it start the fridge and the furnace together?
 

@@ -28,7 +28,7 @@ The easiest way to estimate it: take the yearly kWh from the yellow **EnergyGuid
 - Usable battery: we assume about 85% of the rated capacity after inverter losses (our estimate, not a brand figure).
 - Hours ≈ battery Wh × 0.85 ÷ average watts.
 
-So a 1,024Wh station runs that example fridge for about 1,024 × 0.85 ÷ 68.5 ≈ 12.7 hours. Opening the door often, a hot kitchen, or an older fridge shortens that. Put in your own numbers with our [outage run-time calculator](/outage-runtime-calculator/).
+So a 1,024Wh station runs that example fridge for about 1,024 × 0.85 ÷ 68.5 ≈ 12.7 hours. Opening the door often, a hot kitchen, or an older fridge shortens that. Put in your own numbers with our [outage run-time calculator](/outage-runtime-calculator/). To stretch that further in winter, cycle the fridge on and off as our [winter power outage checklist](/guides/how-to-prepare-for-a-winter-power-outage/) explains.
 
 ## Which power stations can run a refrigerator? (11 models compared)
 

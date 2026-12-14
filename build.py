@@ -27,7 +27,7 @@ GA_ID = (ROOT / "ga_id.txt").read_text().strip() if (ROOT / "ga_id.txt").exists(
 TEMPLATE = (ROOT / "templates" / "base.html").read_text().replace("{{ga_id}}", GA_ID)
 GUIDES = []
 SITE_NAME = "Home Power and Air"
-HUB_NAMES = {'power-stations': 'Power stations', 'home-backup': 'Home backup', 'solar-generators': 'Solar', 'outage-prep': 'Outage prep', 'mini-splits': 'Mini splits', 'dehumidifiers': 'Dehumidifiers'}
+HUB_NAMES = {'power-stations': 'Power stations', 'home-backup': 'Home backup', 'solar-generators': 'Solar', 'outage-prep': 'Outage prep', 'mini-splits': 'Mini splits', 'dehumidifiers': 'Dehumidifiers', 'air-purifiers': 'Air purifiers'}
 
 
 def parse(path):

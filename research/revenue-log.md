@@ -22,3 +22,5 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Published "What size standby generator do I need?" (home-backup): gives the existing standby generator calculator its first supporting guide (both-engine "sizing calculator" wording) and adds 9 generators to data/products.json (12 total) for a future "Generac vs Kohler" guide and installer-quote lead gen.
 - Published "How to prepare for a winter power outage" (outage-prep, revenue-review priority 2): storm-season traffic page that routes readers to the run-time and size calculators and the power station pillar.
 - Follow-up found: the standby generator calculator uses 7,500 starting W for a 3-ton AC; real nameplate LRA (~77 A, ~18.5 kVA) is far higher. The guide explains the surge check; next tool pass should add an LRA note/field.
+
+- 2026-12-14: Bing demand check (computer on). Added priorities from search volumes; see CLAUDE.md 'Demand check' and topic-log.md.

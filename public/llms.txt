@@ -25,6 +25,7 @@ Independent buying guides by Raheel, researched from maker specifications, price
 
 ## Tools and site pages
 - [About us | Home Power and Air](https://homepowerandair.com/about/): Who runs Home Power and Air, why we started it, and how we keep our recommendations independent.
+- [Air purifiers: room size, filter cost and noise | Home Power and Air](https://homepowerandair.com/air-purifiers/): Air purifiers compared by room size (CADR), yearly filter cost, power use and noise, using AHAM Verifide ratings and the makers' own specs.
 - [About Raheel, who runs Home Power and Air](https://homepowerandair.com/author-raheel/): Raheel runs Home Power and Air, an independent site about portable power stations, home backup batteries, solar generators and DIY mini splits. How the guides are researched, what has and hasn't been tried in person, and how to get in touch.
 - [Battery vs Generator Cost Calculator (10-Year Cost to Own) | Home Power and Air](https://homepowerandair.com/battery-vs-generator-cost-calculator/): Compare the 10-year cost of a home battery or power station with a gas generator: purchase, installation, fuel, maintenance and recharging, with your own numbers.
 - [Deals | Home Power and Air](https://homepowerandair.com/deals/): Current sales on portable power stations, home backup batteries, solar generators and DIY mini splits, checked weekly.

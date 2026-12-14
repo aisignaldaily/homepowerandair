@@ -10,13 +10,14 @@ Keep a home powered and comfortable, especially when the grid goes down. Six hub
 - Solar (/solar-generators/, hub id solar-generators, shown as "Solar"): rooftop solar payback plus portable solar kits.
 - Mini splits (/mini-splits/): DIY ductless heating and cooling.
 - Dehumidifiers (/dehumidifiers/): crawl space and basement dehumidifiers.
+- Air purifiers (/air-purifiers/, added 2026-12-14): room air purifiers sized by CADR, yearly filter cost, power use and noise. No health claims; AHAM Verifide CADR or maker specs, attributed; 'ask your doctor' for medical reasons.
 Money: affiliate commission on products sold online, plus installer-quote lead gen for solar, home batteries and generators once a network approves us. Pace: 2 guides/day until 90 (see Launch plan). A separate basement/foundation site was considered and held: revisit at the Feb 15, 2027 review using this site's sump and dehumidifier page impressions.
 
 ## How the site works
 - Static site. Edit sources, run `python3 build.py`, commit BOTH sources and `public/`, push to `main`.
 - Cloudflare Pages serves `public/` (no build command). Pushing to `main` deploys in ~1 minute.
 - `src/pages/*.html`: page bodies with front matter (title, description). `{{guides:<hub>}}`, `{{guides:all}}`, `{{latest:N}}` insert guide cards.
-- `src/guides/<slug>.md`: articles. Front matter: title, description, hub (power-stations|home-backup|solar-generators|outage-prep|mini-splits|dehumidifiers), type (Buying guide|Comparison|How-to|Deals|Review), date, updated (YYYY-MM-DD), minutes, optional `draft: true`.
+- `src/guides/<slug>.md`: articles. Front matter: title, description, hub (power-stations|home-backup|solar-generators|outage-prep|mini-splits|dehumidifiers|air-purifiers), type (Buying guide|Comparison|How-to|Deals|Review), date, updated (YYYY-MM-DD), minutes, optional `draft: true`.
 - `data/products.json`: the product database (brand, model, price, specs, official URL, source URLs, date checked). Guide tables and the tools use these numbers. Update a product's entry when you re-check it.
 - `static/`: style.css, favicon, robots.txt, `_redirects` (affiliate short links `/go/<name>`). `ga_id.txt` holds the Google Analytics ID.
 - `social/<slug>.md`: social kit per guide (not published). `research/`: not published.
@@ -79,6 +80,9 @@ build.py imports extras.py: social card images per guide (static/og/, committed;
 - Prefer topics with commissionable products (online sellers with affiliate programs listed above) over dealer-only products.
 - One ORIGINAL visual per guide, drawn in code from the guide's own sourced numbers (inline SVG in the markdown, or a PNG made with Pillow saved under static/img/<slug>-*.png): e.g. run-time or cost-over-5-years bars, a sizing diagram, a room/clearance diagram. Give it alt text and a one-line caption with the source. Never copy brand photos unless a program supplies them for affiliates.
 - Topic clusters: each hub gets one pillar guide plus narrow guides that link up to it; link new narrow guides to the pillar and the pillar back to them.
+
+## Demand check (Bing Webmaster, US+global 3-month impressions, pulled 2026-12-14)
+air purifier 37.5K | inverter generator 6.2K | portable power station 4.2K | whole house generator 4.0K | heat pump water heater 4.0K | portable generator 2.2K | dual fuel generator 1.7K. Actions: (1) portable, inverter and dual fuel generators go in the home-backup hub and are a Dec-Mar priority alongside standby generators (PowerSmart pays 10-15% on Awin; Kohler runs an impact.com program that pays on qualified leads; Champion/Westinghouse via retailers). Always: carbon monoxide, outdoors only, 20 ft from windows/doors per the maker, never backfeed without a transfer switch or interlock. (2) Air purifiers hub: win long-tail, not the head term ("best air purifier for wildfire smoke", "for basement", "for a garage workshop", "air purifier filter cost per year", "Levoit vs Coway", "air purifier running cost"); pain gap = yearly filter cost and noise at the speed that meets CADR. Levoit up to 10%, Blueair, Coway on Awin. (3) Heat pump water heater: later, only if a commissionable seller is found.
 
 ## Solar and home batteries (added 2026-12-11, Raheel approved)
 Grow solar inside this site; no new site and no URL changes. Use existing hubs: home-backup (whole-home batteries, solar + battery systems, net metering, payback) and solar-generators (portable panels + power stations). Alternate with the power and mini-split topics; never more than 1 solar guide in a row.

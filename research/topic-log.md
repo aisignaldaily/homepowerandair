@@ -75,3 +75,21 @@ Live guides before this run: 7. Autocomplete (suggestqueries.google.com, api.bin
 - Runner-ups: "will my gas furnace work during a power outage" (narrow FAQ-style guide; furnace transfer switch / inlet cost needs electrician quotes), "how to keep pipes from freezing without power", "best power station for furnace", "generator for furnace (what size)".
 
 PRIORITY (Bing demand 2026-12-14): best inverter generator for home backup | dual fuel generator vs power station | what size portable generator for a house | generator interlock vs transfer switch | then Air purifiers hub: air purifier filter cost per year | best air purifier for wildfire smoke | Levoit vs Coway | air purifier for basement.
+
+## 2026-12-15 (daily run, Tuesday: no refresh slot, site under 30 guides)
+Live guides before this run: 9. Autocomplete endpoints refused again (WebFetch permission not answered), so both-engine phrasing could not be re-confirmed. Topics came from the 2026-12-14 Bing priorities (inverter generator 6.2K, air purifier 37.5K) and WebSearch showed live results for both phrasings. Different hubs.
+
+### Published: "Best Inverter Generator for Home Backup: 120V vs 240V" (home-backup)
+- Top results read: Bob Vila, PowerOutage.us, Anker SOLIX blog, narcosis-the-game.com roundup.
+- What they lack: no prices per model, no fuel cost per day, almost no 240V or well-pump math, nothing on bonded vs floating neutral; Anker's "guide" covers only its own battery.
+- Our information gain: 12-unit table with neutral, 240V and fuel-per-day columns; kWh per gallon chart; inverter vs open-frame payback (about 223 outage days); 5-year cost; couldn't-verify line.
+- Pain gaps: 2 (surge), new 9 (neutral bonding).
+
+### Published: "Air Purifier Filter Cost per Year: 10 Models Compared" (air-purifiers, first guide in hub)
+- Top results read: The Home Picker (3 filters, hypothetical watts), Filterbuy (no brand figures), Consumer Reports (5 older models, mostly paywalled), HouseFresh cost page (no annual totals).
+- Our information gain: 10-model yearly range, cost per 100 cfm, electricity at quiet and top speed, quiet-speed CADR, sources-disagree table on intervals, 5-year cost.
+- Pain gap: new 10 (filter bills).
+
+### Runner-ups
+- "generator interlock vs transfer switch" (pairs with today's neutral section) | "dual fuel generator vs power station" | "what size portable generator for a house" | "best air purifier for wildfire smoke" | "Levoit vs Coway" (today's data covers most of it) | "best basement dehumidifier" | mini splits hub still has one guide.
+- Tool idea: air purifier running-cost calculator (filter price, months, watts, state rate).

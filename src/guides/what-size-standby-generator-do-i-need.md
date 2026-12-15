@@ -102,7 +102,7 @@ Size up to 18-22kW when any of these are true: electric heat or a heat pump that
 
 ## When is a standby generator overkill?
 
-When your outages are a few hours and you don't need AC or a well pump through them. Then the job is a fridge, a furnace blower, a sump pump and Wi-Fi, about 3,200W running in example 1 without the AC and microwave. A large power station or home battery covers that without a gas line or a weekly self-test. Our [home backup power station picks](/guides/best-power-station-for-home-backup/) size it hour by hour, and the pillar guide [is a whole house generator worth it](/guides/is-a-whole-house-generator-worth-it/) runs the 10-year cost against a battery.
+When your outages are a few hours and you don't need AC or a well pump through them. (For a well pump without AC, look at a [240V inverter generator](/guides/best-inverter-generator-for-home-backup/).) Then the job is a fridge, a furnace blower, a sump pump and Wi-Fi, about 3,200W running in example 1 without the AC and microwave. A large power station or home battery covers that without a gas line or a weekly self-test. Our [home backup power station picks](/guides/best-power-station-for-home-backup/) size it hour by hour, and the pillar guide [is a whole house generator worth it](/guides/is-a-whole-house-generator-worth-it/) runs the 10-year cost against a battery.
 
 The [battery vs generator calculator](/battery-vs-generator-cost-calculator/) does the same math with your numbers.
 

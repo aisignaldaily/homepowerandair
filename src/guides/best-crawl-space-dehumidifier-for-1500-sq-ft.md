@@ -81,7 +81,7 @@ And read the shipping rules. AlorAir's [warranty page](https://alorair.com/page/
 
 When there's liquid water. A dehumidifier dries air; it can't keep up with seepage, a plumbing leak or standing water. The PNNL Building America Solution Center says [moisture problems must be dealt with before sealing a crawl space](https://basc.pnnl.gov/resource-guides/water-management-existing-crawlspace-floor): regrade the soil, fix gutters and downspouts, add drains or a sump where needed, and lay a 6-mil or thicker vapor retarder with taped seams run up the walls.
 
-If you see puddles, wet soil or new foundation cracks, call a waterproofing contractor first. Then size the dehumidifier for what's left. No dehumidifier guarantees a dry crawl space.
+If you see puddles, wet soil or new foundation cracks, call a waterproofing contractor first. Then size the dehumidifier for what's left. (An air purifier won't help with damp; here's [what those cost per year](/guides/air-purifier-filter-cost-per-year/).) No dehumidifier guarantees a dry crawl space.
 
 ## Who should skip a dedicated crawl space unit?
 

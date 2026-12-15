@@ -90,7 +90,7 @@ Our generator math: Champion lists 14 hours on a full 4.3-gallon tank at 25% loa
 
 A power station costs almost nothing to recharge from the grid, but there's no grid in an outage. Once it's empty, it's done until power returns or you add solar panels (slow in December) or a generator. To carry a furnace-on day without recharging, you need about 8.3kWh of usable battery, or roughly two DELTA Pro Ultra batteries' worth. Two of those costs far more than years of generator fuel.
 
-The honest split: batteries for outages of hours, generators for outages of days. Many homes end up with a small station for quiet overnight fridge and Wi-Fi duty, and a generator outside for heat. Our [battery vs generator cost calculator](/battery-vs-generator-cost-calculator/) runs the same comparison with your numbers.
+The honest split: batteries for outages of hours, generators for outages of days. Our [inverter generator comparison](/guides/best-inverter-generator-for-home-backup/) covers which ones handle a well pump and why some trip when wired to a house. Many homes end up with a small station for quiet overnight fridge and Wi-Fi duty, and a generator outside for heat. Our [battery vs generator cost calculator](/battery-vs-generator-cost-calculator/) runs the same comparison with your numbers.
 
 ## Who doesn't need to buy anything?
 

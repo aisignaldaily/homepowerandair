@@ -24,3 +24,8 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Follow-up found: the standby generator calculator uses 7,500 starting W for a 3-ton AC; real nameplate LRA (~77 A, ~18.5 kVA) is far higher. The guide explains the surge check; next tool pass should add an LRA note/field.
 
 - 2026-12-14: Bing demand check (computer on). Added priorities from search volumes; see CLAUDE.md 'Demand check' and topic-log.md.
+
+## 2026-12-15: daily run
+- Published the first portable generator guide (Bing "inverter generator" ~6.2K) and the first air purifiers guide (hub was empty; Bing "air purifier" ~37.5K, long-tail angle). Five older guides and the home-backup hub now link to them.
+- Added 12 generators and 10 air purifiers to data/products.json, plus one updated generator, for later "interlock vs transfer switch", "Levoit vs Coway" and wildfire-smoke guides.
+- 11 guides live: past the 8-10 mark, so affiliate applications (Anker SOLIX, EcoFlow, Levoit, PowerSmart on Awin) are ready for Raheel.

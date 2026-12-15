@@ -83,7 +83,7 @@ gtag('js',new Date());gtag('config','G-TJW17R570G');
 <script>
 (function(){
 var DB={
-  "checked": "2026-12-14",
+  "checked": "2026-12-15",
   "notes": "Figures from each maker's own product page on the date checked. null = the page did not state it. Prices change often; show them 'as of' the date checked.",
   "products": [
     {
@@ -1360,19 +1360,643 @@ var DB={
       },
       "tank_gal": 4.3,
       "runtime": "14 h at 25% load on gasoline (4.3 gal); 12 h on a 20 lb propane tank",
-      "fuel_gal_per_h_25pct": 0.31,
+      "fuel_gal_per_h_25pct": 0.307,
       "co_shutoff": "CO Shield",
       "noise": "72 dBA at 23 ft",
       "warranty_yr": 3,
-      "status": "price from Home Depot listing copy dated Dec 11, 2026; stock not shown",
+      "status": "$1,399 Home Depot, $1,499.99 Ace (Dec 15)",
       "url": "https://www.homedepot.com/p/Champion-Power-Equipment-9000-7250-Watt-Electric-Start-Gas-Propane-Natural-Gas-Tri-Fuel-Open-Frame-Inverter-Generator-Free-3-Year-Warranty-201176/325556659",
       "sources": [
-        "https://www.homedepot.com/p/Champion-Power-Equipment-9000-7250-Watt-Electric-Start-Gas-Propane-Natural-Gas-Tri-Fuel-Open-Frame-Inverter-Generator-Free-3-Year-Warranty-201176/325556659"
+        "https://www.homedepot.com/p/325556659",
+        "https://www.acehardware.com/p/3014664",
+        "https://www.championpowerequipment.com/wp-content/uploads/2025/09/201176-om-english.pdf"
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-15",
+      "runtime_h_25pct": 14,
+      "neutral": "bonded",
+      "output_240v": true,
+      "inverter": true,
+      "weight_lb": 165.8,
+      "outlets": "4x 5-20R GFCI, L14-30R, 14-50R"
+    },
+    {
+      "id": "westinghouse-igen8200tfc",
+      "brand": "Westinghouse",
+      "model": "iGen8200TFc",
+      "category": "portable-generator",
+      "price": 1599,
+      "starting_w": 8200,
+      "running_w": {
+        "gasoline": 6600,
+        "propane": 5940,
+        "natural_gas": 5280
+      },
+      "tank_gal": 3.9,
+      "runtime_h_25pct": 17,
+      "fuel_gal_per_h_25pct": 0.229,
+      "noise": "60 dBA",
+      "neutral": "bonded",
+      "output_240v": true,
+      "inverter": true,
+      "url": "https://westinghouse.com/products/igen8200tfc-inverter-generator-tri-fuel-with-co-sensor",
+      "sources": [
+        "https://westinghouse.com/products/igen8200tfc-inverter-generator-tri-fuel-with-co-sensor"
+      ],
+      "weight_lb": 134.5,
+      "warranty_yr": 3,
+      "thd": "<=3%",
+      "outlets": "5-20R duplex, 14-50R, TT-30R",
+      "status": "MSRP; maker page marked it out of stock at 5 retailers",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "westinghouse-igen12000dfc",
+      "brand": "Westinghouse",
+      "model": "iGen12000DFc",
+      "category": "portable-generator",
+      "price": 2199,
+      "starting_w": 12000,
+      "running_w": {
+        "gasoline": 9000,
+        "propane": 8100
+      },
+      "tank_gal": 7.9,
+      "runtime_h_25pct": 19,
+      "fuel_gal_per_h_25pct": 0.416,
+      "noise": "64 dBA",
+      "neutral": "bonded",
+      "output_240v": true,
+      "inverter": true,
+      "url": "https://westinghouse.com/products/igen12000dfc-inverter-generator-dual-fuel-with-co-sensor",
+      "sources": [
+        "https://westinghouse.com/products/igen12000dfc-inverter-generator-dual-fuel-with-co-sensor"
+      ],
+      "weight_lb": 189,
+      "warranty_yr": 3,
+      "thd": "<=3%",
+      "runtime_h_50pct": 11,
+      "status": "MSRP; out of stock at Amazon, Home Depot, Lowe's per maker page",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "westinghouse-igen12000tfc",
+      "brand": "Westinghouse",
+      "model": "iGen12000TFc",
+      "category": "portable-generator",
+      "price": 2849,
+      "starting_w": 12000,
+      "running_w": {
+        "gasoline": 9000,
+        "propane": 8100,
+        "natural_gas": 7200
+      },
+      "tank_gal": 7.9,
+      "runtime_h_25pct": 19,
+      "fuel_gal_per_h_25pct": 0.416,
+      "noise": "64 dBA",
+      "neutral": "bonded",
+      "output_240v": true,
+      "inverter": true,
+      "url": "https://westinghouse.com/products/igen11000tfc-inverter-generator-tri-fuel-with-co-sensor",
+      "sources": [
+        "https://westinghouse.com/products/igen11000tfc-inverter-generator-tri-fuel-with-co-sensor"
+      ],
+      "weight_lb": 191,
+      "warranty_yr": 3,
+      "thd": "<=3%",
+      "runtime_h_50pct": 11,
+      "status": "MSRP; out of stock at 4 retailers per maker page",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "westinghouse-igen5000dfc",
+      "brand": "Westinghouse",
+      "model": "iGen5000DFc",
+      "category": "portable-generator",
+      "price": 999,
+      "starting_w": 5000,
+      "running_w": {
+        "gasoline": 3900,
+        "propane": 3500
+      },
+      "tank_gal": 3.2,
+      "runtime_h_25pct": 18,
+      "fuel_gal_per_h_25pct": 0.178,
+      "noise": "52 dBA (spec table), 61 dBA (page bullet)",
+      "neutral": "floating",
+      "output_240v": false,
+      "inverter": true,
+      "url": "https://westinghouse.com/products/igen5000dfc-efi-inverter-generator-dual-fuel-with-co-sensor",
+      "sources": [
+        "https://westinghouse.com/products/igen5000dfc-efi-inverter-generator-dual-fuel-with-co-sensor",
+        "https://www.samsclub.com/ip/Westinghouse-iGen5000DFc-5000-Watt-Remote-Electeric-Start-Dual-Fuel-Inverter/13576616559"
+      ],
+      "weight_lb": 111,
+      "warranty_yr": 3,
+      "thd": "<=3%",
+      "status": "Sam's Club price, page copy Oct 16, 2026",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "champion-201319",
+      "brand": "Champion",
+      "model": "4,500W Dual Fuel Inverter (201319)",
+      "category": "portable-generator",
+      "price": 1099.99,
+      "starting_w": 4500,
+      "running_w": {
+        "gasoline": 3500
+      },
+      "tank_gal": 2.3,
+      "runtime_h_25pct": 14,
+      "fuel_gal_per_h_25pct": 0.164,
+      "noise": "61 dBA at 23 ft",
+      "neutral": null,
+      "output_240v": false,
+      "inverter": true,
+      "url": "https://www.acehardware.com/p/3016319",
+      "sources": [
+        "https://www.acehardware.com/p/3016319"
+      ],
+      "thd": "<3%",
+      "status": "Ace Hardware price",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "duromax-xp9500ih",
+      "brand": "DuroMax",
+      "model": "XP9500iH",
+      "category": "portable-generator",
+      "price": 1999,
+      "starting_w": 9500,
+      "running_w": {
+        "gasoline": 7600,
+        "propane": 7200
+      },
+      "tank_gal": 7.1,
+      "runtime_h_25pct": 21,
+      "fuel_gal_per_h_25pct": 0.338,
+      "noise": "61 dB at 25% load",
+      "neutral": null,
+      "output_240v": true,
+      "inverter": true,
+      "url": "https://www.duromaxpower.com/products/duromax-xp9500ih-9500-watt-dual-fuel-portable-digital-inverter-generator",
+      "sources": [
+        "https://www.duromaxpower.com/products/duromax-xp9500ih-9500-watt-dual-fuel-portable-digital-inverter-generator"
+      ],
+      "regular_price": 2699,
+      "weight_lb": 216,
+      "warranty_yr": 5,
+      "thd": "<3%",
+      "status": "pre-order, ships week of Jan 29, 2027",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "predator-9500-57080",
+      "brand": "Predator (Harbor Freight)",
+      "model": "9500W Super Quiet Inverter (57080)",
+      "category": "portable-generator",
+      "price": 2299.99,
+      "starting_w": 9500,
+      "running_w": {
+        "gasoline": 7600
+      },
+      "tank_gal": 6.6,
+      "runtime_h_25pct": 18.5,
+      "fuel_gal_per_h_25pct": 0.357,
+      "noise": "67 dB at 23 ft, 25% load",
+      "neutral": null,
+      "output_240v": true,
+      "inverter": true,
+      "url": "https://go.harborfreight.com/57080",
+      "sources": [
+        "https://go.harborfreight.com/57080",
+        "https://manuals.harborfreight.com/manuals/57000-57999/57080-792363570800.pdf"
+      ],
+      "warranty": "90 days (manual)",
+      "status": "price from an undated page copy",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "honda-eu7000is",
+      "brand": "Honda",
+      "model": "EU7000iS",
+      "category": "portable-generator",
+      "price": 4899,
+      "starting_w": 7000,
+      "running_w": {
+        "gasoline": 5500
+      },
+      "tank_gal": 5.1,
+      "runtime_h_25pct": 16,
+      "fuel_gal_per_h_25pct": 0.319,
+      "noise": "52 dBA at 1/4 load, 58 at rated",
+      "neutral": "floating",
+      "output_240v": true,
+      "inverter": true,
+      "url": "https://powerequipment.honda.com/generators/models/eu7000is",
+      "sources": [
+        "https://powerequipment.honda.com/generators/models/eu7000is",
+        "https://cdn.powerequipment.honda.com/pe/pdf/manuals/00X31Z376240.pdf"
+      ],
+      "weight_lb": 263.2,
+      "warranty_yr": 3,
+      "status": "MSRP; $5,099.99-$5,529.99 at Tractor Supply",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "honda-eu3200i",
+      "brand": "Honda",
+      "model": "EU3200i",
+      "category": "portable-generator",
+      "price": 2799,
+      "starting_w": 3200,
+      "running_w": {
+        "gasoline": 2600
+      },
+      "tank_gal": 1.2,
+      "runtime_h_25pct": 8.6,
+      "fuel_gal_per_h_25pct": 0.14,
+      "noise": "54 dBA at 1/4 load, 58 at rated",
+      "neutral": null,
+      "output_240v": false,
+      "inverter": true,
+      "url": "https://direct.powerequipment.honda.com/generators/models/eu3200i",
+      "sources": [
+        "https://direct.powerequipment.honda.com/generators/models/eu3200i"
+      ],
+      "weight_lb": 59.1,
+      "warranty_yr": 3,
+      "status": "MSRP",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "honda-eu2200i",
+      "brand": "Honda",
+      "model": "EU2200i",
+      "category": "portable-generator",
+      "price": 1199,
+      "starting_w": 2200,
+      "running_w": {
+        "gasoline": 1800
+      },
+      "tank_gal": 0.95,
+      "runtime_h_25pct": 8.1,
+      "fuel_gal_per_h_25pct": 0.117,
+      "noise": "48 dBA at 1/4 load, 57 at rated",
+      "neutral": null,
+      "output_240v": false,
+      "inverter": true,
+      "url": "https://powerequipment.honda.com/Generators/models/eu2200i",
+      "sources": [
+        "https://powerequipment.honda.com/Generators/models/eu2200i"
+      ],
+      "weight_lb": 47.4,
+      "warranty_yr": 3,
+      "status": "MSRP",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "powersmart-4800w-inverter",
+      "brand": "PowerSmart",
+      "model": "4800W Inverter",
+      "category": "portable-generator",
+      "price": 629.99,
+      "starting_w": 4800,
+      "running_w": {
+        "gasoline": 3800
+      },
+      "tank_gal": 3.43,
+      "runtime_h_25pct": null,
+      "fuel_gal_per_h_25pct": null,
+      "noise": "67 dB at 23 ft",
+      "neutral": null,
+      "output_240v": false,
+      "inverter": true,
+      "url": "https://www.walmart.com/ip/5231884002",
+      "sources": [
+        "https://www.walmart.com/ip/5231884002"
+      ],
+      "regular_price": 899.99,
+      "runtime_h_50pct": 10,
+      "warranty_yr": 2,
+      "status": "in stock at Walmart, ships Dec 19-22",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "westinghouse-wgen9500dfc",
+      "brand": "Westinghouse",
+      "model": "WGen9500DFc (open frame, not an inverter)",
+      "category": "portable-generator",
+      "price": 1049,
+      "starting_w": 12500,
+      "running_w": {
+        "gasoline": 9500,
+        "propane": 8500
+      },
+      "tank_gal": 6.6,
+      "runtime_h_50pct": 8,
+      "noise": "74 dBA",
+      "inverter": false,
+      "output_240v": true,
+      "url": "https://www.homedepot.com/p/Westinghouse-12-500-9-500-Watt-Remote-Electric-Start-Dual-Fuel-Gas-and-Propane-Powered-Portable-Generator-w-50-Amp-Outlet-CO-Sensor-WGen9500DFc/318062037",
+      "sources": [
+        "https://www.homedepot.com/p/Westinghouse-12-500-9-500-Watt-Remote-Electric-Start-Dual-Fuel-Gas-and-Propane-Powered-Portable-Generator-w-50-Amp-Outlet-CO-Sensor-WGen9500DFc/318062037"
+      ],
+      "weight_lb": 212.1,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "winix-5510",
+      "brand": "Winix",
+      "model": "5510",
+      "category": "air-purifier",
+      "price": 199.99,
+      "smoke_cadr_cfm": 252,
+      "filter_price": 49.99,
+      "filter_cost_year": [
+        49.99,
+        79.99
+      ],
+      "quiet_speed": {
+        "watts": 6.58,
+        "dba": 40.8
+      },
+      "top_speed": {
+        "watts": 52.62,
+        "dba": 67.2
+      },
+      "url": "https://www.winixamerica.com/product-category/air-purifiers/?gad=1",
+      "sources": [
+        "https://www.winixamerica.com/product-category/air-purifiers/?gad=1",
+        "https://www.winixamerica.com/product/filter-q-1712-0123-00",
+        "https://housefresh.com/winix-5510-review/"
+      ],
+      "filter_life": "12 months",
+      "regular_price": 259.99,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "coway-ap-1512hh",
+      "brand": "Coway",
+      "model": "Airmega Mighty AP-1512HH",
+      "category": "air-purifier",
+      "price": 239.99,
+      "smoke_cadr_cfm": 233,
+      "filter_price": 59.79,
+      "filter_cost_year": [
+        59.79,
+        59.79
+      ],
+      "quiet_speed": {
+        "watts": 8.7,
+        "dba": 44.4
+      },
+      "top_speed": {
+        "watts": 75.3,
+        "dba": 60.1
+      },
+      "url": "https://cowaymega.com/products/coway-mighty-br-ap-1512hh",
+      "sources": [
+        "https://cowaymega.com/products/coway-mighty-br-ap-1512hh",
+        "https://cowaymega.com/products/airmega-200m-ap-1512hh-filter-set",
+        "https://housefresh.com/coway-airmega-ap-1512hh-review/"
+      ],
+      "filter_life": "deodorization 6 months, HEPA 1 year",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "levoit-core-300-p",
+      "brand": "Levoit",
+      "model": "Core 300-P",
+      "category": "air-purifier",
+      "price": 84.99,
+      "smoke_cadr_cfm": 143,
+      "filter_price": 29.99,
+      "filter_cost_year": [
+        44.99,
+        59.98
+      ],
+      "quiet_speed": {
+        "watts": 24,
+        "dba": 40.5
+      },
+      "top_speed": {
+        "watts": 35.5,
+        "dba": 50.2
+      },
+      "url": "https://levoit.com/collections/neoclassic-humidifier/products/core300-p-air-purifier",
+      "sources": [
+        "https://levoit.com/collections/neoclassic-humidifier/products/core300-p-air-purifier",
+        "https://levoit.com/collections/replacement-filter-new",
+        "https://housefresh.com/levoit-core-300-review/"
+      ],
+      "filter_life": "6-8 months",
+      "regular_price": 99.99,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "levoit-core-400s-p",
+      "brand": "Levoit",
+      "model": "Core 400S-P",
+      "category": "air-purifier",
+      "price": 189.99,
+      "smoke_cadr_cfm": 247,
+      "filter_price": 49.99,
+      "filter_cost_year": [
+        74.99,
+        99.98
+      ],
+      "quiet_speed": {
+        "watts": 8.51,
+        "dba": 43.2
+      },
+      "top_speed": {
+        "watts": 39.64,
+        "dba": 60.3
+      },
+      "url": "https://levoit.com/collections/core-air-purifier",
+      "sources": [
+        "https://levoit.com/collections/core-air-purifier",
+        "https://levoit.com/collections/replacement-filter-new",
+        "https://housefresh.com/levoit-core-400s-review"
+      ],
+      "filter_life": "6-8 months",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "levoit-vital-200s-p",
+      "brand": "Levoit",
+      "model": "Vital 200S-P",
+      "category": "air-purifier",
+      "price": 199.99,
+      "smoke_cadr_cfm": 254,
+      "filter_price": 49.99,
+      "filter_cost_year": [
+        49.99,
+        99.98
+      ],
+      "quiet_speed": {
+        "watts": 8.01,
+        "dba": 41.9
+      },
+      "top_speed": {
+        "watts": 44.55,
+        "dba": 57.7
+      },
+      "url": "https://www.chewy.com/levoit-vital-200s-p-smart-air/dp/1516102",
+      "sources": [
+        "https://www.chewy.com/levoit-vital-200s-p-smart-air/dp/1516102",
+        "https://levoit.com/collections/allergy-season-essentials/products/vital-200s-replacement-filter",
+        "https://housefresh.com/?p=18985"
+      ],
+      "filter_life": "6-12 months",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "levoit-core-600s-p",
+      "brand": "Levoit",
+      "model": "Core 600S-P",
+      "category": "air-purifier",
+      "price": 259.99,
+      "smoke_cadr_cfm": 391,
+      "filter_price": 59.99,
+      "filter_cost_year": [
+        59.99,
+        119.98
+      ],
+      "quiet_speed": {
+        "watts": 7.46,
+        "dba": 44.4
+      },
+      "top_speed": {
+        "watts": 48.1,
+        "dba": 62.3
+      },
+      "url": "https://levoit.com/products/core-600s-p-smart-air-purifier",
+      "sources": [
+        "https://levoit.com/products/core-600s-p-smart-air-purifier",
+        "https://housefresh.com/levoit-core-600s-review/"
+      ],
+      "filter_life": "6-12 months",
+      "regular_price": 299.99,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "blueair-211i-max",
+      "brand": "Blueair",
+      "model": "Blue Pure 211i Max",
+      "category": "air-purifier",
+      "price": 279.99,
+      "smoke_cadr_cfm": 435,
+      "filter_price": 69.99,
+      "filter_cost_year": [
+        93.32,
+        139.98
+      ],
+      "quiet_speed": null,
+      "top_speed": {
+        "watts": 46,
+        "dba": 53,
+        "note": "maker figures"
+      },
+      "url": "https://www.blueair.com/collections/air-purifiers-for-allergies/products/blue-pure-211i-max",
+      "sources": [
+        "https://www.blueair.com/collections/air-purifiers-for-allergies/products/blue-pure-211i-max",
+        "https://www.blueair.com/blogs/news/air-purifier-filter-replacement-frequency"
+      ],
+      "filter_life": "up to 9 months",
+      "regular_price": 349.99,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "honeywell-hpa300",
+      "brand": "Honeywell",
+      "model": "HPA300/HPA304",
+      "category": "air-purifier",
+      "price": 269.95,
+      "smoke_cadr_cfm": 300,
+      "filter_price": 79.49,
+      "filter_cost_year": [
+        112.44,
+        122.9
+      ],
+      "quiet_speed": {
+        "watts": 28.35,
+        "dba": 43.6
+      },
+      "top_speed": {
+        "watts": 76.2,
+        "dba": 59.5
+      },
+      "url": "https://honeywellstore.com/store/products/honeywell-hepa-air-purifier-hpa304.htm",
+      "sources": [
+        "https://honeywellstore.com/store/products/honeywell-hepa-air-purifier-hpa304.htm",
+        "https://www.staples.com/Honeywell-True-HEPA-Replacement-Filter-R-3-Pack/product_1023356",
+        "https://www.honeywellpluggedin.com/?p=13968",
+        "https://housefresh.com/?p=5255"
+      ],
+      "filter_life": "R 12 months, A pre-filter 3 months",
+      "status": "HPA304 discontinued at Honeywell Store",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "coway-airmega-400",
+      "brand": "Coway",
+      "model": "Airmega 400",
+      "category": "air-purifier",
+      "price": 649,
+      "smoke_cadr_cfm": 328,
+      "filter_price": 129,
+      "filter_cost_year": [
+        129,
+        258
+      ],
+      "quiet_speed": null,
+      "top_speed": {
+        "watts": 66,
+        "dba": 52,
+        "note": "maker figures"
+      },
+      "url": "https://cowaymega.com/products/airmega-400",
+      "sources": [
+        "https://cowaymega.com/products/airmega-400",
+        "https://cowaymega.com/products/coway-airmega-400-max2-filter-set"
+      ],
+      "filter_life": "1 year on the spec list, 6-12 months in the description",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "iqair-healthpro-plus",
+      "brand": "IQAir",
+      "model": "HealthPro Plus (XE)",
+      "category": "air-purifier",
+      "price": null,
+      "smoke_cadr_cfm": null,
+      "filter_price": null,
+      "filter_cost_year": [
+        158.99,
+        224.53
+      ],
+      "quiet_speed": {
+        "watts": 47.3,
+        "dba": 40.9
+      },
+      "top_speed": {
+        "watts": 145.2,
+        "dba": 61.2
+      },
+      "url": "https://www.iqair.com/us/newsroom/iqair-filter-price",
+      "sources": [
+        "https://www.iqair.com/us/newsroom/iqair-filter-price",
+        "https://housefresh.com/iqair-healthpro-plus-review/"
+      ],
+      "filter_life": "PreMax 12-18, HyperHEPA 36-48, V5-Cell 15-21 months at 10 h/day",
+      "checked": "2026-12-15"
     }
   ]
-};var $=function(i){return document.getElementById(i)};
+}
+;var $=function(i){return document.getElementById(i)};
 var s=$("rt-model");DB.products.filter(function(p){return p.wh}).sort(function(a,b){return a.wh-b.wh}).forEach(function(p){var o=document.createElement("option");o.value=p.wh;o.textContent=p.brand+" "+p.model+": "+p.wh.toLocaleString()+" Wh";s.appendChild(o)});
 var c=document.createElement("option");c.value="custom";c.textContent="Enter my own";s.appendChild(c);
 var first=DB.products.filter(function(p){return p.id==="ecoflow-delta-3-plus"})[0];if(first){s.value=first.wh}

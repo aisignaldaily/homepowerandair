@@ -120,7 +120,7 @@ Never plug a power station into a wall outlet to feed the house ("backfeeding").
 
 **How long will a power station run a house during an outage?** Divide usable Wh by your average watts. At about 111W of essentials, a 4,096Wh unit lasts around 31 hours; add a cycling furnace and it's closer to 10.
 
-**Is a power station better than a generator for home backup?** For outages of a few hours, yes: it's silent, needs no fuel and works indoors. For multi-day outages, a generator keeps going as long as you have fuel.
+**Is a power station better than a generator for home backup?** For outages of a few hours, yes: it's silent, needs no fuel and works indoors. For multi-day outages, a generator keeps going as long as you have fuel; see our [inverter generator picks](/guides/best-inverter-generator-for-home-backup/).
 
 **Do I need a transfer switch for a power station?** Only if you want it to power hard-wired circuits like the furnace or well pump. For plugging in a fridge and lamps with extension cords, no.
 

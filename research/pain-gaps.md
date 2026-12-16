@@ -52,3 +52,12 @@ Method: owner complaints that recur across several brands, from owner forums (DI
 ## 10. Air purifier filter bills (added 2026-12-15)
 - Evidence: Blueair owners on Trustpilot (https://ca.trustpilot.com/review/blueair.com, Nov 30 and Dec 4, 2026) and Best Buy (211i Max reviews) call filters too expensive; subscription cancel trouble; a Levoit Core 300 filter buyer names recurring cost as the main downside (https://bestbuy.com/site/reviews/levoit-3-stage-original-filter-for-core-300-white/6481078). Levoit says its filter light is a timer, not a sensor.
 - What we do: `filter_cost_year` [low, high] in products.json; filter cost per 100 cfm; CADR at a quiet speed (HouseFresh sub-45 dBA, attributed).
+
+## 11. Furnace lights, then quits, on battery or inverter power (added 2026-12-16)
+- Evidence: Garage Journal thread (furnace dead on a 3,500W Champion inverter through a 52-hour outage; replies report the same symptom on a 2,000W unit cured by bonding the neutral, plus frequency and ECO-mode causes) https://www.garagejournal.com/forum/threads/furnace-wont-run-on-generator.508605/; EcoFlow itself describes ignition for about two seconds then a grounding error https://www.ecoflow.com/us/blog/portable-power-station-for-gas-furnace; Lennox EL180 manual needs polarity, earth ground, <5% THD (codes E111/E112) https://www.lennox.com/dA/77615f5ada/508545-01.pdf; Goodman: neutral-to-burner under 10 ohms https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621003R3.pdf. More threads exist on diychatroom.com (new Trane, new Lennox) but could not be opened.
+- Why underserved: no station product page we read on Dec 16 states floating or bonded; Anker and Jackery furnace pages don't explain it.
+- What we do: neutral section in furnace guides; tell readers to ask the maker in writing; electrician-set single-circuit transfer switch; never advise a DIY jumper.
+
+## 12. Mini split nameplate BTU vs heat at 5°F (added 2026-12-16)
+- Evidence (spec gap, not an owner pattern): ENERGY STAR certified 5°F output of "12K" units runs 8,400-12,000 BTU (https://compare.ac/guides/best-mini-split-for-cold-climates); most retailer pages (Sylvane, HVACDirect, SupplyHouse) show only the nominal figure and a minimum operating temperature.
+- What we do: `heat_5f` and `heat_range` fields in products.json; a "Heat at 5°F" column in every mini split guide.

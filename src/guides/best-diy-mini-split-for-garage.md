@@ -14,7 +14,7 @@ The best DIY mini split for most garages is a **12,000 BTU pre-charged unit, suc
 
 Most garages need **12,000 BTU (about 400-550 sq ft) or 18,000 BTU (about 700-1,000 sq ft)**. The ENERGY STAR sizing chart puts 450-550 sq ft at 12,000 BTU, and makers rate the 12K units here at 500-550 sq ft.
 
-Garages are harder to heat and cool than a bedroom: the big door leaks air, walls are often uninsulated, and the slab is cold. ENERGY STAR's chart assumes a normal room, so treat it as a minimum for a garage. Insulating and weather-stripping the door usually does more than buying a bigger unit, and a load calculation (Manual J) by an HVAC pro is the accurate answer. Try your numbers in our [mini split size and cost calculator](/mini-split-size-and-cost-calculator/).
+Garages are harder to heat and cool than a bedroom: the big door leaks air, walls are often uninsulated, and the slab is cold. ENERGY STAR's chart assumes a normal room, so treat it as a minimum for a garage. Insulating and weather-stripping the door usually does more than buying a bigger unit, and a load calculation (Manual J) by an HVAC pro is the accurate answer. Try your numbers in our [mini split size and cost calculator](/mini-split-size-and-cost-calculator/). Sizing a room or ADU instead? See [the best mini split for 500 sq ft](/guides/best-mini-split-for-500-sq-ft/), which compares heat output at 5°F.
 
 - 1-car garage (about 250-300 sq ft): 12,000 BTU leaves room for poor insulation.
 - 2-car garage (about 400-600 sq ft), insulated: 12,000 BTU.

@@ -29,3 +29,9 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Published the first portable generator guide (Bing "inverter generator" ~6.2K) and the first air purifiers guide (hub was empty; Bing "air purifier" ~37.5K, long-tail angle). Five older guides and the home-backup hub now link to them.
 - Added 12 generators and 10 air purifiers to data/products.json, plus one updated generator, for later "interlock vs transfer switch", "Levoit vs Coway" and wildfire-smoke guides.
 - 11 guides live: past the 8-10 mark, so affiliate applications (Anker SOLIX, EcoFlow, Levoit, PowerSmart on Awin) are ready for Raheel.
+
+## 2026-12-16: daily run
+- Published the furnace power station guide: peak-season, both-engine buying phrase, and it leads to Anker SOLIX (30-day cookie) and BLUETTI. Linked from the power station pillar, the winter checklist and the fridge guide.
+- Published the 500 sq ft mini split guide: second page in a thin hub, linked from the garage guide and the mini split calculator.
+- products.json: 10 new products (4 stations, 6 mini splits) and 10 rechecked; mini splits now carry `heat_5f` and `heat_range` for a future cold-climate guide.
+- Stock note: most 2kWh+ stations are sold out or shipping from January to March. Guides now show delivery dates; re-check in January.

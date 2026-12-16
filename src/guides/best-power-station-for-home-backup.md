@@ -32,7 +32,7 @@ Run time is battery Wh × 85% ÷ average watts. The 85% is our allowance for inv
 
 <figure><img src="/img/best-power-station-for-home-backup-hours.png" alt="Grouped bar chart: estimated hours per charge for essentials only versus essentials plus a gas furnace blower. BLUETTI AC180 8.8 and 2.8 hours, Elite 200 V2 15.9 and 5.1, Jackery 3000 v2 23.5 and 7.6, EcoFlow DELTA Pro 3 31.4 and 10.1, Jackery 5000 Plus 38.6 and 12.4, EcoFlow DELTA Pro Ultra 47.0 and 15.2" width="1200" height="842" loading="lazy"><figcaption>Our estimates from maker capacities and EWEB's furnace-fan wattage, 85% usable battery. Dec 13, 2026.</figcaption></figure>
 
-Your furnace may run longer than 20 minutes an hour in a deep freeze, and a newer ECM blower may draw far less than 700W. Check the blower's nameplate, then plug your own numbers into the [outage run-time calculator](/outage-runtime-calculator/). Getting ready for a storm? Our [winter power outage checklist](/guides/how-to-prepare-for-a-winter-power-outage/) covers the free steps, the food clock and frozen pipes.
+Your furnace may run longer than 20 minutes an hour in a deep freeze, and a newer ECM blower may draw far less than 700W. Check the blower's nameplate, then plug your own numbers into the [outage run-time calculator](/outage-runtime-calculator/). Only backing up the furnace? [Size it from your gas bill](/guides/best-power-station-for-gas-furnace/) instead. Getting ready for a storm? Our [winter power outage checklist](/guides/how-to-prepare-for-a-winter-power-outage/) covers the free steps, the food clock and frozen pipes.
 
 ## Will it start the fridge and the furnace together?
 
@@ -65,7 +65,7 @@ Our picks from that table:
 - **Best value for a day of backup:** Jackery Explorer 3000 v2. At $1,499 it's the cheapest per usable kWh with real motor-starting headroom, and Jackery documents a manual transfer switch setup. Its catch: no expansion, 120V only, and it's sold out right now.
 - **Best if you want to grow into it:** EcoFlow DELTA Pro 3. 240V for a well pump, 12kWh on one unit, and a 10 ms switchover claim. Also sold out on Dec 13.
 - **What you can order today for a whole-day setup:** the DELTA Pro Ultra at $4,399, or the Jackery 5000 Plus bundle at $5,159. Both are serious money; read the generator comparison below before spending that.
-- **If you only need the fridge and Wi-Fi:** the BLUETTI AC180 at $499 ships now and runs the essentials for about 9 hours. It won't handle the furnace.
+- **If you only need the fridge and Wi-Fi:** the BLUETTI AC180 at $499 ships now and runs the essentials for about 9 hours. It won't handle the fridge and furnace together.
 
 Skip the Elite 200 V2 for furnace duty until BLUETTI publishes a motor surge figure, and the F3800 Plus until Anker's page shows one. Both may be fine; we just can't check.
 

@@ -40,7 +40,7 @@ Because the blower, the igniter, the control board and the thermostat all run on
 
 That start-up figure is the part most checklists skip, and it's one of the owner complaints we track: a station that looks big enough on paper [trips the instant a motor starts](https://forum.solar-electric.com/discussion/comment/77327). If the fridge compressor kicks on while the blower is already running, EWEB's numbers add up to about 3,600W for a second. Newer furnaces with ECM blowers often draw far less, so read your blower's nameplate before you buy anything.
 
-Most furnaces are hard-wired, so you can't just plug them into a station. An electrician can fit a transfer switch or a furnace inlet. That's a few hundred dollars of work we couldn't price reliably, so get a quote.
+Most furnaces are hard-wired, so you can't just plug them into a station. An electrician can fit a transfer switch or a furnace inlet. That's a few hundred dollars of work we couldn't price reliably, so get a quote. Our [gas furnace power station guide](/guides/best-power-station-for-gas-furnace/) explains the single-circuit switch to ask for, and the neutral problem that can stop the burner lighting.
 
 Electric heat is a different story. A 1,500W space heater empties a 3,072Wh station in about 1.7 hours at our 85% usable figure. If your heat is electric, batteries won't carry it through a winter outage. That's generator territory, or a warm place to go.
 

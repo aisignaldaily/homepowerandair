@@ -93,3 +93,28 @@ Live guides before this run: 9. Autocomplete endpoints refused again (WebFetch p
 ### Runner-ups
 - "generator interlock vs transfer switch" (pairs with today's neutral section) | "dual fuel generator vs power station" | "what size portable generator for a house" | "best air purifier for wildfire smoke" | "Levoit vs Coway" (today's data covers most of it) | "best basement dehumidifier" | mini splits hub still has one guide.
 - Tool idea: air purifier running-cost calculator (filter price, months, watts, state rate).
+
+## 2026-12-16 (daily run, Wednesday: no refresh slot)
+Live guides before this run: 11. Autocomplete worked again through WebFetch (Google and Bing).
+
+### Published: "Best Power Station for a Gas Furnace: Size It by Gas Bill" (outage-prep)
+- Autocomplete: Google "power station for furnace", "(best) (portable) power station for (gas) furnace", "will furnace work without power"; Bing "power station for furnace", "power station for gas furnace", "will gas furnace work during power outage". Both engines, buying intent, peak season.
+- Top results read: EcoFlow, Anker SOLIX and Jackery blogs, StationArena, OutageAuthority, PowerStationTips.
+- What they lack: brand blogs have no prices and only their own models; Anker and Jackery skip the neutral problem; PowerStationTips skips it too; all size by guessed blower watts and duty cycle. StationArena and OutageAuthority are strong, but neither lets readers size from their own gas bill.
+- Our information gain: gas-bill (therms/day) sizing from the Wisconsin field study; 10-model table with delivery dates; nameplate MCA x 115 check; "who says what" table on neutral/ground; all-in cost vs a small generator; couldn't-verify line.
+- Pain gaps: 2 (surge), new 11 (furnace neutral).
+- Older pillar fixed: the AC180 line now says it can't run fridge and furnace together (it clears the furnace alone on EWEB's chart).
+
+### Published: "Best Mini Split for 500 Sq Ft: 9K or 12K BTU, by Climate" (mini-splits, second guide in hub)
+- Autocomplete: Google "(best) mini split for 500 sq ft", "... garage", "... room", "... cost", "mini split size for 500 sq ft", "mini split btu for 500 sq ft"; Bing "mini split for 500 square feet / sq ft", "mini split size for 500 sq ft", "... garage".
+- Top results read: PickHVAC, HeatandCool, Filterbuy, Bob Vila.
+- What they lack: no heat output at low temperature, no heat-loss figures by climate, no running cost, and no prices by model.
+- Our information gain: heat-loss table by outdoor temperature and insulation; 5°F output column; minimum-output column; winter and 10-winter cost; note on Senville's conflicting figures.
+- Pain gaps: 5 (line set, "pre-charged" confusion), new 12 (nameplate vs 5°F).
+
+### Runner-ups
+- "generator interlock vs transfer switch" (Google: 10 variants incl. "cost", "kit vs manual"): strong, ready for the next home-backup slot. Skipped today because Dec 14 and 15 both had generator guides.
+- "will gas furnace work during power outage" / "how to run gas furnace during power outage" (Bing): partly covered today.
+- "best mini split for 500 sq ft garage": covered by the garage guide; refresh it with the 5°F column.
+- "Levoit vs Coway", "best air purifier for wildfire smoke", "best basement dehumidifier", "dual fuel generator vs power station".
+- Tool idea: "furnace backup by therms" field in the outage run-time calculator; heating mode for the mini split calculator (heat loss by outdoor temperature).

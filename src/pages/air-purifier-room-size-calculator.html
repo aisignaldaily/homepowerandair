@@ -1,0 +1,88 @@
+---
+title: Air Purifier Room Size Calculator: CADR and Yearly Cost | Home Power and Air
+description: What CADR an air purifier needs for your room, using AHAM's two-thirds rule or its wildfire-smoke rule, plus yearly filter and electricity cost and the models that fit.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / Air purifier room size</p>
+<h1>What size air purifier do I need for my room?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Enter the room and get the CADR to shop for, by AHAM's rule of thumb. Then add a filter price and your electricity rate to see what a year of running it costs, and which purifiers in our database are big enough.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<h3 style="margin-top:0">Room</h3>
+<div class="calc-grid">
+<div><label for="ap-sq">Room area (sq ft)</label><input id="ap-sq" type="number" min="0" value="300"><div class="hint">Length × width. A 15 × 20 ft room is 300 sq ft.</div></div>
+<div><label for="ap-h">Ceiling height (ft)</label><input id="ap-h" type="number" min="0" step="0.5" value="8"><div class="hint">AHAM's rule assumes 8 ft. We scale the result for taller or lower rooms.</div></div>
+<div><label for="ap-goal">What are you sizing for?</label><select id="ap-goal"><option value="0" selected>Everyday use (AHAM two-thirds rule)</option><option value="1">Wildfire smoke (AHAM: smoke CADR equal to room area)</option></select></div>
+</div>
+<h3>Yearly cost</h3>
+<div class="calc-grid">
+<div><label for="ap-fp">Replacement filter price ($)</label><input id="ap-fp" type="number" min="0" step="0.01" value="50"><div class="hint">Placeholder. Use the genuine filter set for your model.</div></div>
+<div><label for="ap-fm">Months between filter changes</label><input id="ap-fm" type="number" min="1" step="1" value="12"><div class="hint">The maker's interval. Smoke, pets and round-the-clock use shorten it.</div></div>
+<div><label for="ap-w">Power draw at the speed you'll use (watts)</label><input id="ap-w" type="number" min="0" step="0.1" value="45"><div class="hint">Placeholder for a top speed. Low speeds draw much less; see the table in our filter cost guide.</div></div>
+<div><label for="ap-hr">Hours it runs per day</label><input id="ap-hr" type="number" min="0" max="24" step="0.5" value="24"></div>
+<div><label for="ap-state">State (fills in the average price)</label><select id="ap-state"></select><div class="hint">Average residential price, January to September 2026 (<a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b">EIA Table 5.6.B</a>).</div></div>
+<div><label for="ap-rate">Your electricity price (¢/kWh)</label><input id="ap-rate" type="number" min="0" step="0.01" value="18.19"></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="ap-cadr">–</b><span>CADR to shop for (cfm)</span></div>
+<div><b id="ap-fy">–</b><span>filters per year</span></div>
+<div><b id="ap-ey">–</b><span>electricity per year</span></div>
+<div><b id="ap-ty">–</b><span>total per year</span></div>
+</div>
+<p class="calc-note" id="ap-note"></p>
+</div>
+
+<h2>Air purifiers big enough for this room</h2>
+<p>From our product database. A model is listed when the CADR on the maker's or retailer's page is at least the number above. CADR is measured on the top fan speed, so a machine that only just makes the list has to run flat out to do it.</p>
+<div class="table-wrap"><table id="ap-table"><thead><tr><th>Model</th><th>CADR (cfm)</th><th>Room it covers here</th><th>Genuine filters per year</th><th>Price checked</th></tr></thead><tbody></tbody></table></div>
+<p class="calc-note" id="ap-tnote"></p>
+
+<h2>Where the numbers come from</h2>
+<p><strong>Everyday rule.</strong> AHAM, the trade group behind the Verifide CADR seal, says: "As a rule of thumb, the CADR of your air cleaner should be equal to at least two-thirds of the room's area" (<a href="https://ahamverifide.org/?p=12">AHAM Verifide</a>). So a 300 sq ft room wants about 200 cfm. AHAM's suggested room sizes are based on 4.8 air changes an hour with an 8 ft ceiling (<a href="https://ahamverifide.org/wp-content/uploads/2026/02/AHAM-White-Paper_Air-Cleaner-ACH_2025.pdf">AHAM white paper</a>).</p>
+<p><strong>Wildfire smoke rule.</strong> AHAM's wording: "For wild fire smoke, AHAM recommends a Smoke CADR equal to the size of the room in square feet." That's one and a half times the everyday number, and its white paper puts it at 7.5 air changes an hour.</p>
+<p><strong>Ceiling height.</strong> AHAM only says a ceiling over 8 ft needs a machine rated for a larger room. We scale the CADR by your height divided by 8, because the rule is built on room volume. That scaling is our math, not AHAM's.</p>
+<p><strong>Cost.</strong> Filters per year is the filter price × 12 ÷ the months between changes. Electricity is watts × hours a day × 365 ÷ 1,000 × your price. The ranges in the table run from the maker's longest filter interval to its shortest.</p>
+
+<h2>Why buy one size up?</h2>
+<p>Because nobody runs a purifier on top speed in a bedroom. The CADR on the box comes from the highest setting, which is also the loudest. Buy a machine with more CADR than this calculator asks for and you can run it a speed or two lower and still hit the number. Our <a href="/guides/air-purifier-filter-cost-per-year/">filter cost guide</a> lists what several models deliver on a quiet speed, from HouseFresh's published measurements, along with their watts and noise.</p>
+
+<h2>What this calculator doesn't tell you</h2>
+<p>CADR measures particles: smoke, dust and pollen. It says nothing about gases, odors or carbon monoxide, and it isn't a health result. If you're buying for asthma, allergies or another medical reason, ask your doctor what to look for. During smoke events, follow your local air quality agency's advice.</p>
+<p>What we couldn't verify: stock for every model on the day you read this, and AHAM's own directory listings. The CADR figures are the ones each maker or retailer publishes.</p>
+<h2>Related</h2>
+<ul>
+<li><a href="/guides/air-purifier-filter-cost-per-year/">Air purifier filter cost per year: 10 models compared</a></li>
+<li><a href="/air-purifiers/">Air purifier guides</a></li>
+<li><a href="/outage-runtime-calculator/">How long will a power station run it in an outage?</a></li>
+</ul>
+<p class="small-note">AHAM rules, purifier prices, CADR figures and filter prices checked December 16, 2026 (each row shows its own date). Filter intervals are the makers' own. Estimates only.</p>
+</div>
+<script>
+(function(){
+var DB={{products_json}};
+var S={"U.S. average":18.19,"Alabama":16.53,"Alaska":27.38,"Arizona":15.30,"Arkansas":13.85,"California":32.35,"Colorado":16.92,"Connecticut":27.44,"Delaware":18.08,"District of Columbia":24.96,"Florida":15.25,"Georgia":15.58,"Hawaii":46.64,"Idaho":13.14,"Illinois":19.22,"Indiana":17.04,"Iowa":14.60,"Kansas":15.33,"Kentucky":14.12,"Louisiana":13.28,"Maine":30.33,"Maryland":21.34,"Massachusetts":30.27,"Michigan":21.88,"Minnesota":16.54,"Mississippi":14.98,"Missouri":14.49,"Montana":14.28,"Nebraska":13.03,"Nevada":13.35,"New Hampshire":27.12,"New Jersey":24.14,"New Mexico":15.53,"New York":29.17,"North Carolina":15.00,"North Dakota":12.62,"Ohio":18.84,"Oklahoma":14.01,"Oregon":15.49,"Pennsylvania":21.24,"Rhode Island":29.14,"South Carolina":15.97,"South Dakota":14.75,"Tennessee":13.73,"Texas":16.01,"Utah":13.21,"Vermont":24.02,"Virginia":17.03,"Washington":14.47,"West Virginia":15.64,"Wisconsin":19.09,"Wyoming":14.09};
+var $=function(i){return document.getElementById(i)};function v(i){var n=parseFloat($(i).value);return isFinite(n)&&n>0?n:0}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function usd(n){return "$"+Math.round(n).toLocaleString()}
+function day(d){var m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],p=String(d).split("-");return p.length===3?m[parseInt(p[1],10)-1]+" "+parseInt(p[2],10)+", "+p[0]:d}
+var sel=$("ap-state");Object.keys(S).forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=k+" ("+S[k].toFixed(2)+"¢)";sel.appendChild(o)});
+sel.addEventListener("change",function(){$("ap-rate").value=S[sel.value];calc()});
+var P=(DB.products||[]).filter(function(p){return p.category==="air-purifier"&&p.cadr_checked&&p.cadr_checked.cfm&&p.price&&!/discontinued/i.test(p.status||"")}).sort(function(a,b){return a.cadr_checked.cfm-b.cadr_checked.cfm});
+function calc(){
+var sq=v("ap-sq"),h=v("ap-h")||8,smoke=$("ap-goal").value==="1",f=(smoke?1:2/3)*(h/8),need=Math.ceil(sq*f);
+$("ap-cadr").textContent=sq?need.toLocaleString():"–";
+var fy=v("ap-fm")?v("ap-fp")*12/v("ap-fm"):0,ey=v("ap-w")*Math.min(v("ap-hr"),24)*365/1000*v("ap-rate")/100;
+$("ap-fy").textContent=usd(fy);$("ap-ey").textContent=usd(ey);$("ap-ty").textContent=usd(fy+ey);
+$("ap-note").textContent=!sq?"Enter the room's area to get a CADR.":(smoke?"Wildfire smoke rule: smoke CADR equal to the room's area":"Everyday rule: CADR of two-thirds of the room's area")+(h!==8?", scaled for a "+h+" ft ceiling":"")+". That's on the top fan speed. Cost figures are estimates from the numbers you entered.";
+var tb=$("ap-table").querySelector("tbody"),rows="",n=0;
+P.forEach(function(p){var c=p.cadr_checked.cfm;if(!sq||c<need)return;n++;
+var fr=p.filter_cost_year||[],fc=fr.length?(Math.round(fr[0])===Math.round(fr[1])?usd(fr[0]):usd(fr[0])+"–"+usd(fr[1])):"n/a";
+rows+='<tr><td><a href="'+esc(p.url)+'" rel="nofollow noopener">'+esc(p.brand+" "+p.model)+'</a></td><td>'+c+'</td><td>up to '+Math.floor(c/f).toLocaleString()+' sq ft</td><td>'+fc+'</td><td>$'+p.price.toFixed(2)+' ('+day(p.checked)+')</td></tr>'});
+tb.innerHTML=rows||'<tr><td colspan="5">'+(sq?"None of the "+P.length+" models we track reaches "+need.toLocaleString()+" cfm. Look for a larger machine, or split the space and size each part.":"Enter a room area above.")+'</td></tr>';
+var big=P.length?P[P.length-1]:null;
+$("ap-tnote").textContent=n?"Smallest first. A bigger CADR than you need lets you run a lower, quieter speed.":(big&&sq?"The largest we track is the "+big.brand+" "+big.model+" at "+big.cadr_checked.cfm+" cfm.":"");
+}
+document.querySelectorAll(".calc input,.calc select").forEach(function(i){i.addEventListener("input",calc);i.addEventListener("change",calc)});calc();
+})();
+</script>

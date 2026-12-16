@@ -4,15 +4,19 @@ description: Genuine replacement filters run about $45 to $258 a year. Ten air p
 hub: air-purifiers
 type: Comparison
 date: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 minutes: 8
 ---
 
 Expect to pay **$45 to $140 a year** for genuine filters on a typical room air purifier, and $129 to $258 on big or premium ones like the Coway Airmega 400 and IQAir HealthPro Plus. Electricity adds $10 to $15 on a quiet speed for an efficient model, or $55 to $120 at full blast all year.
 
-For the lowest bill in a medium room, we'd buy the Winix 5510. It's $199.99, needs one filter set a year ($49.99 on sale, $79.99 list), and uses about $10 of electricity on its third-quietest setting. The Coway AP-1512HH is close behind, with a filter price that doesn't depend on a sale.
+For the lowest bill in a medium room, we'd buy the Winix 5510 or its twin, the 5520. Winix's own store had the 5520 at $199.99 on December 16 and no longer listed the 5510. It needs one filter set a year ($49.99 on sale, $79.99 list), and uses about $10 of electricity on its third-quietest setting. The Coway AP-1512HH is close behind, with a filter price that doesn't depend on a sale.
 
-Researched from specs, prices and owner feedback, checked December 15, 2026. We haven't tested these machines. Measured watts and noise come from HouseFresh's published tests, and we say so each time.
+Researched from specs, prices and owner feedback, checked December 15, 2026.
+
+*What changed, Dec 16:* we re-checked the Levoit, Coway, Winix and Blueair prices. Winix's store now sells the 5520 in place of the 5510, at the same $199.99. Everything else stands as of Dec 15.
+
+Know your room size but not the CADR to shop for? The [air purifier room size calculator](/air-purifier-room-size-calculator/) works it out and adds up a year of filters and electricity. We haven't tested these machines. Measured watts and noise come from HouseFresh's published tests, and we say so each time.
 
 ## How much do air purifier filters cost per year? (10 compared)
 
@@ -21,7 +25,7 @@ It depends on two numbers, the filter's price and how often the maker says to ch
 | Air purifier | Price | Smoke or fine-dust CADR (cfm) | Genuine filter | Replace every | Filters per year | Per 100 cfm |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Levoit Core 300-P](https://levoit.com/collections/neoclassic-humidifier/products/core300-p-air-purifier) | $84.99 | 143 | [$29.99](https://levoit.com/collections/replacement-filter-new) | 6-8 months | $45-$60 | $31-$42 |
-| [Winix 5510](https://www.winixamerica.com/product-category/air-purifiers/?gad=1) | $199.99 | 252 | [$49.99 sale, $79.99 list](https://www.winixamerica.com/product/filter-q-1712-0123-00) | 12 months | $50-$80 | $20-$32 |
+| [Winix 5510 / 5520](https://www.winixamerica.com/product-category/air-purifiers/?v=7516fd43adaa) | $199.99 (5520) | 252 | [$49.99 sale, $79.99 list](https://www.winixamerica.com/product/filter-q-1712-0123-00) | 12 months | $50-$80 | $20-$32 |
 | [Levoit Vital 200S-P](https://www.chewy.com/levoit-vital-200s-p-smart-air/dp/1516102) | $199.99 | 254 | [$49.99](https://levoit.com/collections/allergy-season-essentials/products/vital-200s-replacement-filter) | 6-12 months | $50-$100 | $20-$39 |
 | [Coway AP-1512HH](https://cowaymega.com/products/coway-mighty-br-ap-1512hh) | $239.99 | 233 | [$59.79 set](https://cowaymega.com/products/airmega-200m-ap-1512hh-filter-set) | Carbon 6, HEPA 12 months | $60 | $26 |
 | [Levoit Core 600S-P](https://levoit.com/products/core-600s-p-smart-air-purifier) | $259.99 | 391 | $59.99 | 6-12 months | $60-$120 | $15-$31 |
@@ -31,13 +35,15 @@ It depends on two numbers, the filter's price and how often the maker says to ch
 | [Coway Airmega 400](https://cowaymega.com/products/airmega-400) | $649 | 328 | [$129 set](https://cowaymega.com/products/coway-airmega-400-max2-filter-set) | 6-12 months | $129-$258 | $39-$79 |
 | [IQAir HealthPro Plus](https://www.iqair.com/us/newsroom/iqair-filter-price) | About $1,200 ([HouseFresh](https://housefresh.com/iqair-healthpro-plus-review/)) | Not published by IQAir | $79, $99 and $199 | 12 to 48 months, three filters | $159-$225 | n/a |
 
+The Winix 5510 and 5520 share [one manual](https://www.winixamerica.com/wp-content/uploads/2025/09/5510-5520_User-Manual2610-0361-00EN2-CFR1.pdf), which says the cases differ but "performance is the same", and both take Filter Q. If you want the 5510 itself, [Sylvane listed it](https://www.sylvane.com/products/winix-5510-5520-true-hepa-large-room-smart-wifi-air-purifier) at $229.99 on Dec 16, backordered. HouseFresh's measurements further down are of the 5510.
+
 Coway's $59.79 set is one HEPA and two carbon filters, [HouseFresh says](https://housefresh.com/coway-airmega-ap-1512hh-review/), so it covers a full year.
 
 The last column is the one to shop by. CADR is how much cleaned air comes out, so "per 100 cfm" tells you what the cleaning costs, not just the cartridge. The cheap little Core 300-P has the smallest yearly bill and one of the worse rates, because it moves so little air.
 
 <figure><img src="/img/air-purifier-filter-cost-per-year-chart.png" alt="Bar chart of yearly genuine filter cost: Winix 5510 $50 to $80, Coway AP-1512HH $60, Levoit Core 300-P $45 to $60, Levoit Vital 200S-P $50 to $100, Levoit Core 400S-P $75 to $100, Levoit Core 600S-P $60 to $120, Honeywell HPA300 $112 to $123, Blueair 211i Max $93 to $140, IQAir HealthPro Plus $159 to $225, Coway Airmega 400 $129 to $258" width="1200" height="860" loading="lazy"><figcaption>Our math from maker and retailer filter prices and the makers' replacement intervals, checked December 15, 2026.</figcaption></figure>
 
-**Price check (Dec 15, 2026):** the cheapest full year of genuine filters we found was the Levoit Core 300-P at about $45, if the filter lasts 8 months. For a medium room it was the Winix Filter Q at $49.99 on Winix's site, down from $79.99. Sale prices move, so budget on $80.
+**Price check (Dec 16, 2026):** the cheapest full year of genuine filters we found was the Levoit Core 300-P at about $45, if the filter lasts 8 months. For a medium room it was the Winix Filter Q at $49.99 on Winix's site, down from $79.99. Sale prices move, so budget on $80.
 
 ## How often do you really need to change an air purifier filter?
 
@@ -89,7 +95,7 @@ You get roughly half the cleaning. CADR ratings come from the top speed, and few
 
 [ENERGY STAR's rule](https://energystar.gov/products/ask-the-experts/how-choose-room-air-cleaner) is a CADR of at least two-thirds of the room's square footage, with 8 ft ceilings. Turn it around and multiply the quiet cfm by 1.5. The Winix covers about 190 sq ft quietly and 380 sq ft at full noise. The Core 600S covers about 235 sq ft quietly.
 
-So buy one size bigger than the box suggests if you'll run it on low. The Core 600S costs $60 more than the Winix and cleans about 25% more air at the same noise. That's worth it for a living room, less so for a 12 x 14 bedroom.
+So buy one size bigger than the box suggests if you'll run it on low. The [room size calculator](/air-purifier-room-size-calculator/) gives the CADR for your room and lists the models that clear it. The Core 600S costs $60 more than the Winix and cleans about 25% more air at the same noise. That's worth it for a living room, less so for a 12 x 14 bedroom.
 
 ## Which air purifier costs least to own over five years?
 

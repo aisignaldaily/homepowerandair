@@ -49,6 +49,8 @@ Act as this site's revenue strategist, not just its writer. Every run, and in th
 ## Affiliate programs (apply at 8-10 guides)
 Anker SOLIX (~5%, 30-day cookie: lean on it), EcoFlow (5-8%, 7-day), Bluetti (up to 10%), Jackery (5%+), Goal Zero and retailers via networks. Mini splits: MRCOOL DIY Direct (4%), HVACDirect, Sylvane, The Furnace Outlet, TURBRO (Awin). Amazon only as backup from month 2-3.
 
+Awin check (2026-12-16, Awin account approved; details and URLs in research/revenue-log.md): PowerSmart is on Awin (5-15% content, generators). Levoit's own page points to Impact, but Awin lists a US Vesync program (Levoit, Cosori; 7-20% stated). TURBRO on Awin pays only 1-5%. AlorAir (crawl space dehumidifiers) is on Awin at about 10%, 30-day cookie. The Coway and Blueair programs found on Awin are UK/DE/FR only, so link Coway and Blueair untracked and don't plan guides around their commission.
+
 ## SEO / AEO checklist for every guide
 Searcher-wording title and H2s (from Google/Bing autocomplete); answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced, drawn from data/products.json); who should skip it (format varies per the Voice section); true cost-to-own math with assumptions shown; FAQ in searcher wording (bold questions or H3s under an "FAQ" H2); 3-5 internal links including the matching tool; visible updated date; sources. Never pad or duplicate; drop a weak topic.
 

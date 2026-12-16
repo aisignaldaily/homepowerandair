@@ -35,3 +35,33 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Published the 500 sq ft mini split guide: second page in a thin hub, linked from the garage guide and the mini split calculator.
 - products.json: 10 new products (4 stations, 6 mini splits) and 10 rechecked; mini splits now carry `heat_5f` and `heat_range` for a future cold-climate guide.
 - Stock note: most 2kWh+ stations are sold out or shipping from January to March. Guides now show delivery dates; re-check in January.
+
+## 2026-12-16: weekly revenue review
+Found:
+- Demand: autocomplete (Google suggest, Bing osjson) was refused again, so no fresh suggestion pull; used WebSearch. "air purifier" stays the largest Bing term (37.5K) with one guide and, until today, no tool. Storm season runs to March.
+- Tax credits: IRS FAQ (FS-2025-05, Aug 21, 2025, no later update shown) still says section 25D is not allowed for expenditures after Dec 31, 2025 and 25C not for property placed in service after Dec 31, 2025. The solar calculator and the generator guide already say this; nothing changed. https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb
+- News: Cummins Onan P5000iDF EFI recall (CPSC 27-087, Nov 12, 2026, about 2,960 units, fuel-tank venting). Generac GP-series portable recall (about 149,400 US units sold May 2025 to Feb 2026, carburetor fuel leak; the CPSC page didn't load, details from Generac's recall page). Neither model is in our guides. URLs in topic-log.md.
+- Winix's store no longer lists the 5510, our filter-cost guide's top pick; it lists the 5520 at $199.99 (regular $259.99). Sylvane: 5510 at $229.99, backordered.
+- Levoit's own pages state lower CADR than our guide for two models (Core 400S-P 231 vs 247; Vital 200S-P 250 vs 254). The guide's figures were taken from makers or HouseFresh on Dec 15; left as they are and flagged for the next refresh.
+- Affiliate terms read today (nothing applied for; Bluetti US and EcoFlow Awin requests from Dec 16 not re-flagged):
+  - PowerSmart, Awin 98121: 5-15% for content publishers per the Awin profile (PowerSmart's own page says 10-15%), cookie shown as both 14 days and 30 days on the same profile, accessories and parts excluded. https://ui.awin.com/merchant-profile/98121 and https://powersmartusa.com/pages/affiliate-program
+  - Vesync (Levoit, Cosori, Etekcity), Awin 94393, ships to the US: 7-20% stated, cookie shown as both 7 days and 30 days. https://ui.awin.com/merchant-profile/94393 . Levoit's own affiliate page names Impact instead: up to 10%, 30 days, last click. https://levoit.com/pages/affiliates
+  - AlorAir (dehumidifiers), Awin 124284: about 10% (the page's sentence is cut off), 30-day cookie, no brand bidding. https://ui.awin.com/merchant-profile-terms/124284
+  - TURBRO, Awin 46463: 1-5%, cookie shown as both 7 and 30 days. Low; not worth leaning on. https://ui.awin.com/merchant-profile/46463
+  - Coway on Awin is UK (79336), DE/GB/NL (79332) and FR (131754) only: up to 7.5%, 30 days, filters not commissionable. Blueair on Awin is UK only (122208): 3%, 30 days. No US Awin program found for either.
+  - Windmill (air purifiers, window ACs), Awin 74772: 5%+, 30 days. https://ui.awin.com/merchant-profile/74772
+  - Not verified: Anker SOLIX on Awin (no US Awin profile found today), and the Awin commission-group pages, which wouldn't load.
+- Competitors: HouseFresh's CADR calculator and Sylvane's room size guide return a CADR or a room size only. None adds yearly filter cost, electricity, or a list of models that clear the number with prices.
+
+Changed:
+- New tool /air-purifier-room-size-calculator/ (src/pages/air-purifier-room-size-calculator.html): CADR by AHAM's two-thirds rule or its wildfire-smoke rule, ceiling-height scaling (our math, labelled), yearly filter and electricity cost, and the models in products.json that clear the number, each with its checked date and a maker link. Linked from the tools page, home page, the air purifiers hub and the filter-cost guide. Why: biggest search term on the site had no tool and no path from "what size" to a product.
+- Standby generator calculator: optional LRA field. It shows LRA x 240 V plus the other running loads in kVA and tells the reader to compare that with the generator's motor-starting rating, closing the follow-up from Dec 14.
+- Filter-cost guide: Winix row and opening now say 5510 / 5520 with the Dec 16 store status, a "What changed" line, and two links to the new tool. Price check re-dated to Dec 16 (Levoit, Coway, Winix, Blueair re-checked; Honeywell, IQAir, Airmega 400 filter and Chewy not re-checked).
+- products.json: seven air purifiers re-checked today and given `cadr_checked` (cfm, source, date); Winix entry renamed 5510 / 5520.
+- CLAUDE.md: one paragraph on which programs are on Awin. topic-log.md: new priority list.
+
+Watch next week:
+- Search Console and Bing impressions for the new calculator and the air purifier hub.
+- Winix 5510 stock and whether the 5520 price holds; Blueair 211i Max showed a "notify me" form next to its cart button.
+- January restock of 2kWh+ power stations (still open from Dec 16 daily run).
+- Needs Raheel: Awin join requests for PowerSmart (98121), Vesync/Levoit (94393) and AlorAir (124284).

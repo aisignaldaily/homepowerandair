@@ -118,3 +118,20 @@ Live guides before this run: 11. Autocomplete worked again through WebFetch (Goo
 - "best mini split for 500 sq ft garage": covered by the garage guide; refresh it with the 5°F column.
 - "Levoit vs Coway", "best air purifier for wildfire smoke", "best basement dehumidifier", "dual fuel generator vs power station".
 - Tool idea: "furnace backup by therms" field in the outage run-time calculator; heating mode for the mini split calculator (heat loss by outdoor temperature).
+
+## 2026-12-16 (weekly revenue review: steering for the daily runs)
+Autocomplete: suggestqueries.google.com and api.bing.com refused again (WebFetch permission request not answered, unattended run). Wording below comes from WebSearch result titles and the stored Bing Webmaster volumes, so confirm with autocomplete when a run can reach it.
+
+New tool live: /air-purifier-room-size-calculator/ (AHAM two-thirds rule, AHAM wildfire-smoke rule, yearly filter + electricity cost, models from data/products.json that carry `cadr_checked`). Every air purifier guide should link it, and new purifier products added to products.json should get a `cadr_checked` {cfm, source, date} so they show up in the tool.
+
+PRIORITY for the next 7-10 runs (air purifiers are the biggest Bing term at 37.5K with one guide; Dec-Mar storm season still gets every other slot):
+1. "what size air purifier do I need" / "air purifier room size" (air-purifiers): the calculator's supporting guide. Top results (HouseFresh CADR calculator, Sylvane room size guide, Smart Air, Harvard sizing tool) give CADR only: none add yearly filter cost, noise at the speed that meets the CADR, or a cross-brand "covers X sq ft quietly" table. Pain gap 10.
+2. "Levoit vs Coway" (Core 400S-P vs AP-1512HH, or Vital 200S-P): both rows are in products.json and were re-checked Dec 16. Note the Levoit CADR disagreement (below).
+3. "best air purifier for wildfire smoke" using AHAM's smoke rule (smoke CADR = room sq ft); no health claims.
+4. Storm season, alternate with the above: "generator interlock vs transfer switch" (home-backup), "best dual fuel generator for home backup" (Bing ~1.7K; PowerSmart is on Awin), "best power station under $1,000".
+5. Dehumidifiers: "best basement dehumidifier" now has a commissionable brand (AlorAir on Awin, about 10%, 30-day).
+
+Data notes for writers:
+- Levoit Core 400S-P: Levoit's product page and blog state 231 cfm (Dec 16); our Dec 15 guide used 247. Vital 200S-P: Levoit states 250; the guide used 254. Say which source a CADR comes from, and when a comparison guide is written, put both in a "what each source says" row.
+- Winix's store no longer lists the 5510 (Dec 16); it sells the 5520 at $199.99. The shared manual says performance is the same and both take Filter Q. Sylvane had the 5510 at $229.99, backordered.
+- Recalls to mention if a guide lists these models: Generac GP-series portables (GP3600, GP4000 DF, GP6500/E/E DF, GP6700E DF, GP8000E, GP9200E, GP9500E TF; about 149,400 US units sold May 2025 to Feb 2026; carburetor fuel leak; https://www.generac.com/about/recalls/GP-Carburetor) and the Cummins Onan P5000iDF EFI dual fuel (CPSC 27-087, Nov 12, 2026, about 2,960 units; https://cpsc.gov/Recalls/2027/Cummins-Recalls-Portable-Generators-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards). Neither model is in a live guide today.

@@ -60,18 +60,27 @@ gtag('js',new Date());gtag('config','G-TJW17R570G');
 <thead><tr><th style="text-align:left">Run it?</th><th style="text-align:left">Appliance</th><th>Running W</th><th>Starting W</th></tr></thead>
 <tbody id="gs-rows"></tbody>
 </table></div>
+<div class="calc-grid" style="margin-top:16px">
+<div><label for="gs-lra">Central AC locked rotor amps (LRA), optional</label><input id="gs-lra" type="number" min="0" step="0.1" placeholder="From the outdoor unit's label"><div class="hint">The label on the outdoor unit lists RLA and LRA. Fill this in and we'll work out the worst-case start-up surge at 240 volts.</div></div>
+</div>
 <div class="calc-out" aria-live="polite">
 <div><b id="gs-run">–</b><span>running watts</span></div>
 <div><b id="gs-start">–</b><span>biggest starting watts</span></div>
 <div><b id="gs-kw">–</b><span>generator size to ask about</span></div>
+<div id="gs-lra-box" hidden><b id="gs-kva">–</b><span>worst-case AC start, with the rest running</span></div>
 </div>
 <p class="calc-note" id="gs-note"></p>
+<p class="calc-note" id="gs-lra-note"></p>
 </div>
 
 <h2>How the math works</h2>
 <p>We use a common rule of thumb: add up the running watts of everything you ticked, then add the starting watts of the single biggest motor (<a href="https://www.bobvila.com/articles/how-big-of-a-generator-do-i-need">Bob Vila</a> lays out the same formula). Motors like an AC compressor, a well pump or a fridge draw a short burst when they start. That burst, not the running load, is usually what decides the size.</p>
 <p>It's conservative. Generac's own advice is that bigger isn't always better, because every appliance rarely starts at the same second, and load-management modules can shed a big load like the AC while something else starts (<a href="https://www.generac.com/resources/home-management/what-size-generator-do-i-need/">Generac</a>). Generac's air-cooled home standby range runs from 10 kW to 28 kW, so round up to the nearest size a dealer offers.</p>
 <p>The example wattages come from published charts (<a href="https://modernize.com/generators/size">Modernize</a>, <a href="https://poweroutage.us/generators/what-size-generator-do-I-need-for-my-house">PowerOutage.us</a>). Real appliances vary a lot. A 2-ton heat pump and a 5-ton AC are very different loads. Check each nameplate (watts = volts × amps), or ask the dealer to do a load calculation.</p>
+
+<h2>Why is there a box for the AC's LRA?</h2>
+<p>Because the chart figure for a central AC is a typical surge, not the worst case. For the first split second a compressor can pull its locked rotor amps (LRA), and LRA × 240 volts can be far more than the starting watts a wattage chart lists. Sources disagree widely on this number, which we lay out in <a href="/guides/what-size-standby-generator-do-i-need/">what size standby generator do I need</a>.</p>
+<p>Enter the LRA from your outdoor unit's label and the calculator shows that surge plus everything else you ticked, in kVA. Don't compare it with the generator's kW. Compare it with the motor-starting rating (kVA) on the generator's spec sheet, which is higher than its kW rating because a generator can deliver extra for a moment. If the surge is above that rating, ask the installer about a soft starter on the AC or a load manager. We treat watts and volt-amps as roughly equal here to keep it readable; an installer's load calculation does it properly.</p>
 
 <h2>Before you buy</h2>
 <ul>
@@ -80,7 +89,7 @@ gtag('js',new Date());gtag('config','G-TJW17R570G');
 <li>Get at least three written quotes. Installation often costs as much as the unit.</li>
 <li>Compare it with a home battery or a power station if you only need the fridge, lights and Wi-Fi: <a href="/battery-vs-generator-cost-calculator/">battery vs generator 10-year cost</a>.</li>
 </ul>
-<p class="small-note">Sources checked December 13, 2026. Estimates only, not an electrical design. A dealer's load calculation decides the final size.</p>
+<p class="small-note">Sources checked December 13, 2026; LRA field added December 16, 2026. Estimates only, not an electrical design. A dealer's load calculation decides the final size.</p>
 </div>
 <script>
 (function(){
@@ -94,7 +103,12 @@ document.getElementById("gs-run").textContent=Math.round(run).toLocaleString()+"
 document.getElementById("gs-start").textContent=Math.round(big).toLocaleString()+" W";
 document.getElementById("gs-kw").textContent=kw?(Math.ceil(kw*10)/10).toFixed(1)+" kW":"–";
 var n=!kw?"Tick at least one appliance.":(kw<10?"That load is under the smallest air-cooled standby size (10 kW). A home battery, a power station or a portable generator with an interlock may cost far less.":(kw>28?"That's beyond Generac's largest air-cooled model (28 kW). Ask a dealer about load management or a liquid-cooled unit.":"Ask dealers about units at or just above "+(Math.ceil(kw*10)/10).toFixed(1)+" kW. The biggest starting load is "+bigName+"."));
-document.getElementById("gs-note").textContent=n}
+document.getElementById("gs-note").textContent=n;
+var lra=v("gs-lra"),ai=5,acOn=document.getElementById("gs-c"+ai).checked,box=document.getElementById("gs-lra-box"),ln=document.getElementById("gs-lra-note");
+if(lra>0&&acOn){var surge=lra*240,rest=run-v("gs-r"+ai),peak=(surge+rest)/1000;box.hidden=false;
+document.getElementById("gs-kva").textContent=(Math.ceil(peak*10)/10).toFixed(1)+" kVA";
+ln.textContent=lra+" LRA × 240 V = "+Math.round(surge).toLocaleString()+" W for the AC's first instant, plus "+Math.round(rest).toLocaleString()+" W already running. Ask for a generator whose motor-starting rating is above "+(Math.ceil(peak*10)/10).toFixed(1)+" kVA, or a soft starter or load manager. The kW figure still uses the chart's starting watts."}
+else{box.hidden=true;ln.textContent=lra>0?"Tick Central AC in the table to use the LRA you entered.":""}}
 document.querySelectorAll(".calc input").forEach(function(i){i.addEventListener("input",calc);i.addEventListener("change",calc)});calc();
 })();
 </script>

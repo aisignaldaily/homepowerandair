@@ -88,7 +88,7 @@ Price per usable kWh (price ÷ battery × 85%) is the fairest way to compare siz
 | Anker SOLIX C2000 Gen 2 | $1,498 | 1.74 | $861 |
 | Anker SOLIX F3800 Plus | $4,799 | 3.26 | $1,470 |
 
-Spread over 10 years, a $1,499 station is about $150 a year. Add the hookup: a manual transfer switch or inlet and interlock fitted by a licensed electrician. We don't have a dated quote for that, so get two; it's a one-time cost that also makes the station far easier to use at 2 a.m. in the dark.
+Spread over 10 years, a $1,499 station is about $150 a year. Add the hookup: a manual transfer switch or inlet and interlock fitted by a licensed electrician. Our [interlock vs transfer switch comparison](/guides/generator-interlock-vs-transfer-switch/) puts that at roughly $480 to $1,525 installed; it's a one-time cost that also makes the station far easier to use at 2 a.m. in the dark.
 
 For comparison, a 22kW standby generator ran about $13,000 installed in our [whole house generator math](/guides/is-a-whole-house-generator-worth-it/). A power station wins easily for outages measured in hours. For outages measured in days, it doesn't, unless you add solar. The [battery vs generator cost calculator](/battery-vs-generator-cost-calculator/) runs both on your own numbers.
 

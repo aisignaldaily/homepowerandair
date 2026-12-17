@@ -69,7 +69,7 @@ This is the spec buyers miss. One owner on [TractorByNet](https://tractorbynet.c
 So ask your electrician which route fits before you buy:
 
 - **Buy a floating-neutral generator.** Honda's [manual](https://cdn.powerequipment.honda.com/pe/pdf/manuals/00X31Z376240.pdf) lists the EU7000iS as neutral floating, and Westinghouse lists the iGen5000DFc the same way. Generac says most inverter generators float, but four of our seven 240V picks are bonded.
-- **Switch the neutral.** A transfer switch with a switched neutral keeps the two bonds apart. An [older generator hookup guide](https://generators.smps.us/GFCI%20issue%20with%20transfer%20switch.pdf) puts a neutral kit near $100 and a three-pole switch near $500, parts only.
+- **Switch the neutral.** A transfer switch with a switched neutral keeps the two bonds apart. An [older generator hookup guide](https://generators.smps.us/GFCI%20issue%20with%20transfer%20switch.pdf) puts a neutral kit near $100 and a three-pole switch near $500, parts only. Our [interlock vs transfer switch guide](/guides/generator-interlock-vs-transfer-switch/) lists current models and prices.
 - **Have the generator's bond removed.** Champion publishes a [conversion bulletin](https://help.championpowerequipment.com/article/hc7aqend1j-converting-your-open-frame-inverter-to-floating-neutral-201176) for the 201176. DuroMax's [instructions for a sister model](https://cdn.shopify.com/s/files/1/0613/1168/0689/files/XP11000iHT_removing_the_bond_instructions_WEB.pdf) say only a qualified electrician should do it, and that it switches off the generator's GFCI protection. Put a label on it.
 
 Never "fix" a tripping generator by defeating the GFCI yourself.

@@ -9,6 +9,7 @@ Independent buying guides by Raheel, researched from maker specifications, price
 - [Best Portable Power Station for CPAP (Nights per Charge, With the Math)](https://homepowerandair.com/guides/best-portable-power-station-for-cpap/): A CPAP uses about 7-34W depending on the humidifier and heated tube, so a 288Wh station lasts about 1-4 nights and a 1,000Wh station about 3-15. Eight quiet models compared, with the math and the fan-noise figures makers publish.
 
 ## Home backup
+- [Generator Interlock vs Transfer Switch: Cost and Our Pick](https://homepowerandair.com/guides/generator-interlock-vs-transfer-switch/): An interlock costs about $295 less in parts and feeds your whole panel. A transfer switch is simpler to use, and one that switches the neutral can stop a bonded generator tripping. Eleven options compared.
 - [Best Inverter Generator for Home Backup: 120V vs 240V](https://homepowerandair.com/guides/best-inverter-generator-for-home-backup/): A 120V inverter around 4,000W covers a fridge, gas furnace and sump pump. A 240V well pump needs a 240V model around 6,600W. Twelve inverter generators compared on neutral type, fuel cost per day, noise and price.
 - [What Size Standby Generator Do I Need? kW by Home and Load](https://homepowerandair.com/guides/what-size-standby-generator-do-i-need/): A gas-heat home with a 3-ton AC usually needs a 14kW standby generator; an all-electric home with a 5-ton AC, well pump and electric water heater needs 18-22kW. Two checks decide it: running load on natural gas, and the AC's start-up surge. Worked examples and 12 generators compared.
 - [Is a Whole House Generator Worth It? The 10-Year Math vs a Home Battery](https://homepowerandair.com/guides/is-a-whole-house-generator-worth-it/): A 22kW standby generator costs about $13,000 installed and roughly $17,700 to $20,000 over 10 years. It's worth it if you lose power for days at a time or need heat, AC or a well pump through long outages. For a few hours a year, a home battery or power station costs less.
@@ -28,6 +29,7 @@ Independent buying guides by Raheel, researched from maker specifications, price
 
 ## Air purifiers
 - [Air Purifier Filter Cost per Year: 10 Models Compared](https://homepowerandair.com/guides/air-purifier-filter-cost-per-year/): Genuine replacement filters run about $45 to $258 a year. Ten air purifiers compared on yearly filter cost, electricity, CADR and how much air they clean at a quiet speed.
+- [What Size Air Purifier Do I Need? Divide the Box by 5](https://homepowerandair.com/guides/what-size-air-purifier-do-i-need/): Take your room's square feet, multiply by two-thirds, and that's the smoke CADR you need. A 300 sq ft room needs 200 cfm. Eight purifiers compared on the room they cover at full speed and on a quiet one.
 
 ## Tools and site pages
 - [About us | Home Power and Air](https://homepowerandair.com/about/): Who runs Home Power and Air, why we started it, and how we keep our recommendations independent.

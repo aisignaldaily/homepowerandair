@@ -4,7 +4,7 @@ description: Genuine replacement filters run about $45 to $258 a year. Ten air p
 hub: air-purifiers
 type: Comparison
 date: 2026-12-15
-updated: 2026-12-16
+updated: 2026-12-17
 minutes: 8
 ---
 
@@ -14,9 +14,9 @@ For the lowest bill in a medium room, we'd buy the Winix 5510 or its twin, the 5
 
 Researched from specs, prices and owner feedback, checked December 15, 2026.
 
-*What changed, Dec 16:* we re-checked the Levoit, Coway, Winix and Blueair prices. Winix's store now sells the 5520 in place of the 5510, at the same $199.99. Everything else stands as of Dec 15.
+*What changed, Dec 16:* we re-checked the Levoit, Coway, Winix and Blueair prices. Winix's store now sells the 5520 in place of the 5510, at the same $199.99. *Dec 17:* CADR for the Levoit Core 400S-P (231) and Vital 200S-P (250) now matches Levoit's own pages. Everything else stands as of Dec 15.
 
-Know your room size but not the CADR to shop for? The [air purifier room size calculator](/air-purifier-room-size-calculator/) works it out and adds up a year of filters and electricity. We haven't tested these machines. Measured watts and noise come from HouseFresh's published tests, and we say so each time.
+Know your room size but not the CADR to shop for? Start with [what size air purifier you need](/guides/what-size-air-purifier-do-i-need/), or let the [room size calculator](/air-purifier-room-size-calculator/) work it out and add up a year of filters and electricity. We haven't tested these machines. Measured watts and noise come from HouseFresh's published tests, and we say so each time.
 
 ## How much do air purifier filters cost per year? (10 compared)
 
@@ -26,10 +26,10 @@ It depends on two numbers, the filter's price and how often the maker says to ch
 | --- | --- | --- | --- | --- | --- | --- |
 | [Levoit Core 300-P](https://levoit.com/collections/neoclassic-humidifier/products/core300-p-air-purifier) | $84.99 | 143 | [$29.99](https://levoit.com/collections/replacement-filter-new) | 6-8 months | $45-$60 | $31-$42 |
 | [Winix 5510 / 5520](https://www.winixamerica.com/product-category/air-purifiers/?v=7516fd43adaa) | $199.99 (5520) | 252 | [$49.99 sale, $79.99 list](https://www.winixamerica.com/product/filter-q-1712-0123-00) | 12 months | $50-$80 | $20-$32 |
-| [Levoit Vital 200S-P](https://www.chewy.com/levoit-vital-200s-p-smart-air/dp/1516102) | $199.99 | 254 | [$49.99](https://levoit.com/collections/allergy-season-essentials/products/vital-200s-replacement-filter) | 6-12 months | $50-$100 | $20-$39 |
+| [Levoit Vital 200S-P](https://www.chewy.com/levoit-vital-200s-p-smart-air/dp/1516102) | $199.99 | 250 | [$49.99](https://levoit.com/collections/allergy-season-essentials/products/vital-200s-replacement-filter) | 6-12 months | $50-$100 | $20-$40 |
 | [Coway AP-1512HH](https://cowaymega.com/products/coway-mighty-br-ap-1512hh) | $239.99 | 233 | [$59.79 set](https://cowaymega.com/products/airmega-200m-ap-1512hh-filter-set) | Carbon 6, HEPA 12 months | $60 | $26 |
 | [Levoit Core 600S-P](https://levoit.com/products/core-600s-p-smart-air-purifier) | $259.99 | 391 | $59.99 | 6-12 months | $60-$120 | $15-$31 |
-| [Levoit Core 400S-P](https://levoit.com/collections/core-air-purifier) | $189.99 | 247 | [$49.99](https://levoit.com/collections/replacement-filter-new) | 6-8 months | $75-$100 | $30-$40 |
+| [Levoit Core 400S-P](https://levoit.com/collections/core-air-purifier) | $189.99 | 231 | [$49.99](https://levoit.com/collections/replacement-filter-new) | 6-8 months | $75-$100 | $32-$43 |
 | [Blueair 211i Max](https://www.blueair.com/collections/air-purifiers-for-allergies/products/blue-pure-211i-max) | $279.99 | 435 | $69.99 ($59.50 by subscription) | Up to 9 months; 6 if dusty | $93-$140 | $21-$32 |
 | [Honeywell HPA300/HPA304](https://honeywellstore.com/store/products/honeywell-hepa-air-purifier-hpa304.htm) | $269.95, discontinued there | 300 | [$79.49 HEPA set](https://www.staples.com/Honeywell-True-HEPA-Replacement-Filter-R-3-Pack/product_1023356) + $32.95 pre-filters | HEPA 12, pre-filter 3 months | $112-$123 | $37-$41 |
 | [Coway Airmega 400](https://cowaymega.com/products/airmega-400) | $649 | 328 | [$129 set](https://cowaymega.com/products/coway-airmega-400-max2-filter-set) | 6-12 months | $129-$258 | $39-$79 |
@@ -86,9 +86,9 @@ Watts and noise are HouseFresh's measurements from 3 feet. The dollar figures ar
 
 You get roughly half the cleaning. CADR ratings come from the top speed, and few people live with 60 dBA in a bedroom. HouseFresh also measures what each machine does while staying under 45 dBA:
 
-- Levoit Core 600S: 156 cfm, against 398 rated
-- Levoit Core 400S: 134 cfm, against 247
-- Levoit Vital 200S: 128 cfm, against 254
+- Levoit Core 600S: 156 cfm, against 391 rated
+- Levoit Core 400S: 134 cfm, against 231
+- Levoit Vital 200S: 128 cfm, against 250
 - Winix 5510: 125 cfm, against 252
 - Honeywell HPA300: 118 cfm, against 300
 - IQAir HealthPro Plus: 86 cfm (no published rating)

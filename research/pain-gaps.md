@@ -61,3 +61,7 @@ Method: owner complaints that recur across several brands, from owner forums (DI
 ## 12. Mini split nameplate BTU vs heat at 5°F (added 2026-12-16)
 - Evidence (spec gap, not an owner pattern): ENERGY STAR certified 5°F output of "12K" units runs 8,400-12,000 BTU (https://compare.ac/guides/best-mini-split-for-cold-climates); most retailer pages (Sylvane, HVACDirect, SupplyHouse) show only the nominal figure and a minimum operating temperature.
 - What we do: `heat_5f` and `heat_range` fields in products.json; a "Heat at 5°F" column in every mini split guide.
+
+## 13. Air purifier boxes quote rooms at one air change an hour (added 2026-12-17)
+- Evidence (spec gap, not an owner pattern): Levoit Core 600S-P page lists 2,909 sq ft at 1 ACH and 606 at 4.8 (https://levoit.com/products/core-600s-p-smart-air-purifier); Blueair 211i Max 3,235 vs 674 (https://www.blueair.com/products/blue-pure-211i-max); Winix 5520 1,882 vs 392 (https://www.winixamerica.com/product/5520/). Coway's Airmega 400 claim (3,120) implies ~416 cfm, not its 328 smoke CADR.
+- What we do: `room_sqft_claim` and `quiet_cadr_cfm` in products.json; show box, 4.8 ACH and quiet-speed rooms side by side.

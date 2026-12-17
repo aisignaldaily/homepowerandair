@@ -135,3 +135,25 @@ Data notes for writers:
 - Levoit Core 400S-P: Levoit's product page and blog state 231 cfm (Dec 16); our Dec 15 guide used 247. Vital 200S-P: Levoit states 250; the guide used 254. Say which source a CADR comes from, and when a comparison guide is written, put both in a "what each source says" row.
 - Winix's store no longer lists the 5510 (Dec 16); it sells the 5520 at $199.99. The shared manual says performance is the same and both take Filter Q. Sylvane had the 5510 at $229.99, backordered.
 - Recalls to mention if a guide lists these models: Generac GP-series portables (GP3600, GP4000 DF, GP6500/E/E DF, GP6700E DF, GP8000E, GP9200E, GP9500E TF; about 149,400 US units sold May 2025 to Feb 2026; carburetor fuel leak; https://www.generac.com/about/recalls/GP-Carburetor) and the Cummins Onan P5000iDF EFI dual fuel (CPSC 27-087, Nov 12, 2026, about 2,960 units; https://cpsc.gov/Recalls/2027/Cummins-Recalls-Portable-Generators-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards). Neither model is in a live guide today.
+
+## 2026-12-17 (daily run, Thursday: no refresh slot)
+Live guides before this run: 13. Autocomplete worked through WebFetch (Google and Bing).
+
+### Published: "Generator Interlock vs Transfer Switch: Cost and Our Pick" (home-backup)
+- Autocomplete: Google 10 variants ("... cost", "interlock kit vs transfer switch", "vs manual transfer switch", "portable generator transfer switch vs interlock"); Bing 19 ("interlock kit vs transfer switch", "transfer switch vs interlock switch"). Both engines, storm season, runner-up since Dec 15.
+- Top results read: Norwall, EcoFlow, Anker SOLIX, InspectAPedia (Consumer Reports paywalled).
+- What they lack: no model prices or installed totals (Anker gives loose ranges); EcoFlow never mentions the neutral, Anker doesn't explain it; none tells you which of your generator's neutral types decides the purchase; nothing on inspectors disagreeing over aftermarket kits.
+- Our information gain: neutral-type decision table tied to our generator database; 11-option price table with a neutral column; parts build-up and installed cost; who-says-what code table; couldn't-verify line.
+- Pain gap: 9 (neutral bonding).
+
+### Published: "What Size Air Purifier Do I Need? Divide the Box by 5" (air-purifiers, supports the calculator)
+- Autocomplete: Google "what size air purifier do i need", "... for bedroom / living room / dorm room / apartment / my house"; Bing "what size air purifier do i need", "... for whole house", "... for my house". Both engines.
+- Top results read: Sylvane, HouseFresh CADR calculator, Tom's Guide, ENERGY STAR, EPA, Smart Air.
+- What they lack: no model list by quiet-speed room size, no yearly cost, no explanation of 1 vs 4.8 air changes on the box.
+- Our information gain: box claim vs 4.8 changes vs quiet speed for 8 models; divide-by-7.5 check (flags the Airmega 400's 3,120 sq ft claim against its 328 smoke CADR); one-vs-two purifier math; whole-house math.
+- Pain gaps: 10 (filter bills), new 13 (once-an-hour room claims).
+
+### Runner-ups
+- "best basement dehumidifier with pump (and drain hose)" (Google, several variants; AlorAir is commissionable): strong next dehumidifier pick.
+- "Levoit vs Coway", "best air purifier for wildfire smoke", "what size air purifier for dorm room" (covered in FAQ), "best dual fuel generator for home backup".
+- "how to use a generator interlock switch" / "ge interlock switch for generator" (Bing): how-to intent, partly covered today.

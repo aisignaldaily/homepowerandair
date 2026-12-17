@@ -77,3 +77,9 @@ Awin merchant 94393 (VeSync) now returns "account not active", and a directory s
 
 ## 2026-12-17 Amazon Associates: decision to wait (revisit in weekly review)
 Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3%; Kitchen 4.5%; Health and Personal Care 1%; all other 4%. Cookie 24 hours (cart items can extend it). New accounts need 3 qualifying sales in 180 days or are closed. Required line: "As an Amazon Associate I earn from qualifying purchases". Email-link and price-display rules not verified (policies page did not load). Decision: do not join until a guide gets steady clicks on a product no brand program covers and traffic makes 3 sales in 180 days realistic; Raheel does the tax and sign-in. Brand programs on Awin/CJ pay 5%+ with longer cookies.
+
+## 2026-12-17: daily run
+- Published the interlock vs transfer switch guide: both-engine comparison phrase in storm season; every generator buyer needs one. Linked from five older guides/pages and it replaces two "we couldn't price the hookup" lines with a sourced range.
+- Published the air purifier size guide: supports the room size calculator (biggest Bing term on the site). Linked from the calculator and the filter-cost guide.
+- products.json: new `transfer-equipment` category (11 items); eight purifiers rechecked with box and quiet room sizes. Filter-cost guide CADR for two Levoits now matches Levoit's pages (closes the Dec 16 note).
+- Program gap: no affiliate program checked yet for Reliance, Connecticut Electric or GenerLink. DuroMax, Power Equipment Direct and Zoro sell this gear: check their programs at the weekly review.

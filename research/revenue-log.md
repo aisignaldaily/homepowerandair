@@ -65,3 +65,6 @@ Watch next week:
 - Winix 5510 stock and whether the 5520 price holds; Blueair 211i Max showed a "notify me" form next to its cart button.
 - January restock of 2kWh+ power stations (still open from Dec 16 daily run).
 - Needs Raheel: Awin join requests for PowerSmart (98121), Vesync/Levoit (94393) and AlorAir (124284).
+
+## 2026-12-16 Alorair approved on Awin, first /go/ links live
+Awin approved "Alorair the dry air" (merchant 124284) instantly. Added /go/alorair and /go/alorair-hdi65s (deep link to the HDi65S page) in static/_redirects and pointed the HDi65S table row in the crawl space guide at it. HDi90 pick still links Sylvane (no program). Also applied to AlorAir Crawlspace on Awin (pending). Why: first commissionable dehumidifier link; Alorair EPC about USD 3 on Awin.

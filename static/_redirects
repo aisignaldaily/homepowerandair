@@ -1,3 +1,5 @@
 # Affiliate short links, one per line:  /go/<name>  <affiliate tracking URL>  302
 # Added as each affiliate program approves the site. Example:
 # /go/brand-name  https://example-tracking-link  302
+/go/alorair  https://www.awin1.com/cread.php?awinmid=124284&awinaffid=3190435&ued=https%3A%2F%2Fwww.alorair.com%2F  302
+/go/alorair-hdi65s  https://www.awin1.com/cread.php?awinmid=124284&awinaffid=3190435&ued=https%3A%2F%2Falorair.com%2Fproduct%2Falorair-sentinel-hdi65s  302

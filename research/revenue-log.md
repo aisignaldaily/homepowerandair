@@ -71,3 +71,6 @@ Awin approved "Alorair the dry air" (merchant 124284) instantly. Added /go/alora
 
 ## 2026-12-17 Fix: AlorAir links now use the Crawlspace program (mid 104549)
 Live test showed /go/alorair-hdi65s (mid 124284, "Alorair the dry air") redirected to thedryair.com, the commercial flood-restoration site, not the HDi65S product page. Repointed /go/alorair and /go/alorair-hdi65s to the AlorAir Crawlspace program (mid 104549, 99.7% approval, EPC USD 3.50). Re-test after deploy. Lesson: always click-test each new /go/ link; Awin sends deep links to the program's own domain.
+
+## 2026-12-17 Levoit/VeSync on Awin not available
+Awin merchant 94393 (VeSync) now returns "account not active", and a directory search for Levoit/VeSync finds nothing (only unrelated Levity/LEVO). Levoit's own page points to Impact. Air purifier guides keep linking Levoit untracked; revisit via Impact only if Raheel reopens that network (impact.com application was declined 17 Dec). Honiture (Awin 116377, 5-12%, air purifiers and robot vacuums) is the Awin alternative to check.

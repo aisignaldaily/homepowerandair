@@ -68,3 +68,6 @@ Watch next week:
 
 ## 2026-12-16 Alorair approved on Awin, first /go/ links live
 Awin approved "Alorair the dry air" (merchant 124284) instantly. Added /go/alorair and /go/alorair-hdi65s (deep link to the HDi65S page) in static/_redirects and pointed the HDi65S table row in the crawl space guide at it. HDi90 pick still links Sylvane (no program). Also applied to AlorAir Crawlspace on Awin (pending). Why: first commissionable dehumidifier link; Alorair EPC about USD 3 on Awin.
+
+## 2026-12-17 Fix: AlorAir links now use the Crawlspace program (mid 104549)
+Live test showed /go/alorair-hdi65s (mid 124284, "Alorair the dry air") redirected to thedryair.com, the commercial flood-restoration site, not the HDi65S product page. Repointed /go/alorair and /go/alorair-hdi65s to the AlorAir Crawlspace program (mid 104549, 99.7% approval, EPC USD 3.50). Re-test after deploy. Lesson: always click-test each new /go/ link; Awin sends deep links to the program's own domain.

@@ -74,3 +74,6 @@ Live test showed /go/alorair-hdi65s (mid 124284, "Alorair the dry air") redirect
 
 ## 2026-12-17 Levoit/VeSync on Awin not available
 Awin merchant 94393 (VeSync) now returns "account not active", and a directory search for Levoit/VeSync finds nothing (only unrelated Levity/LEVO). Levoit's own page points to Impact. Air purifier guides keep linking Levoit untracked; revisit via Impact only if Raheel reopens that network (impact.com application was declined 17 Dec). Honiture (Awin 116377, 5-12%, air purifiers and robot vacuums) is the Awin alternative to check.
+
+## 2026-12-17 Amazon Associates: decision to wait (revisit in weekly review)
+Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3%; Kitchen 4.5%; Health and Personal Care 1%; all other 4%. Cookie 24 hours (cart items can extend it). New accounts need 3 qualifying sales in 180 days or are closed. Required line: "As an Amazon Associate I earn from qualifying purchases". Email-link and price-display rules not verified (policies page did not load). Decision: do not join until a guide gets steady clicks on a product no brand program covers and traffic makes 3 sales in 180 days realistic; Raheel does the tax and sign-in. Brand programs on Awin/CJ pay 5%+ with longer cookies.

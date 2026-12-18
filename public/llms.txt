@@ -5,6 +5,7 @@
 Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
 
 ## Power stations
+- [Best Portable Power Station Under $1,000 for Outages](https://homepowerandair.com/guides/best-portable-power-station-under-1000/): Eleven power stations under $1,000 ranked by hours of fridge time and price per delivered kWh, using published discharge tests where they exist, plus idle draw, motor surge and who can ship before a January storm.
 - [Best Power Station for Home Backup: What Size Runs a Day?](https://homepowerandair.com/guides/best-power-station-for-home-backup/): For most homes, a 3,000-4,000Wh power station with 3,600W+ surge and a transfer-switch option runs a fridge, Wi-Fi, lights and a gas furnace blower for 8-10 hours, or a full day without the furnace. 11 models compared on surge, 240V, switchover time, price per usable kWh and what's in stock.
 - [Best Portable Power Station for CPAP (Nights per Charge, With the Math)](https://homepowerandair.com/guides/best-portable-power-station-for-cpap/): A CPAP uses about 7-34W depending on the humidifier and heated tube, so a 288Wh station lasts about 1-4 nights and a 1,000Wh station about 3-15. Eight quiet models compared, with the math and the fan-noise figures makers publish.
 
@@ -25,6 +26,7 @@ Independent buying guides by Raheel, researched from maker specifications, price
 - [Best DIY Mini Split for a Garage (12K vs 18K, 115V vs 230V)](https://homepowerandair.com/guides/best-diy-mini-split-for-garage/): For a typical insulated 1-car or small 2-car garage, a 12,000 BTU pre-charged DIY mini split is the usual fit; larger or poorly insulated garages need 18,000 BTU. Eight units compared on price, efficiency, cold-weather heating, line set and warranty.
 
 ## Dehumidifiers
+- [Best Basement Dehumidifier With a Pump: Check the Lift](https://homepowerandair.com/guides/best-basement-dehumidifier-with-pump/): Most basement dehumidifiers with a built-in pump lift water 15 to 16 feet, one stops at 3, and several brands don't say. Eleven options compared on pump lift, hose, warranty and running cost, plus the $63 add-on pump that can outlive them.
 - [Best Crawl Space Dehumidifier for 1500 Sq Ft (Size + Cost)](https://homepowerandair.com/guides/best-crawl-space-dehumidifier-for-1500-sq-ft/): A 1,500 sq ft crawl space needs a 70-90 pint (rated at 80°F/60%) crawl space dehumidifier unless it's tightly sealed. Eight units compared on price, coverage claim, pump, low-temperature limit, noise, warranty fine print and monthly running cost.
 
 ## Air purifiers

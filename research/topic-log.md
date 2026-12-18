@@ -157,3 +157,27 @@ Live guides before this run: 13. Autocomplete worked through WebFetch (Google an
 - "best basement dehumidifier with pump (and drain hose)" (Google, several variants; AlorAir is commissionable): strong next dehumidifier pick.
 - "Levoit vs Coway", "best air purifier for wildfire smoke", "what size air purifier for dorm room" (covered in FAQ), "best dual fuel generator for home backup".
 - "how to use a generator interlock switch" / "ge interlock switch for generator" (Bing): how-to intent, partly covered today.
+
+## 2026-12-18 (daily run, Friday: no refresh slot)
+Live guides before this run: 15. Autocomplete was refused this run (WebFetch permission request not answered, unattended). Topics came from wording confirmed on earlier pulls, the stored topic list and WebSearch result titles. Re-check both phrasings when autocomplete works.
+
+### Published: "Best Portable Power Station Under $1,000 for Outages" (power-stations)
+- Wording: CLAUDE.md topic list and the Dec 16 priority list; the results page is full of "... under $1000 (month 2026)" titles, many on unrelated domains, so a small site can win.
+- Top results read: PopSci, onlycaptions.com.
+- What they lack: PopSci has no delivered capacity, outage run time or ship dates, and contradicts itself on the C1000 Gen 2 price. onlycaptions has no prices at all and one idle figure.
+- Our information gain: cost per delivered kWh from published discharge tests; fridge hours including idle draw; ship date column; one big vs two small; standby cost per year; couldn't-verify line.
+- Pain gaps: 2 (surge), new 14 (idle draw).
+
+### Published: "Best Basement Dehumidifier With a Pump: Check the Lift" (dehumidifiers, second guide in hub)
+- Wording: "best basement dehumidifier with pump (and drain hose)" seen on Google autocomplete Dec 17. AlorAir is commissionable (Awin, /go/ links used).
+- Top results read: Inspect and Test, Bob Vila, RTINGS (paywalled).
+- What they lack: Inspect and Test has lift for 4 of 7 picks and no running cost; Bob Vila covers one pump model and no prices; nobody prices an add-on pump or explains that maximum lift is zero flow.
+- Our information gain: lift vs climb-height table; add-on pump math; 5-year cost with a dead pump; list of discontinued GE and LG models.
+- Pain gaps: 8 (failures, warranty), new 15 (pump lift not stated).
+
+### Also updated
+- Crawl space guide: HDi90 now $1,032.39 at AlorAir (was $1,147 at Sylvane), 630W added, five-year total redone.
+
+### Runner-ups
+- "Levoit vs Coway", "best air purifier for wildfire smoke", "best dual fuel generator for home backup", "portable power station vs generator for home backup", "best mini split for cold climates", "quietest power station for bedroom".
+- Jackery Explorer 2000 v2 and OutdoorGearLab's Elite 100 V2 test were not opened: add both when the under-$1,000 guide is refreshed. Refresh it in January when stock returns.

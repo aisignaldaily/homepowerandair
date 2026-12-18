@@ -65,7 +65,7 @@ Our picks from that table:
 - **Best value for a day of backup:** Jackery Explorer 3000 v2. At $1,499 it's the cheapest per usable kWh with real motor-starting headroom, and Jackery documents a manual transfer switch setup. Its catch: no expansion, 120V only, and it's sold out right now.
 - **Best if you want to grow into it:** EcoFlow DELTA Pro 3. 240V for a well pump, 12kWh on one unit, and a 10 ms switchover claim. Also sold out on Dec 13.
 - **What you can order today for a whole-day setup:** the DELTA Pro Ultra at $4,399, or the Jackery 5000 Plus bundle at $5,159. Both are serious money; read the generator comparison below before spending that.
-- **If you only need the fridge and Wi-Fi:** the BLUETTI AC180 at $499 ships now and runs the essentials for about 9 hours. It won't handle the fridge and furnace together.
+- **If you only need the fridge and Wi-Fi:** the BLUETTI AC180 at $499 ships now and runs the essentials for about 9 hours. We ranked it against ten others in [best power station under $1,000](/guides/best-portable-power-station-under-1000/). It won't handle the fridge and furnace together.
 
 Skip the Elite 200 V2 for furnace duty until BLUETTI publishes a motor surge figure, and the F3800 Plus until Anker's page shows one. Both may be fine; we just can't check.
 

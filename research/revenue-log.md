@@ -100,3 +100,9 @@ Fix: five build.py files now add rel="sponsored nofollow noopener" to every /go/
 
 ## 2026-12-18 Pinterest posting method decided
 Tested Pinterest's Create Pin tools in Chrome. Save-from-URL accepts our /pins/<slug>.jpg image but locks the destination link to the image URL, so it is not usable. The regular Create Pin page has "Publish at a later date" but needs the image uploaded from the computer. Decision (Raheel: "follow your lead"): no daily Pinterest routine; keep Pinterest as an occasional batch only, and put effort into guides and affiliate approvals. Created the board "Home Backup Power and Mini Split Guides" on the Home Power and Air Pinterest account; no pins are published.
+
+## 2026-12-18: daily run
+- Published the under-$1,000 power station guide: buying-intent page for the site's biggest commissionable brand group in storm season. EcoFlow uses tested links only (/go/ecoflow, /go/ecoflow-delta-3-plus). The picks (Anker S2000, BLUETTI AC180) follow the data and are untracked until those programs approve us.
+- Published the basement dehumidifier with pump guide: AlorAir HDi65S and HDi90 carry /go/ links (about 10% on Awin).
+- Crawl space guide pick (HDi90) is now cheapest at AlorAir's own store, $1,032.39, so it links /go/alorair. It earned nothing before through Sylvane.
+- Next time Chrome is on: add and click-test deep links for DELTA 3, DELTA 3 Classic, DELTA 3 Max and the HDi90 product page, then swap them into these guides.

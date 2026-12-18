@@ -58,6 +58,8 @@ Match the size to how long your outages last:
 - Overnight to a full day: about 2,000Wh, or a 1,000Wh unit you can recharge from solar during the day.
 - Several days, or fridge plus freezer, sump pump and lights: 3,800Wh and up (Anker SOLIX F3800 Plus, EcoFlow DELTA Pro 3 or DELTA Pro Ultra), usually expandable with extra batteries. If your outages run for days, compare that with a standby generator in [is a whole house generator worth it](/guides/is-a-whole-house-generator-worth-it/). Protecting a basement too? See [sump pump battery backup vs a power station](/guides/sump-pump-battery-backup-vs-power-station/). Adding a gas furnace blower to the fridge? [Best power station for home backup](/guides/best-power-station-for-home-backup/) compares 11 models on that load, and [best power station for a gas furnace](/guides/best-power-station-for-gas-furnace/) covers the wiring snag that stops some furnaces lighting.
 
+On a budget, [power stations under $1,000 ranked by fridge hours](/guides/best-portable-power-station-under-1000/) adds idle draw and current ship dates to this math.
+
 Adding a freezer, Wi-Fi and lights? Use the [power station size calculator](/power-station-size-calculator/), which adds the largest motor's start-up surge to everything else.
 
 ### Good for / Skip it if

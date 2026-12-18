@@ -4,13 +4,15 @@ description: A 1,500 sq ft crawl space needs a 70-90 pint (rated at 80°F/60%) c
 hub: dehumidifiers
 type: Buying guide
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-18
 minutes: 10
 ---
 
-Get a 70 to 90 pint crawl space dehumidifier for 1,500 sq ft, rated at the 80°F/60% condition crawl space makers use. Our pick is the **AlorAir Sentinel HDi90 ($1,147 at Sylvane)**: 90 pints a day, a built-in pump, it runs down to 33.8°F, and AlorAir rates it for 2,600 sq ft, so it isn't working flat out. If your crawl space can drain by gravity and you'd rather have a simple warranty, the Aprilaire E070 ($1,395) comes with a 5-year replacement warranty. Skip the 55-pint units here: their own makers rate them for 1,300 sq ft.
+Get a 70 to 90 pint crawl space dehumidifier for 1,500 sq ft, rated at the 80°F/60% condition crawl space makers use. Our pick is the **AlorAir Sentinel HDi90 ($1,032 at AlorAir)**: 90 pints a day, a built-in pump, it runs down to 33.8°F, and AlorAir rates it for 2,600 sq ft, so it isn't working flat out. If your crawl space can drain by gravity and you'd rather have a simple warranty, the Aprilaire E070 ($1,395) comes with a 5-year replacement warranty. Skip the 55-pint units here: their own makers rate them for 1,300 sq ft.
 
 Researched from specs, prices and owner feedback, checked December 13, 2026. We haven't installed or tested these units ourselves.
+
+*What changed (Dec 18, 2026): AlorAir's own store now sells the HDi90 for $1,032.39, so we updated its price, watts and five-year cost. The other rows are from December 13.*
 
 ## What size dehumidifier does a 1,500 sq ft crawl space need?
 
@@ -31,7 +33,7 @@ Prices from the linked pages, checked December 13, 2026. A few retailer pages we
 
 | Model | Price (where) | Pints/day at 80°F/60% | Maker coverage claim | Covers 1,500 sq ft? | Pump | Lowest operating temp | Noise (maker) | Warranty, as listed |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [AlorAir Sentinel HDi90](https://www.sylvane.com/collections/energy-star-dehumidifiers/products/alorair-sentinel-90-pint-crawl-space-basement-water-damage-dehumidifier-2600-square-feet) | $1,147 (Sylvane) | 90 | 2,600 sq ft | Yes | Built in | 33.8°F | Under 58 dBA (Walmart listing) | 1 yr parts and labor, 3 yr coil, 5 yr compressor (Sylvane) |
+| [AlorAir Sentinel HDi90](https://www.sylvane.com/collections/energy-star-dehumidifiers/products/alorair-sentinel-90-pint-crawl-space-basement-water-damage-dehumidifier-2600-square-feet) | $1,032.39 ([AlorAir](/go/alorair), Dec 18); $1,147 (Sylvane, Dec 13) | 90 | 2,600 sq ft | Yes | Built in | 33.8°F | Under 58 dBA (Walmart listing) | 1 yr parts and labor, 3 yr coil, 5 yr compressor (Sylvane) |
 | [Aprilaire E070](https://www.sylvane.com/collections/large-room-dehumidifiers/products/aprilaire-e070-70-pint-dehumidifier) | $1,395 sale, $1,769.99 list (Sylvane, page copy Dec 10) | 70 | 2,200 sq ft | Yes | No, sold separately | 40°F | 53 dB | 5-year replacement, 1-year parts |
 | [Aprilaire E080 + wall control](https://www.sylvane.com/products/aprilaire-e080-80-pint-crawlspace-dehumidifier-wall-mount-control) | $1,727 bundle (Sylvane, page copy Dec 3) | 80 | 4,400 sq ft (Sylvane suggests 2,500) | Yes | No | 40°F (Sylvane); spec sheet lists 50°F inlet air | 45 dBA | 5 years |
 | [Santa Fe Compact70](https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/santa-fe-compact70-dehumidifier) | $1,365 sale, $1,689.99 list (Sylvane), backordered | 70 | 2,600 sq ft crawl space | Yes | No, optional | 49°F | 55 dB | 5 yr complete + 6 yr component |
@@ -40,7 +42,7 @@ Prices from the linked pages, checked December 13, 2026. A few retailer pages we
 | [AlorAir Sentinel HD55S](https://www.sylvane.com/collections/alorair-dehumidifiers/products/alorair-sentinel-55-pint-crawl-space-basement-dehumidifier-drain-hose-1300-square-feet-white) | $648.66 (Sylvane) | 55 | 1,300 sq ft | No | No, gravity drain | 33.8°F | 52 dB | 1 yr parts and labor, 3 yr coil, 5 yr compressor (Sylvane) |
 | [Frigidaire FHDP5033Y1](https://www.sylvane.com/collections/energy-star-dehumidifiers/products/frigidaire-high-humidity-50-pint-energy-star-dehumidifier) (portable, for comparison) | $299.99 (Sylvane) | 50, but on the 65°F portable test | 1,200 sq ft (Sylvane) | No | Built in | 41°F | 49-51.5 dB | 1 yr |
 
-Why the HDi90 over the E070: it has the pump built in, it keeps working at much lower temperatures, and it's $248 cheaper before you buy a pump for the Aprilaire. Its weak spot is the warranty fine print, covered below. The E070 makes sense if your crawl space sits above a floor drain or sump so water can run off by gravity, and you value a straight replacement over a parts-only promise.
+Why the HDi90 over the E070: it has the pump built in, it keeps working at much lower temperatures, and it's $363 cheaper before you buy a pump for the Aprilaire. Its weak spot is the warranty fine print, covered below. The E070 makes sense if your crawl space sits above a floor drain or sump so water can run off by gravity, and you value a straight replacement over a parts-only promise.
 
 Skip the Santa Fe Compact70 for a cold crawl space. It stops at 49°F, the highest low-temperature limit in this group. And skip the 50-pint portable for 1,500 sq ft: it's rated on the cooler 65°F test, it's built for a room, and one owner who tried a Frigidaire and a GE in a crawl space [saw humidity stay near 75%](https://forums.anandtech.com/threads/crawl-space-dehumidifiers-not-working.2478534).
 
@@ -52,14 +54,14 @@ We worked it out from each maker's efficiency rating in liters per kWh. Twenty p
 
 <figure><img src="/img/best-crawl-space-dehumidifier-for-1500-sq-ft-cost.png" alt="Bar chart of estimated monthly running cost: AlorAir HDi65S $21 at 20 pints a day and $62 nonstop; AlorAir HDi90 $19 at 20 pints a day; Aprilaire E080 $18; Santa Fe Compact70 $26 and $76 nonstop; Aprilaire E070 $91 nonstop; Dri-Eaz PHD 200 $97 nonstop" width="1200" height="842" loading="lazy"><figcaption>Our estimates from maker watts and efficiency ratings at EIA's September 2026 average price. Not measured.</figcaption></figure>
 
-Santa Fe's page lists the Compact70 at 2.6 L/kWh in its description and 1.96 L/kWh in its spec table. We used the lower figure. Aprilaire doesn't publish an efficiency figure for the E070, and AlorAir doesn't list watts for the HDi90, so some bars are missing rather than guessed.
+Santa Fe's page lists the Compact70 at 2.6 L/kWh in its description and 1.96 L/kWh in its spec table. We used the lower figure. Aprilaire doesn't publish an efficiency figure for the E070, and we only found the HDi90's 630W maximum on December 18 (about $82 a month nonstop), so some bars are missing rather than guessed.
 
 Five years of ownership, at 20 pints a day all year:
 
 | Unit | Price | Electricity per year | 5-year total |
 | --- | --- | --- | --- |
 | AlorAir HDi65S | $604.53 | $258 | $1,894 |
-| AlorAir HDi90 | $1,147 | $230 | $2,298 |
+| AlorAir HDi90 | $1,032 | $230 | $2,183 |
 | Santa Fe Compact70 | $1,365 | $238 to $316 | $2,555 to $2,944 |
 | Aprilaire E080 bundle | $1,727 | $221 | $2,832 |
 
@@ -73,9 +75,9 @@ Pumps are the other weak point. AlorAir's own community has owners chasing [E4 h
 
 And read the shipping rules. AlorAir's [warranty page](https://alorair.com/page/product-warranty) for orders since May 14, 2026 gives 6 years, but only years 1-2 cover full parts, labor and replacement. Years 3-6 cover refrigeration parts only. AlorAir pays shipping in the first 6 months; after that the owner pays some or all of it, and installation and removal are never covered. Register the unit, or the clock starts when it leaves the warehouse. Sylvane lists the same AlorAir units with a 1/3/5-year warranty, so ask the seller which terms apply before you order.
 
-**What we couldn't verify:** the HDi90's and HD55S's watts, the E070's efficiency rating, the price of a condensate pump for the Aprilaire units, and whether the Sylvane and AlorAir warranty terms differ by seller or just by page date.
+**What we couldn't verify:** the HD55S's watts, the E070's efficiency rating, the price of a condensate pump for the Aprilaire units, and whether the Sylvane and AlorAir warranty terms differ by seller or just by page date.
 
-**Price check (Dec 13, 2026):** cheapest unit rated for 1,500 sq ft by its own maker was the AlorAir Sentinel HDi90 at $1,147 on Sylvane. Walmart's ALORAIR-US listing showed $837.69 in a saved copy from October, but it was out of stock.
+**Price check (Dec 18, 2026):** cheapest unit rated for 1,500 sq ft by its own maker was the AlorAir Sentinel HDi90 at $1,032.39 in [AlorAir's store](/go/alorair), against $1,147 at Sylvane on December 13. Walmart's ALORAIR-US listing showed $837.69 in a saved copy from October, but it was out of stock.
 
 ## When won't a dehumidifier fix a damp crawl space?
 
@@ -101,13 +103,14 @@ Crawl space outlets need GFCI protection under NEC 210.8(A)(4); the North Caroli
 
 **How much does it cost to run a crawl space dehumidifier?** Roughly $18 to $26 a month to remove 20 pints a day at 18.17 cents per kWh, and up to about $97 if it runs nonstop.
 
-**Does a crawl space dehumidifier need a pump?** Only if water can't drain by gravity to a floor drain, sump or outside. Units with a built-in pump, like the AlorAir HDi90, can push water up and out.
+**Does a crawl space dehumidifier need a pump?** Only if water can't drain by gravity to a floor drain, sump or outside. Units with a built-in pump, like the AlorAir HDi90, can push water up and out. Our [basement dehumidifier with pump guide](/guides/best-basement-dehumidifier-with-pump/) compares how high each one lifts.
 
 ## Sources
 
 - Product pages checked Dec 13, 2026 (some served as earlier saved copies, as noted in the table): [AlorAir HDi90 at Sylvane](https://www.sylvane.com/collections/energy-star-dehumidifiers/products/alorair-sentinel-90-pint-crawl-space-basement-water-damage-dehumidifier-2600-square-feet), [AlorAir HDi90 at Walmart](https://www.walmart.com/ip/Alorair-198-Pint-Crawl-Space-Dehumidifier-with-Pump-2600-Sqft-Wet-Rooms-Energy-Star-HDi90/598463776), [AlorAir HDi65S](https://alorair.com/product/alorair-sentinel-hdi65s) and [at Sylvane](https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/alorair-sentinel-55-pint-crawl-space-basement-dehumidifier-pump-1300-square-feet-black), [AlorAir HD55S](https://www.sylvane.com/collections/alorair-dehumidifiers/products/alorair-sentinel-55-pint-crawl-space-basement-dehumidifier-drain-hose-1300-square-feet-white), [Aprilaire E070 at Sylvane](https://www.sylvane.com/collections/large-room-dehumidifiers/products/aprilaire-e070-70-pint-dehumidifier) and [at SupplyHouse](https://www.supplyhouse.com/Aprilaire-E070-Model-E070-Crawl-Space-Dehumidifier-70-Pints-Per-Day), [Aprilaire E080 bundle](https://www.sylvane.com/products/aprilaire-e080-80-pint-crawlspace-dehumidifier-wall-mount-control) and [spec sheet](https://greenbuildingadvisor.com/app/uploads/2024/11/8400_1731028591_AprilAire-E080-spec-sheet.pdf), [Santa Fe Compact70](https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/santa-fe-compact70-dehumidifier), [Dri-Eaz PHD 200](https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/dri-eaz-phd-200-dehumidifier), [Frigidaire FHDP5033Y1](https://www.sylvane.com/collections/energy-star-dehumidifiers/products/frigidaire-high-humidity-50-pint-energy-star-dehumidifier).
 - ENERGY STAR, [Dehumidifiers](https://www.energystar.gov/products/dehumidifiers) and [testing and capacity changes](https://www.energystar.gov/products/dehumidifier_testing_and_capacity).
 - Sylvane, [How to size crawl space and basement dehumidifiers](https://www.sylvane.com/blogs/knowledge-center/how-to-size-crawl-space-basement-dehumidifiers).
+- AlorAir, [HDi90 product page](https://www.alorair.com/product-details/alorair-sentinel-hdi90-build-in-pump), read Dec 18, 2026.
 - EIA, [Average price of electricity to ultimate customers](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a).
 - AlorAir, [Product warranty](https://alorair.com/page/product-warranty) and [E4 error thread](https://www.alorair.com/community/e4-error-code-on-hd55).
 - Owner reports: [Heating Help, reliable dehumidifiers](https://forum.heatinghelp.com/discussion/183952/reliable-dehumidifiers); [Tractor By Net, Santa Fe failure](https://www.tractorbynet.com/forums/threads/santa-fe-dehumidifier-quit-working.438681/post-6025511); [AnandTech forums, crawl space dehumidifiers not working](https://forums.anandtech.com/threads/crawl-space-dehumidifiers-not-working.2478534).

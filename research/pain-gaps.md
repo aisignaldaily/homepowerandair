@@ -65,3 +65,12 @@ Method: owner complaints that recur across several brands, from owner forums (DI
 ## 13. Air purifier boxes quote rooms at one air change an hour (added 2026-12-17)
 - Evidence (spec gap, not an owner pattern): Levoit Core 600S-P page lists 2,909 sq ft at 1 ACH and 606 at 4.8 (https://levoit.com/products/core-600s-p-smart-air-purifier); Blueair 211i Max 3,235 vs 674 (https://www.blueair.com/products/blue-pure-211i-max); Winix 5520 1,882 vs 392 (https://www.winixamerica.com/product/5520/). Coway's Airmega 400 claim (3,120) implies ~416 cfm, not its 328 smoke CADR.
 - What we do: `room_sqft_claim` and `quiet_cadr_cfm` in products.json; show box, 4.8 ACH and quiet-speed rooms side by side.
+
+## 14. Idle draw eats a small power station (added 2026-12-18)
+- Evidence: owner metering a fridge on a 1,260Wh EcoFlow Delta got just under 24 hours with only 266Wh reaching the fridge (https://blog.didierstevens.com/2025/06/10/my-fridge-my-portable-power-station/); several Bluetti community threads on AC200/AC200P/AC200L/AC300 standby drain (titles seen in search Dec 18; the forum now redirects, so not read); Jackery says about 12W (https://www.jackery.com/blogs/power-station/why-is-my-power-station-losing-charge-quickly-is-this-normal).
+- Why underserved: most product pages don't state idle watts.
+- What we do: `idle_w`, `delivered_wh` and `delivered_source` in products.json; add idle draw to fridge hours (12W assumed when not published).
+
+## 15. Dehumidifier pump lift not stated (added 2026-12-18)
+- Evidence (spec gap, not a proven owner pattern): Midea's pump model pages and Frigidaire's FHDP5033 listing give no lift; Dri-Eaz PHD 200 is 3 ft. Pump failure reports: one GE owner at Best Buy, AlorAir E4 threads. Sam's Club and Home Depot review pages could not be read.
+- What we do: pump lift and hose columns; compare with an add-on condensate pump.

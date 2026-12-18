@@ -89,6 +89,8 @@ Skip it if your basement is finished, your pit runs often even without rain, or 
 
 For long, frequent outages with a busy pit, neither battery option holds out for days. That's where a whole-house setup earns its cost; we ran the numbers in [is a whole house generator worth it](/guides/is-a-whole-house-generator-worth-it/). Damp air rather than flooding? See the [best crawl space dehumidifier for 1,500 sq ft](/guides/best-crawl-space-dehumidifier-for-1500-sq-ft/).
 
+Basement damp as well as at risk of flooding? Here's how [dehumidifiers with a built-in pump](/guides/best-basement-dehumidifier-with-pump/) compare on lift and running cost.
+
 **Price check (Dec 12, 2026):** cheapest backup pump we found was the Basement Watchdog Emergency at $179 (Abt, in store or by phone), battery extra. Cheapest station with enough surge for a 1/3 HP pump: BLUETTI AC180 at $499 on Bluetti's site.
 
 ## Safety notes

@@ -106,3 +106,5 @@ Tested Pinterest's Create Pin tools in Chrome. Save-from-URL accepts our /pins/<
 - Published the basement dehumidifier with pump guide: AlorAir HDi65S and HDi90 carry /go/ links (about 10% on Awin).
 - Crawl space guide pick (HDi90) is now cheapest at AlorAir's own store, $1,032.39, so it links /go/alorair. It earned nothing before through Sylvane.
 - Next time Chrome is on: add and click-test deep links for DELTA 3, DELTA 3 Classic, DELTA 3 Max and the HDi90 product page, then swap them into these guides.
+## 2026-12-18 Awin approvals check and /go/ click-test
+Awin 18 Dec: EcoFlow, AlorAir Crawlspace approved; BLUETTI US pending. Alorair the dry air (124284) stays unused because it lands on the commercial site thedryair.com; /go/alorair uses mid 104549. Re-check /go/alorair after the next deploy.

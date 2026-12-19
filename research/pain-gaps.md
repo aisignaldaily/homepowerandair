@@ -74,3 +74,11 @@ Method: owner complaints that recur across several brands, from owner forums (DI
 ## 15. Dehumidifier pump lift not stated (added 2026-12-18)
 - Evidence (spec gap, not a proven owner pattern): Midea's pump model pages and Frigidaire's FHDP5033 listing give no lift; Dri-Eaz PHD 200 is 3 ft. Pump failure reports: one GE owner at Best Buy, AlorAir E4 threads. Sam's Club and Home Depot review pages could not be read.
 - What we do: pump lift and hose columns; compare with an add-on condensate pump.
+
+## 16. Portable generators that won't start after sitting (added 2026-12-19)
+- Evidence: one Tractor By Net thread where owners of a Honda-engined Power Stroke, an ETQ 8250 and a small import describe hard starts or a quit during an outage, with stale fuel and clogged jets as the usual advice (https://tractorbynet.com/forums/goto/post?id=5897396). Champion: untreated gasoline can go bad within a month, treated lasts up to 24 months (https://www.championpowerequipment.com/news-updates/your-generator-the-essential-safe-storage-checklist/).
+- What we do: yearly upkeep in generator cost math; stabilizer, carburetor and exercise advice; mention propane as the fuel that stores.
+
+## 17. Small generators waste fuel at light loads (added 2026-12-19)
+- Evidence (spec gap, not an owner pattern): Honda EU2200i runtimes work out to 3.8 kWh/gal at quarter load and 6.1 at rated load. Makers don't publish use at a 100W load, and the comparison pages we read give at most an unsourced "60 to 70%" saving for pairing with a battery.
+- What we do: `runtime_h_100pct` field; gallons-per-week comparison with and without a battery.

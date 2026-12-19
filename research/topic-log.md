@@ -181,3 +181,23 @@ Live guides before this run: 15. Autocomplete was refused this run (WebFetch per
 ### Runner-ups
 - "Levoit vs Coway", "best air purifier for wildfire smoke", "best dual fuel generator for home backup", "portable power station vs generator for home backup", "best mini split for cold climates", "quietest power station for bedroom".
 - Jackery Explorer 2000 v2 and OutdoorGearLab's Elite 100 V2 test were not opened: add both when the under-$1,000 guide is refreshed. Refresh it in January when stock returns.
+
+## 2026-12-19 (daily run, Saturday: no refresh slot, site under 30 guides)
+Live guides before this run: 17. Autocomplete was refused again (WebFetch permission request not answered, unattended). Topics came from the Dec 16 priority list and stored runner-ups; WebSearch showed live comparison pages for both phrasings. Re-check both in autocomplete when it works.
+
+### Published: "Levoit vs Coway: Which Air Purifier Costs Less to Own?" (air-purifiers)
+- Why: priority 2 on the Dec 16 list; air purifier is the biggest Bing term (37.5K); brand-vs-brand is late-stage buying intent. Neither brand has a US program we're in, so links are untracked.
+- Top results read: airpurifierfirst.com, smarthomecompared.com, RTINGS (numbers paywalled), nontoxiclab.com.
+- What they lack: no filter prices in dollars, no five-year total, no clean-air figure at a quiet speed; most still compare the older AP-1512HH.
+- Our information gain: quiet CADR column, five-year cost range by filter interval (chart), what-sources-disagree table, HEPA claim history from the NAD case, couldn't-verify line.
+- Pain gaps: 10 (filter bills), 13 (room claims).
+
+### Published: "Portable Power Station vs Generator for Home Backup" (home-backup)
+- Why: runner-up since Dec 11, storm season, gives the battery vs generator calculator a supporting guide, EcoFlow links earn.
+- Top results read: PowerOutage.us, Anker SOLIX and Jackery blogs (AOL piece would not load).
+- What they lack: no break-even outage length, no fuel per day, no cost for pairing the two (PowerOutage.us gives an unsourced 60 to 70% saving); Jackery compares only with standby units. PowerOutage.us says about 700 generator CO deaths a year; CPSC says about 100.
+- Our information gain: break-even table by outage length; gallons for a week with and without a battery (chart, working shown); ten-year cost; 12-model table with stock; couldn't-verify line.
+- Pain gaps: 2 (surge), 14 (idle draw), new 16 (won't start), new 17 (light-load fuel waste).
+
+### Runner-ups
+- "best dual fuel generator for home backup", "best air purifier for wildfire smoke", "best mini split for cold climates" (mini-splits hub has had nothing since Dec 16: good next pick), "quietest power station for bedroom", "how much gas does a generator use per day", "Coway Mighty vs Mighty2".

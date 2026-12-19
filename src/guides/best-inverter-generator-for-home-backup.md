@@ -125,6 +125,8 @@ To feed house circuits, including a hard-wired furnace, you need an inlet plus a
 
 **What we couldn't verify:** the neutral type on the DuroMax, Predator, PowerSmart and Champion 201319; live stock at any store; the date of Harbor Freight's price; and any maker's runtime or noise figure, since those are the brands' own claims measured in different ways.
 
+Only keeping a fridge and Wi-Fi alive? A small generator that charges a battery for a few hours a day uses far less gas than one left running. The math is in [portable power station vs generator](/guides/portable-power-station-vs-generator/).
+
 ## FAQ
 
 **What size inverter generator do I need to run my house?** About 3,900 running watts for a fridge, gas furnace blower, sump pump and lights, or about 6,600 if you also have a small 240V well pump. Central air needs far more.

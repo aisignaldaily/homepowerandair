@@ -108,3 +108,8 @@ Tested Pinterest's Create Pin tools in Chrome. Save-from-URL accepts our /pins/<
 - Next time Chrome is on: add and click-test deep links for DELTA 3, DELTA 3 Classic, DELTA 3 Max and the HDi90 product page, then swap them into these guides.
 ## 2026-12-18 Awin approvals check and /go/ click-test
 Awin 18 Dec: EcoFlow, AlorAir Crawlspace approved; BLUETTI US pending. Alorair the dry air (124284) stays unused because it lands on the commercial site thedryair.com; /go/alorair uses mid 104549. Re-check /go/alorair after the next deploy.
+
+## 2026-12-19: daily run
+- Published Levoit vs Coway: brand comparison for the site's largest search term, feeds the room size calculator. Added the Coway Mighty2 to products.json, so it now shows in the calculator. No US program for either brand yet (Levoit is on Impact, Coway's Awin programs are UK/EU).
+- Published portable power station vs generator: supports the battery vs generator calculator and uses /go/ecoflow and /go/ecoflow-delta-pro-3. The pick (BLUETTI AC180) is untracked until BLUETTI US approves us on Awin (pending). PowerSmart pays 10-15% on Awin if approved: add a link then.
+- Next time Chrome is on: click-test deep links for DELTA 3 and DELTA 3 Max, which now appear untracked in two guides.

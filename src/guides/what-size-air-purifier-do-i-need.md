@@ -90,6 +90,8 @@ If you're buying for asthma, allergies or any medical reason, ask your doctor wh
 
 **What we couldn't verify:** quiet-speed CADR for either Coway or the Blueair, HouseFresh's number for the Core 300 on its quiet speed (its review says only that the room took 78 minutes instead of 54), and where AHAM itself lists each model. CADR figures are the makers' own.
 
+If you've settled on a size and it's between the two big names, see [Levoit vs Coway](/guides/levoit-vs-coway/).
+
 ## FAQ
 
 **What size air purifier do I need for a bedroom?** About 100 to 150 cfm of smoke CADR for most bedrooms. Buy one rated near 250 so you can run it on a low, quiet speed and still hit that.

@@ -80,7 +80,7 @@ Battery wear won't be your problem at that pace. These makers claim 3,500 to 6,0
 
 When you need heat, 240V or several days. A gas furnace blower changes the math completely, so see [best power station for a gas furnace](/guides/best-power-station-for-gas-furnace/). For fridge, internet and furnace together, our [home backup guide](/guides/best-power-station-for-home-backup/) starts at 3,000Wh.
 
-For outages that last days, a gasoline inverter generator starts around $630 and refuels from a can. We compared them in [best inverter generator for home backup](/guides/best-inverter-generator-for-home-backup/). Apartment dwellers don't have that option: generators run outdoors only, well away from windows, because of carbon monoxide.
+For outages that last days, a gasoline inverter generator starts around $630 and refuels from a can. We compared them in [best inverter generator for home backup](/guides/best-inverter-generator-for-home-backup/), and worked out the break-even in [portable power station vs generator](/guides/portable-power-station-vs-generator/). Apartment dwellers don't have that option: generators run outdoors only, well away from windows, because of carbon monoxide.
 
 And if your outages last two hours twice a year, skip all of this. A closed fridge keeps food safe for [about four hours](/guides/how-to-prepare-for-a-winter-power-outage/) by itself.
 

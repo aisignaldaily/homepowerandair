@@ -113,6 +113,8 @@ A standby generator needs a licensed electrician for the transfer switch and a l
 3. Ask for a load calculation, not a guess from square footage. Many homes are fine at 14-18kW with load management. Our guide to [what size standby generator you need](/guides/what-size-standby-generator-do-i-need/) walks through the running-load and AC start-up checks so you can sanity-check the quote.
 4. Compare at least three. If one is far lower, find out what it leaves out.
 
+If you decide against a standby unit, the next question is a battery or a small portable. We compared those by outage length in [portable power station vs generator](/guides/portable-power-station-vs-generator/).
+
 ## FAQ
 
 **Is a whole house generator worth it for short outages?** Rarely. At 2 to 11 outage hours a year, our math puts the cost at $161 to $885 per hour of backup. A power station or home battery is far cheaper for that.

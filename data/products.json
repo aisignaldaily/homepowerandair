@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "notes": "Figures from each maker's own product page on the date checked. null = the page did not state it. Prices change often; show them 'as of' the date checked.",
   "products": [
     {
@@ -99,7 +99,7 @@
       "chemistry": "LFP",
       "cycles": "3,500 to 80%",
       "ups_ms": null,
-      "ac_charge": "1,440W turbo, about 1.3-1.8 hr",
+      "ac_charge": "260W silent (4.9 hr), 1,000W standard (1.7 hr), 1,440W turbo (1.3 hr)",
       "solar_w": 500,
       "noise": "45 dB in silent charging mode",
       "weight_lb": 35.3,
@@ -109,7 +109,7 @@
       "sources": [
         "https://www.bluettipower.com/products/ac180"
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "idle_w": 15,
       "delivered_wh": 1030,
       "delivered_source": "https://www.storagereview.com/review/bluetti-ac180-portable-power-station-review"
@@ -232,7 +232,7 @@
       "chemistry": "LFP",
       "cycles": "4,000 to 80%",
       "ups_ms": "10",
-      "ac_charge": "100-240V, 15A",
+      "ac_charge": "120V 2,000W; 240V 4,000W with adapter",
       "solar_w": 2600,
       "noise": "as low as 30 dB (X-Quiet)",
       "weight_lb": 113.54,
@@ -244,7 +244,7 @@
       "sources": [
         "https://us.ecoflow.com/products/delta-pro-3-portable-power-station"
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-19"
     },
     {
       "id": "ecoflow-delta-pro-ultra",
@@ -1438,8 +1438,9 @@
       "weight_lb": 111,
       "warranty_yr": 3,
       "thd": "<=3%",
-      "status": "Sam's Club price, page copy Oct 16, 2026",
-      "checked": "2026-12-15"
+      "status": "Sam's Club price from an Oct 16 page copy; maker MSRP $1,399 and out of stock at Amazon, Home Depot, Walmart, Lowe's on Dec 19",
+      "checked": "2026-12-19",
+      "msrp": 1399
     },
     {
       "id": "champion-201319",
@@ -1598,7 +1599,9 @@
       "weight_lb": 47.4,
       "warranty_yr": 3,
       "status": "MSRP",
-      "checked": "2026-12-15"
+      "checked": "2026-12-19",
+      "runtime_h_100pct": 3.2,
+      "co_shutoff": true
     },
     {
       "id": "powersmart-4800w-inverter",
@@ -1624,8 +1627,9 @@
       "regular_price": 899.99,
       "runtime_h_50pct": 10,
       "warranty_yr": 2,
-      "status": "in stock at Walmart, ships Dec 19-22",
-      "checked": "2026-12-15"
+      "status": "in stock at Walmart, arrives Dec 26-28",
+      "checked": "2026-12-19",
+      "co_shutoff": "CO alarm listed"
     },
     {
       "id": "westinghouse-wgen9500dfc",
@@ -1722,17 +1726,20 @@
         "https://cowaymega.com/products/mighty-ap-1512hh"
       ],
       "filter_life": "deodorization 6 months, HEPA 1 year",
-      "checked": "2026-12-17",
+      "checked": "2026-12-19",
       "cadr_checked": {
         "cfm": 233,
         "source": "https://cowaymega.com/products/mighty-ap-1512hh",
-        "date": "2026-12-17"
+        "date": "2026-12-19"
       },
       "room_sqft_claim": {
         "1_ach": 1748,
         "4.8_ach": 361
       },
-      "quiet_cadr_cfm": null
+      "quiet_cadr_cfm": null,
+      "warranty_yr": 3,
+      "ionizer": "yes, switchable",
+      "warranty_source": "https://www.sylvane.com/coway-ap-1512hh-air-purifier.html"
     },
     {
       "id": "levoit-core-300-p",
@@ -1803,7 +1810,7 @@
         "https://levoit.com/products/core-400s-p-smart-air-purifier"
       ],
       "filter_life": "6-8 months",
-      "checked": "2026-12-17",
+      "checked": "2026-12-19",
       "cadr_checked": {
         "cfm": 231,
         "source": "https://levoit.com/products/core-400s-p-smart-air-purifier",
@@ -1814,14 +1821,15 @@
         "1_ach": 1718,
         "4.8_ach": 358
       },
-      "quiet_cadr_cfm": 134
+      "quiet_cadr_cfm": 134,
+      "warranty_yr": 2
     },
     {
       "id": "levoit-vital-200s-p",
       "brand": "Levoit",
       "model": "Vital 200S-P",
       "category": "air-purifier",
-      "price": 199.99,
+      "price": 169.96,
       "smoke_cadr_cfm": 250,
       "filter_price": 49.99,
       "filter_cost_year": [
@@ -1836,8 +1844,9 @@
         "watts": 44.55,
         "dba": 57.7
       },
-      "url": "https://levoit.com/collections/air-purifiers",
+      "url": "https://levoit.com/products/vital-200s-p-smart-air-purifier",
       "sources": [
+        "https://levoit.com/products/vital-200s-p-smart-air-purifier",
         "https://levoit.com/collections/air-purifiers",
         "https://www.chewy.com/levoit-vital-200s-p-smart-air/dp/1516102",
         "https://levoit.com/collections/allergy-season-essentials/products/vital-200s-replacement-filter",
@@ -1845,19 +1854,21 @@
         "https://levoit.com/blogs/levoit-blog/large-room-air-purifier"
       ],
       "filter_life": "6-12 months",
-      "checked": "2026-12-17",
+      "checked": "2026-12-19",
       "cadr_checked": {
         "cfm": 250,
-        "source": "https://levoit.com/blogs/levoit-blog/large-room-air-purifier",
-        "date": "2026-12-17"
+        "source": "https://levoit.com/products/vital-200s-p-smart-air-purifier",
+        "date": "2026-12-19"
       },
-      "status": "White/grey $199.99 on Levoit's collection page Dec 16, 2026; black sold out",
+      "status": "$169.96 on one Levoit listing and $199.99 on the white/grey listing (copies saved Dec 18); black sold out",
       "room_sqft_claim": {
         "1_ach": 1862,
         "4.8_ach": 388
       },
       "quiet_cadr_cfm": 128,
-      "sale_price": 169.96
+      "regular_price": 189.99,
+      "warranty_yr": 2,
+      "ionizer": null
     },
     {
       "id": "levoit-core-600s-p",
@@ -1886,7 +1897,7 @@
       ],
       "filter_life": "6-12 months",
       "regular_price": 299.99,
-      "checked": "2026-12-17",
+      "checked": "2026-12-19",
       "cadr_checked": {
         "cfm": 391,
         "source": "https://levoit.com/products/core-600s-p-smart-air-purifier",
@@ -1896,7 +1907,8 @@
         "1_ach": 2909,
         "4.8_ach": 606
       },
-      "quiet_cadr_cfm": 156
+      "quiet_cadr_cfm": 156,
+      "warranty_yr": 2
     },
     {
       "id": "blueair-211i-max",
@@ -1991,7 +2003,7 @@
         "https://cowaymega.com/products/coway-airmega-400-max2-filter-set"
       ],
       "filter_life": "1 year on the spec list, 6-12 months in the description",
-      "checked": "2026-12-17",
+      "checked": "2026-12-19",
       "room_sqft_claim": {
         "1_ach": 3120,
         "4.8_ach": null
@@ -2052,11 +2064,11 @@
       "chemistry": "LFP",
       "regular_price": 999.99,
       "solar_w": 400,
-      "ac_charge": null,
+      "ac_charge": "1,150W default cap (2.3 hr); up to 1,600W with UltraFast mode in the app",
       "sources": [
         "https://www.ankersolix.com/products/s2000-portable-power-station"
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     {
       "id": "ecoflow-delta-3000-gen4",
@@ -2561,7 +2573,7 @@
       "status": "pre-order, mid to late December",
       "delivered_wh": 870,
       "delivered_source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-delta-3",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     {
       "id": "ecoflow-delta-3-max",
@@ -2581,14 +2593,14 @@
       "surge_w": 4800,
       "cycles": null,
       "ups_ms": "10",
-      "ac_charge": null,
+      "ac_charge": "1,800W, 0-80% in 68 min",
       "solar_w": null,
       "noise": "<=25 dB at 600W",
       "weight_lb": 44.8,
       "warranty_yr": 5,
       "warranty_note": "3 standard + 2 with app registration",
       "status": "sold out, pre-order, no ship date",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     {
       "id": "bluetti-elite-100-v2",
@@ -2718,6 +2730,75 @@
       "warranty": "1 yr",
       "regular_price": null,
       "checked": "2026-12-18"
+    },
+    {
+      "id": "coway-airmega-mighty2",
+      "brand": "Coway",
+      "model": "Airmega Mighty2 (AP-1512N)",
+      "category": "air-purifier",
+      "price": 269.99,
+      "smoke_cadr_cfm": 240,
+      "filter_price": 69.99,
+      "filter_cost_year": [
+        69.99,
+        139.98
+      ],
+      "quiet_speed": {
+        "watts": 10.28,
+        "dba": 42.6
+      },
+      "top_speed": {
+        "watts": 49.12,
+        "dba": 56.9
+      },
+      "url": "https://cowaymega.com/products/airmega-mighty2-ap-1512n",
+      "sources": [
+        "https://cowaymega.com/products/airmega-mighty2-ap-1512n",
+        "https://cowaymega.com/products/airmega-mighty2-ap-1512n-1",
+        "https://housefresh.com/coway-airmega-mighty2-ap-1512n-review/"
+      ],
+      "filter_life": "up to 12 months on the purifier page, 6-12 months on the filter page",
+      "checked": "2026-12-19",
+      "cadr_checked": {
+        "cfm": 240,
+        "source": "https://cowaymega.com/products/airmega-mighty2-ap-1512n",
+        "date": "2026-12-19"
+      },
+      "room_sqft_claim": {
+        "1_ach": 1800,
+        "4.8_ach": null
+      },
+      "quiet_cadr_cfm": 151,
+      "ionizer": null
+    },
+    {
+      "id": "powersmart-2500w-inverter",
+      "brand": "PowerSmart",
+      "model": "2500W Inverter",
+      "category": "portable-generator",
+      "price": 299.89,
+      "regular_price": 489.99,
+      "starting_w": 2500,
+      "running_w": {
+        "gasoline": 1900
+      },
+      "tank_gal": 1.06,
+      "runtime_h_25pct": 7.5,
+      "runtime_h_50pct": 5.5,
+      "runtime_h_100pct": 3.5,
+      "fuel_gal_per_h_25pct": 0.141,
+      "noise": "59 dBA or 69 dB at 23 ft (listing conflicts)",
+      "neutral": null,
+      "output_240v": false,
+      "inverter": true,
+      "co_shutoff": null,
+      "warranty_yr": 2,
+      "status": "in stock at Walmart (marketplace seller), arriving Dec 27",
+      "url": "https://www.walmart.com/ip/924589416",
+      "sources": [
+        "https://www.walmart.com/ip/924589416"
+      ],
+      "checked": "2026-12-19"
     }
   ]
 }

@@ -141,6 +141,8 @@ If you're buying for asthma, allergies or another medical reason, ask your docto
 
 **What we couldn't verify:** Winix's list date for its sale, IQAir's current US price on its own page, measured watts for the Airmega 400 and 211i Max, and how long any filter lasts in a real home. AHAM ratings here come from the makers or HouseFresh, not from our own lookup.
 
+Down to these two brands? [Levoit vs Coway](/guides/levoit-vs-coway/) adds five-year totals and Coway's newer Mighty2, which isn't in this table.
+
 ## FAQ
 
 **How much does it cost to replace an air purifier filter?** Most genuine filters cost $30 to $80 a set, and IQAir's three run $79 to $199 each. Check how many months a set lasts before you compare prices.

@@ -201,3 +201,25 @@ Live guides before this run: 17. Autocomplete was refused again (WebFetch permis
 
 ### Runner-ups
 - "best dual fuel generator for home backup", "best air purifier for wildfire smoke", "best mini split for cold climates" (mini-splits hub has had nothing since Dec 16: good next pick), "quietest power station for bedroom", "how much gas does a generator use per day", "Coway Mighty vs Mighty2".
+
+## 2026-12-20 (daily run, Sunday: no refresh slot, site under 30 guides)
+Live guides before this run: 19. Autocomplete was refused again (WebFetch permission request not answered, unattended). Topics came from the stored topic list and runner-ups; WebSearch showed live result pages for both phrasings. Re-check both in autocomplete when it works.
+
+### Published: "Best Mini Split for Cold Climates: Heat at 5°F and Below" (mini-splits, third guide in hub)
+- Why: top runner-up on Dec 19, hub had nothing since Dec 16, buying intent, in season. Many results are unrelated domains reposting "8 best" lists, so a small site can win.
+- Top results read: PickHVAC, Filterbuy, Verified HVAC Data, Heatpump Economics, Minisplitcompare.
+- What they lack: PickHVAC has no prices and no output below 5°F; Filterbuy has no prices for its four picks; none puts a pan heater column next to price, or compares fuel cost with current EIA prices.
+- Our information gain: pan heater column; balance-point chart from Mitsubishi's submittal; cost per million BTU table with field-study COPs; payback at two electric rates; couldn't-verify line.
+- Pain gaps: 12 (nameplate vs 5°F), new 18 (pan heater).
+- Not the same page as the 500 sq ft guide: that one sizes a room, this one compares output below 5°F and fuel savings. Keep it that way on refresh.
+
+### Published: "Do Portable Power Stations Work in the Cold? 12 Checked" (power-stations)
+- Why: stored topic ("does a power station work in the cold"), peak season, supports every outage guide, two EcoFlow /go/ links.
+- Top results read: Backup Power Hub (strong on manual limits), EcoFlow blog, Jackery support, Energia Solar Pro, Ziavolt, output-report.pages.dev.
+- What they lack: Energia Solar Pro says no standard LiFePO4 model has a heater; EcoFlow's DELTA Pro Ultra manual describes one. Others credit heaters to models whose manuals don't mention any. No one turns lab losses into run time or prices the options.
+- Our information gain: run vs charge limits for 12 models with chart; run-time table from published lab losses; who-says-what table on heaters; cost of each cold plan; couldn't-verify line.
+- Pain gap: new 19 (charging stops at 32°F).
+
+### Runner-ups
+- "best dual fuel generator for home backup" (home-backup, strong next pick), "best air purifier for wildfire smoke", "quietest power station for bedroom", "how many solar panels do I need" or "solar with battery vs without" (the Solar hub still has no guide), "mini split drain pan heater", "mini split vs oil heat cost".
+- Tool idea: heating fuel comparison (electric rate, COP, oil/propane/gas price) built from today's table.

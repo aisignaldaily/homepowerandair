@@ -94,7 +94,7 @@ Want backup power for the mini split in an outage? Start with the [power station
 
 **Is a 115V mini split enough for a garage?** Yes, for 12,000 BTU or less in a garage that's at least partly insulated. Larger units and the coldest-rated model here (MRCOOL Hyper Heat 12K) need 230V.
 
-**Will a mini split heat a garage in winter?** Most will, down to the maker's rated temperature: -13°F for most MRCOOL DIY units here, -22°F for the Hyper Heat, and 5°F for the Senville Leto and MRCOOL Easy Pro 18K, per the retailer listings. Output drops as it gets colder, so insulate the door first.
+**Will a mini split heat a garage in winter?** Most will, down to the maker's rated temperature: -13°F for most MRCOOL DIY units here, -22°F for the Hyper Heat, and 5°F for the Senville Leto and MRCOOL Easy Pro 18K, per the retailer listings. Output drops as it gets colder, so insulate the door first. For output below 5°F, see our [cold climate comparison](/guides/best-mini-split-for-cold-climates/).
 
 **How much does it cost to run a mini split in a garage?** About $100-$125 a year in our example (6 hours of cooling and 4 of heating a day, 120 days each, 18.17 cents per kWh), or roughly $8-$10 a month averaged over the year.
 

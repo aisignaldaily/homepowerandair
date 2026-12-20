@@ -110,7 +110,7 @@ Skip both if your outages last an hour or two. A closed-up house holds heat that
 - Never feed a furnace by plugging a station into a wall outlet. Backfeeding can kill a line worker. Use a transfer switch or interlock installed by a licensed electrician.
 - Run any generator outdoors only, 20 feet or more from windows and doors. Carbon monoxide builds up fast.
 - Keep carbon monoxide alarms on battery backup. A furnace on backup power still burns gas.
-- Keep the station within the maker's temperature limits. An unheated garage may be too cold for charging.
+- Keep the station within the maker's temperature limits. An unheated garage may be too cold for charging: [most stations refuse below 32°F](/guides/do-portable-power-stations-work-in-the-cold/).
 
 ## FAQ
 

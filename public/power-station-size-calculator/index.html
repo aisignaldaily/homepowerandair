@@ -87,7 +87,7 @@ gtag('js',new Date());gtag('config','G-TJW17R570G');
 <script>
 (function(){
 var DB={
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "notes": "Figures from each maker's own product page on the date checked. null = the page did not state it. Prices change often; show them 'as of' the date checked.",
   "products": [
     {
@@ -112,11 +112,14 @@ var DB={
       "status": "base unit sold out, pre-order, no ship date",
       "url": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station",
       "sources": [
-        "https://us.ecoflow.com/products/delta-3-plus-portable-power-station"
+        "https://us.ecoflow.com/products/delta-3-plus-portable-power-station",
+        "https://hvacdirect.com/media/pdf/EcoFlow_DELTA_3_Plus_User_Manual.pdf"
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-20",
       "delivered_wh": 910,
-      "delivered_source": "https://www.storagereview.com/review/ecoflow-delta-3-plus-review"
+      "delivered_source": "https://www.storagereview.com/review/ecoflow-delta-3-plus-review",
+      "discharge_min_f": 14,
+      "charge_min_f": 32
     },
     {
       "id": "anker-solix-c1000",
@@ -169,9 +172,11 @@ var DB={
       "sources": [
         "https://www.jackery.com/products/jackery-explorer-1000-v2"
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-20",
       "delivered_wh": 910,
-      "delivered_source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-delta-3"
+      "delivered_source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-delta-3",
+      "discharge_min_f": 14,
+      "charge_min_f": 32
     },
     {
       "id": "bluetti-ac180",
@@ -197,10 +202,12 @@ var DB={
       "sources": [
         "https://www.bluettipower.com/products/ac180"
       ],
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "idle_w": 15,
       "delivered_wh": 1030,
-      "delivered_source": "https://www.storagereview.com/review/bluetti-ac180-portable-power-station-review"
+      "delivered_source": "https://www.storagereview.com/review/bluetti-ac180-portable-power-station-review",
+      "discharge_min_f": -4,
+      "charge_min_f": 32
     },
     {
       "id": "bluetti-ac70",
@@ -353,14 +360,15 @@ var DB={
       "noise": "silent under 2,000W for up to 30 min (maker)",
       "weight_lb": 181.8,
       "warranty_yr": 5,
-      "status": "orderable",
+      "status": "pre-order, ships early January 2027",
       "url": "https://us.ecoflow.com/products/delta-pro-ultra",
       "sources": [
         "https://us.ecoflow.com/products/delta-pro-ultra",
         "https://us.ecoflow.com/collections/delta-pro-ultra",
-        "https://us.ecoflow.com/collections/delta-pro-ultra"
+        "https://us.ecoflow.com/collections/delta-pro-ultra",
+        "https://images.thdstatic.com/catalog/pdfImages/2b/2ba5f240-55ea-428f-b062-20a6db08f3be.pdf"
       ],
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "bundles": {
         "DELTA Pro Ultra + Extra Battery + Smart Home Panel 2 (12 kWh)": {
           "price": 6999,
@@ -368,7 +376,10 @@ var DB={
         }
       },
       "bundles_checked": "2026-12-12",
-      "price_note": "Dec 12 collection page: inverter $2,799 and battery from $2,099 listed separately"
+      "price_note": "Dec 12 collection page: inverter $2,799 and battery from $2,099 listed separately",
+      "discharge_min_f": -4,
+      "charge_min_f": -4,
+      "battery_heater": "automatic below 32F; charging heat needs 250W+ input"
     },
     {
       "id": "anker-solix-f3800-plus",
@@ -395,9 +406,13 @@ var DB={
       "sources": [
         "https://www.ankersolix.com/products/f3800-plus",
         "https://www.ankersolix.com/products/f3800-plus-edm",
-        "https://www.eufy.com/products/f3800-plus"
+        "https://www.eufy.com/products/f3800-plus",
+        "https://images.thdstatic.com/catalog/pdfImages/5b/5b5de0c2-1c6b-44d8-8248-9fe1bda39889.pdf"
       ],
-      "checked": "2026-12-13"
+      "checked": "2026-12-13",
+      "discharge_min_f": -4,
+      "charge_min_f": 32,
+      "cold_note": "charging under 700W until cells pass 50F"
     },
     {
       "id": "jackery-explorer-300-v2",
@@ -596,9 +611,11 @@ var DB={
         "https://hvacdirect.com/mrcool-12000-btu-diy-5th-gen-hyper-heat-23-5-seer2-single-zone-wall-mount-mini-split-heat-pump-system-r454b-230v.html",
         "https://chillminisplits.com/blogs/ac-academy/best-diy-mini-split-for-cold-climates"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-20",
       "heat_5f": 11700,
-      "heat_5f_note": "MRCOOL chart, mostly simulated, via chillminisplits.com"
+      "heat_5f_note": "MRCOOL chart, mostly simulated, via chillminisplits.com",
+      "heat_5f_pct": 92,
+      "pan_heater": "optional, $95.81 at Ingrams"
     },
     {
       "id": "mrcool-diy-easy-pro-18k-230v",
@@ -658,7 +675,8 @@ var DB={
       ],
       "checked": "2026-12-16",
       "heat_5f": 8900,
-      "heat_range": "2,500-15,000"
+      "heat_range": "2,500-15,000",
+      "heat_5f_pct": 74
     },
     {
       "id": "senville-leto-12k-115v",
@@ -884,8 +902,8 @@ var DB={
       "brand": "Anker SOLIX",
       "model": "C2000 Gen 2",
       "category": "power-station",
-      "price": 1498,
-      "regular_price": null,
+      "price": 1000,
+      "regular_price": 1200,
       "wh": 2048,
       "ac_w": 2400,
       "surge_w": 4000,
@@ -896,14 +914,19 @@ var DB={
       "noise": "30 dB under 1,000W (maker)",
       "weight_lb": 41.7,
       "warranty_yr": null,
-      "status": "no price on page; orders from Dec 1 ship in 8-15 weeks",
+      "status": "orders from Dec 1 ship in 8-15 weeks (read Dec 16)",
       "url": "https://www.ankersolix.com/products/c2000-gen2",
       "sources": [
         "https://www.ankersolix.com/products/c2000-gen2",
-        "https://www.eufy.com/products/c2000-gen2"
+        "https://www.eufy.com/products/c2000-gen2",
+        "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/",
+        "https://www.ankersolix.com/blogs/outdoor/best-cold-weather-portable-power-station"
       ],
-      "checked": "2026-12-16",
-      "idle_w": 9
+      "checked": "2026-12-20",
+      "idle_w": 9,
+      "price_note": "Electrek sale post Dec 15; none on maker page",
+      "discharge_min_f": -4,
+      "charge_min_f": 32
     },
     {
       "id": "bluetti-elite-200-v2",
@@ -927,10 +950,12 @@ var DB={
       "sources": [
         "https://www.bluettipower.com/products/elite-200-v2-portable-power-station?aff=2"
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-20",
       "solar_w": 1000,
       "delivered_wh": 1910,
-      "delivered_source": "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review"
+      "delivered_source": "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review",
+      "discharge_min_f": -4,
+      "charge_min_f": 32
     },
     {
       "id": "bluetti-apex-300",
@@ -2154,9 +2179,12 @@ var DB={
       "solar_w": 400,
       "ac_charge": "1,150W default cap (2.3 hr); up to 1,600W with UltraFast mode in the app",
       "sources": [
-        "https://www.ankersolix.com/products/s2000-portable-power-station"
+        "https://www.ankersolix.com/products/s2000-portable-power-station",
+        "https://www.ankersolix.com/blogs/outdoor/best-cold-weather-portable-power-station"
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-19",
+      "discharge_min_f": -4,
+      "charge_min_f": 32
     },
     {
       "id": "ecoflow-delta-3000-gen4",
@@ -2271,7 +2299,10 @@ var DB={
       ],
       "category": "mini-split",
       "regular_price": 1949,
-      "checked": "2026-12-16"
+      "checked": "2026-12-20",
+      "hspf2_region5": 9.0,
+      "cop_5f": 1.8,
+      "pan_heater": null
     },
     {
       "id": "senville-aura-9k-230v",
@@ -2330,7 +2361,10 @@ var DB={
       "sources": [
         "https://senville.com/12000-btu-mini-split-air-conditioner-sena-12hf/"
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20",
+      "hspf2_region5": 8.0,
+      "heat_5f_pct": 99,
+      "pan_heater": null
     },
     {
       "id": "mrcool-diy-easy-pro-9k-115v",
@@ -2750,14 +2784,15 @@ var DB={
       "model": "C1000 Gen 2",
       "url": "https://www.ankersolix.com/products/c1000-gen2",
       "sources": [
-        "https://www.ankersolix.com/products/c1000-gen2"
+        "https://www.ankersolix.com/products/c1000-gen2",
+        "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/"
       ],
       "category": "power-station",
       "volts": "120V",
       "chemistry": "LFP",
-      "price": null,
-      "regular_price": null,
-      "price_note": "$529.99 per backuppowerhub.com price tracker Dec 18; none on maker page",
+      "price": 530,
+      "regular_price": 700,
+      "price_note": "Electrek sale post Dec 15; none on maker page",
       "wh": 1024,
       "ac_w": 2000,
       "surge_w": 3000,
@@ -2771,7 +2806,9 @@ var DB={
       "status": "ships in 3-7 weeks",
       "delivered_wh": 890,
       "delivered_source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-delta-3",
-      "checked": "2026-12-18"
+      "checked": "2026-12-20",
+      "discharge_min_f": -4,
+      "charge_min_f": 32
     },
     {
       "id": "midea-cube-50-pump",
@@ -2887,6 +2924,274 @@ var DB={
         "https://www.walmart.com/ip/924589416"
       ],
       "checked": "2026-12-19"
+    },
+    {
+      "id": "mitsubishi-fx12-230v",
+      "brand": "Mitsubishi",
+      "model": "MSZ-FX12NL / MUZ-FX12NLHZ",
+      "category": "mini-split",
+      "price": 3120,
+      "regular_price": null,
+      "btu": 12000,
+      "volts": "208-230V",
+      "heat_5f": 16200,
+      "pan_heater": "built in",
+      "install": "Pro",
+      "seer2": 29.9,
+      "hspf2": 12.4,
+      "min_heat_f": -22,
+      "heat_5f_pct": 123,
+      "heat_max_by_f": {
+        "47": 23500,
+        "17": 18200,
+        "5": 16200,
+        "-5": 14500,
+        "-10": 13200,
+        "-22": 8700
+      },
+      "cop_5f": 2.2,
+      "warranty": "5-year parts, 7-year compressor; 10/10 with registration (retailer)",
+      "status": "in stock, ships in 5-7 business days",
+      "url": "https://www.acunitsforless.com/products/mitsubishi-msz-fx12nl-muz-fx12nlhz-12-000-btu-29-9-seer2-wall-mounted-hyper-heating-heat-pump-system",
+      "sources": [
+        "https://www.acunitsforless.com/products/mitsubishi-msz-fx12nl-muz-fx12nlhz-12-000-btu-29-9-seer2-wall-mounted-hyper-heating-heat-pump-system",
+        "https://hvacdirect.com/media/pdf/MUZ-FX12NLHZ-submittal-r454b.pdf",
+        "https://gotductless.com/products/mitsubishi-msz-fx12nl-muz-fx12nlhz-12-000-btu-hyper-heating-wall-mounted-system"
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "fujitsu-orion-xlth-12k-230v",
+      "brand": "Fujitsu",
+      "model": "ASUH12KZAS / AOUH12KZAH1",
+      "category": "mini-split",
+      "price": 3050.86,
+      "regular_price": null,
+      "btu": 12000,
+      "volts": "208-230V",
+      "heat_5f": null,
+      "pan_heater": "built in",
+      "install": "Pro",
+      "seer2": 30.5,
+      "hspf2": 12.7,
+      "min_heat_f": -15,
+      "heat_17f_max": 18700,
+      "warranty": "5-year parts, 7-year compressor; longer with registration",
+      "status": "in stock",
+      "url": "https://gotductless.com/products/fujitsu-asuh12kzas-aouh12kzah1-12-000-btu-30-5-seer2-extra-low-temperature-wall-mounted-system",
+      "sources": [
+        "https://gotductless.com/products/fujitsu-asuh12kzas-aouh12kzah1-12-000-btu-30-5-seer2-extra-low-temperature-wall-mounted-system",
+        "https://www.airstagehvac.com/products/split/wall/r32/kzah1/"
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "lg-art-cool-deluxe-12k-230v",
+      "brand": "LG",
+      "model": "KSSAL121A",
+      "category": "mini-split",
+      "price": 2162,
+      "regular_price": null,
+      "btu": 12000,
+      "volts": "208-230V",
+      "heat_5f": null,
+      "pan_heater": "built in",
+      "install": "Pro",
+      "min_heat_f": -31,
+      "price_note": "approximate, third-party catalog",
+      "status": "not checked",
+      "url": "https://media.us.lg.com/m/26d8d4d82299980f/original/SB_SZ_Art_Cool_Deluxe_R32_KSSAL121A_2025_05_19_121743.pdf",
+      "sources": [
+        "https://media.us.lg.com/m/26d8d4d82299980f/original/SB_SZ_Art_Cool_Deluxe_R32_KSSAL121A_2025_05_19_121743.pdf",
+        "https://minisplitcompare.com/brands/lg"
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "daikin-aurora-12k-230v",
+      "brand": "Daikin",
+      "model": "FTXV12AVJU9 / RXT12AVJU9",
+      "category": "mini-split",
+      "price": 2449,
+      "regular_price": null,
+      "btu": 12000,
+      "volts": "208-230V",
+      "heat_5f": null,
+      "pan_heater": "optional",
+      "install": "Pro",
+      "seer2": 20.0,
+      "hspf2": 10.2,
+      "min_heat_f": -13,
+      "min_heat_note": "5F without the optional pan heater (retailer)",
+      "heat_5f_pct": 100,
+      "heat_range": "4,400-18,800",
+      "warranty": "5-year; 12-year registered",
+      "status": "page shows both in and out of stock",
+      "url": "https://www.totalhomesupply.com/p/daikin-ftxv12avju9-rxt12avju9-12000-btu-20-0-seer2-aurora-series-heat-cool-single-zone-mini-split-system-r32-refrigerant",
+      "sources": [
+        "https://www.totalhomesupply.com/p/daikin-ftxv12avju9-rxt12avju9-12000-btu-20-0-seer2-aurora-series-heat-cool-single-zone-mini-split-system-r32-refrigerant",
+        "https://verifiedhvacdata.com/best/cold-climate-heat-pumps/"
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "cooper-hunter-olivia-hyper-12k-230v",
+      "brand": "Cooper & Hunter",
+      "model": "Olivia Hyper 12K",
+      "category": "mini-split",
+      "price": 1597.3,
+      "regular_price": null,
+      "btu": 12000,
+      "volts": "208-230V",
+      "heat_5f": null,
+      "pan_heater": null,
+      "install": "Pro",
+      "hspf2": 10.5,
+      "min_heat_f": -22,
+      "heat_5f_pct": 96,
+      "heat_17f": 12800,
+      "warranty": "7-year compressor, 5-year parts, licensed install required",
+      "status": "page shows both in stock and sold out",
+      "url": "https://southminisplits.com/products/cooper-hunter-high-efficiency-olivia-hyper-series-r454b-12-000-btu-h-1-ton-230v-60hz-23-1-seer-ductless-mini-split-wall-mount-ac-heater-with-wifi-and-optional-installation-kit",
+      "sources": [
+        "https://southminisplits.com/products/cooper-hunter-high-efficiency-olivia-hyper-series-r454b-12-000-btu-h-1-ton-230v-60hz-23-1-seer-ductless-mini-split-wall-mount-ac-heater-with-wifi-and-optional-installation-kit",
+        "https://verifiedhvacdata.com/best/cold-climate-heat-pumps/"
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "mrcool-diy-5th-gen-hyper-heat-18k-230v",
+      "brand": "MRCOOL",
+      "model": "DIY 5th Gen Hyper Heat 18K (230V)",
+      "category": "mini-split",
+      "price": 3205,
+      "regular_price": null,
+      "btu": 18000,
+      "volts": "208-230V",
+      "heat_5f": null,
+      "pan_heater": "optional, $95.81 at Ingrams",
+      "install": "DIY (pre-charged)",
+      "seer2": 21.2,
+      "min_heat_f": -22,
+      "line_set_ft": "25 pre-charged",
+      "status": "listed",
+      "url": "https://mrcooldiydirect.com/collections/mrcool-5th-gen-diy-hyper-heat-single-zone",
+      "sources": [
+        "https://mrcooldiydirect.com/collections/mrcool-5th-gen-diy-hyper-heat-single-zone",
+        "https://iwae.com/shop/18k-btu-21-2-seer2-mrcool-diy-hyper-heat-ductless-heat-pump-condenser-5th-generation-r454b-ha27252.html"
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "pioneer-quantum-hyperformance-24k-230v",
+      "brand": "Pioneer",
+      "model": "Quantum Hyperformance 24K (230V)",
+      "category": "mini-split",
+      "price": 2278,
+      "regular_price": 3249,
+      "btu": 24000,
+      "volts": "208-230V",
+      "heat_5f": null,
+      "pan_heater": null,
+      "install": "Pro",
+      "seer2": 22.5,
+      "hspf2": 10.0,
+      "hspf2_region5": 8.6,
+      "cop_5f": 1.8,
+      "min_heat_f": -22,
+      "heat_range": "4,800-26,900",
+      "status": "listed",
+      "url": "https://www.pioneerminisplit.com/products/pioneer-quantum-hyperformace-24-000-btu-23-seer2-230v-high-wall-ductless-mini-split-air-conditioner-inverter-heat-pump-full-set",
+      "sources": [
+        "https://www.pioneerminisplit.com/products/pioneer-quantum-hyperformace-24-000-btu-23-seer2-230v-high-wall-ductless-mini-split-air-conditioner-inverter-heat-pump-full-set"
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "bluetti-pioneer-na",
+      "brand": "BLUETTI",
+      "model": "Pioneer Na",
+      "category": "power-station",
+      "price": 699,
+      "regular_price": null,
+      "wh": 900,
+      "ac_w": 1500,
+      "surge_w": null,
+      "surge_note": "2,250W lifting mode, not surge",
+      "volts": "120V",
+      "chemistry": "Sodium-ion",
+      "cycles": "4,000+",
+      "ups_ms": null,
+      "solar_w": null,
+      "noise": null,
+      "weight_lb": 35,
+      "warranty_yr": null,
+      "discharge_min_f": -13,
+      "charge_min_f": 5,
+      "cold_note": "refills only to 60% below 14F; 80% capacity at -13F (maker)",
+      "status": "orderable; one site calls it discontinued",
+      "url": "https://www.bluettipower.com/products/sodium-ion-battery-pioneer-na",
+      "sources": [
+        "https://www.bluettipower.com/products/sodium-ion-battery-pioneer-na",
+        "https://en.best-batteries.com/reviews/bluetti-pioneer-na/"
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "goal-zero-yeti-1500-6g",
+      "brand": "Goal Zero",
+      "model": "Yeti 1500 (6th gen)",
+      "category": "power-station",
+      "price": 1499.95,
+      "regular_price": null,
+      "wh": 1505,
+      "ac_w": 2000,
+      "surge_w": 3600,
+      "volts": "120V",
+      "chemistry": "LFP",
+      "cycles": null,
+      "ups_ms": null,
+      "solar_w": null,
+      "noise": null,
+      "weight_lb": 52.75,
+      "warranty_yr": null,
+      "discharge_min_f": -4,
+      "charge_min_f": 32,
+      "status": "backorder, ships Dec 30",
+      "url": "https://goalzero.com/products/yeti-1500-portable-power-station-lifepo4-battery",
+      "sources": [
+        "https://goalzero.com/products/yeti-1500-portable-power-station-lifepo4-battery"
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "jackery-homepower-3600-plus",
+      "brand": "Jackery",
+      "model": "HomePower 3600 Plus",
+      "category": "home-backup",
+      "price": 1899,
+      "regular_price": null,
+      "wh": 3584,
+      "ac_w": 3600,
+      "surge_w": null,
+      "volts": "120V",
+      "chemistry": "LFP",
+      "cycles": null,
+      "ups_ms": null,
+      "solar_w": null,
+      "noise": null,
+      "weight_lb": null,
+      "warranty_yr": 5,
+      "discharge_min_f": -4,
+      "charge_min_f": -4,
+      "cold_note": "manual -4F; generic store FAQ says 32F",
+      "status": "standalone unit sold out",
+      "url": "https://www.jackery.com/products/jackery-homepower-3600-plus",
+      "sources": [
+        "https://www.jackery.com/products/jackery-homepower-3600-plus",
+        "https://r.jackery.net/productGuide/Jackery%20HomePower%203600%20Plus%20Portable%20Power%20Station%20User%20Manual.pdf"
+      ],
+      "checked": "2026-12-20"
     }
   ]
 }

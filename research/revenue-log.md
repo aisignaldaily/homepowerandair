@@ -113,3 +113,9 @@ Awin 18 Dec: EcoFlow, AlorAir Crawlspace approved; BLUETTI US pending. Alorair t
 - Published Levoit vs Coway: brand comparison for the site's largest search term, feeds the room size calculator. Added the Coway Mighty2 to products.json, so it now shows in the calculator. No US program for either brand yet (Levoit is on Impact, Coway's Awin programs are UK/EU).
 - Published portable power station vs generator: supports the battery vs generator calculator and uses /go/ecoflow and /go/ecoflow-delta-pro-3. The pick (BLUETTI AC180) is untracked until BLUETTI US approves us on Awin (pending). PowerSmart pays 10-15% on Awin if approved: add a link then.
 - Next time Chrome is on: click-test deep links for DELTA 3 and DELTA 3 Max, which now appear untracked in two guides.
+
+## 2026-12-20: daily run
+- Published the cold climate mini split guide: big-ticket buying page ($1,363 to $3,205 units), linked from the 500 sq ft and garage guides and the mini split calculator. No mini split program has approved us yet, so links are untracked. MRCOOL DIY Direct (4%) and HVACDirect are the ones to apply to: this hub now has three guides.
+- Published the cold-weather power station guide: uses /go/ecoflow-delta-pro-ultra and /go/ecoflow-delta-3-plus. The Pioneer Na and AC180 picks start earning if BLUETTI US approves us on Awin (pending).
+- Linked the cold guide from the winter outage checklist and the gas furnace guide.
+- Gap to close: the Solar hub still has no guide. Give it one of the next slots.

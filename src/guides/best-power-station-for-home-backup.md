@@ -108,6 +108,8 @@ Only for computers and network gear. A fridge or furnace doesn't care about 20 m
 
 **Price check (Dec 13, 2026):** cheapest station that passes our 3,600W start-up check and takes orders today is the EcoFlow DELTA 3 Plus at $719 (pre-order, only 1,024Wh). Cheapest with 2kWh or more: Anker SOLIX C2000 Gen 2 at $1,498 (eufy store, 8-15 week shipping). Cheapest overall that runs fridge and Wi-Fi now: BLUETTI AC180 at $499 on BLUETTI's site.
 
+Will it live in a cold garage? Read [how power stations handle freezing weather](/guides/do-portable-power-stations-work-in-the-cold/) first, because most refuse to charge below 32°F.
+
 ## Safety notes
 
 Never plug a power station into a wall outlet to feed the house ("backfeeding"). It can energize the utility line and hurt a line worker. Connect to home circuits only through a transfer switch or inlet and interlock installed by a licensed electrician, to local code. Unlike a gas generator, a battery makes no carbon monoxide, so it can sit indoors, but follow the maker's temperature and ventilation limits and keep it off wet basement floors. If you rely on a CPAP or other medical device, confirm its power needs with your doctor or the device maker.

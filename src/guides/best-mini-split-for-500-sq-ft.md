@@ -60,7 +60,7 @@ Except for the Hyper Heat, the 5°F figures are ENERGY STAR certified values as 
 
 Look at the Aura 9K. It's a size smaller on paper and puts out 2,600 BTU more than the Quantum Ultra 12K at 5°F. Its weak spot is summer: cooling tops out at 10,500 BTU, so a sunny 500 sq ft room could outrun it.
 
-"Heats down to -13°F" is an operating limit. It says the unit won't shut off, not that it'll keep you warm.
+"Heats down to -13°F" is an operating limit. It says the unit won't shut off, not that it'll keep you warm. If you see weeks below zero, our [cold climate mini split guide](/guides/best-mini-split-for-cold-climates/) covers output down to -22°F, drain pan heaters and fuel savings.
 
 **Price check (Dec 16, 2026):** the cheapest 12K here is the Della Motto at $769.96, and Della's page says another 10% comes off at checkout. The cheapest one here with a certified 5°F figure is the Quantum Ultra at $1,133.
 

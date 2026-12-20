@@ -82,3 +82,12 @@ Method: owner complaints that recur across several brands, from owner forums (DI
 ## 17. Small generators waste fuel at light loads (added 2026-12-19)
 - Evidence (spec gap, not an owner pattern): Honda EU2200i runtimes work out to 3.8 kWh/gal at quarter load and 6.1 at rated load. Makers don't publish use at a 100W load, and the comparison pages we read give at most an unsourced "60 to 70%" saving for pairing with a battery.
 - What we do: `runtime_h_100pct` field; gallons-per-week comparison with and without a battery.
+
+## 18. Mini split drain pan ice, and pan heaters sold separately (added 2026-12-20)
+- Evidence: Green Building Advisor owners: Mitsubishi FH12 in northern New Hampshire with 1/4 to 1/2 inch of ice after six days (https://greenbuildingadvisor.com/question/minisplit-ice-and-pan-heaters-3); Fujitsu 24K with bent lower fins (https://greenbuildingadvisor.com/question/minisplit-on-ice); Fujitsu 18RLFCD in Delaware, fixed by raising the unit (https://greenbuildingadvisor.com/question/fujitsu-outdoor-unit-freezing-up-in-not-too-cold-weather). Counter-view: https://greenbuildingadvisor.com/question/minisplit-base-pan-heater-add-or-not.
+- Why underserved: Pioneer, Senville, Cooper & Hunter and MRCOOL retailer pages don't mention it. MRCOOL's is a $95.81 extra; a Daikin Aurora retailer says the unit needs one to heat below 5°F.
+- What we do: `pan_heater` field in products.json; a pan heater column in every heating guide.
+
+## 19. Power stations that won't charge below 32°F (added 2026-12-20)
+- Evidence (spec gap, not a proven owner pattern; owner forums could not be opened): 9 of 12 models checked stop charging at 32°F. Third-party pages disagree on which have battery heaters. EcoFlow's DELTA Pro Ultra manual describes automatic heating below 32°F. Jackery's HomePower 3600 Plus manual says -4°F while its store FAQ says 32°F.
+- What we do: `charge_min_f` and `discharge_min_f` fields in products.json; say "charge it indoors" in every winter guide.

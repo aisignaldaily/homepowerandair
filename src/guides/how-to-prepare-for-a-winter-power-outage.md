@@ -19,6 +19,7 @@ Twelve things, in the order they matter. Most cost nothing. The ones that cost m
 **Three days out (when the forecast turns)**
 
 - Turn the fridge to 37°F and the freezer to 0°F, and put an appliance thermometer in each. [FoodSafety.gov](https://www.foodsafety.gov/blog/poweroutage.html) uses 40°F as the line: food above it for 2 hours or more gets thrown out.
+- Charge power stations to 100% indoors. [Most won't recharge below 32°F](/guides/do-portable-power-stations-work-in-the-cold/), so don't leave one in the garage.
 - Fill freezer gaps with jugs of water. A full freezer holds about 48 hours; a half-full one about 24.
 - Charge phones, power banks, laptops and any power station to 100%. Fill the car's tank, gas cans and propane cylinders.
 - Refill prescriptions. If you use a CPAP or other powered medical device, confirm its backup plan and real power draw with your doctor or the device maker.

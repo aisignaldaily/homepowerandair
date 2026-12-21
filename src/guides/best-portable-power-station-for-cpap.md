@@ -57,6 +57,8 @@ What helps, based on that owner feedback (a pattern, not our test):
 - Don't charge it overnight. Charging generates more heat than a light load.
 - Use the DC port. Leaving the AC inverter off can reduce heat and idle draw on many stations.
 
+For every maker's noise claim side by side, with the load and distance each one was measured at, see [the quietest power station for a bedroom](/guides/quietest-portable-power-station-for-bedroom/).
+
 ## What size power station do I need for a CPAP?
 
 For most people, **500-1,000Wh** is the sweet spot:

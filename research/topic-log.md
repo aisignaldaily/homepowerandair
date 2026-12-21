@@ -223,3 +223,25 @@ Live guides before this run: 19. Autocomplete was refused again (WebFetch permis
 ### Runner-ups
 - "best dual fuel generator for home backup" (home-backup, strong next pick), "best air purifier for wildfire smoke", "quietest power station for bedroom", "how many solar panels do I need" or "solar with battery vs without" (the Solar hub still has no guide), "mini split drain pan heater", "mini split vs oil heat cost".
 - Tool idea: heating fuel comparison (electric rate, COP, oil/propane/gas price) built from today's table.
+
+## 2026-12-21 (daily run, Monday: two new guides, site under 30 guides)
+Live guides before this run: 21. Autocomplete was refused again (WebFetch permission request withdrawn, shell blocked by the proxy allowlist for suggestqueries.google.com and api.bing.com). Topics came from the stored topic list and runner-ups; WebSearch showed live comparison pages for both phrasings. Re-check both in autocomplete when it works.
+
+### Published: "Generac vs Kohler Whole House Generator: Cost and Warranty" (home-backup)
+- Why: on the stored topic list in CLAUDE.md's Standby generators section (Google wording "generac vs kohler (whole house) generator"); brand-vs-brand is late-stage buying intent and the Dec-Mar generator priority; a natural lead-gen page once an installer network approves us. Chosen over "best dual fuel generator for home backup", which would duplicate half the picks in the inverter generator guide.
+- Top results read: Modernize (Aug 2026), Rehlko's own Kohler vs Generac page, Portlandia Electric (May 2026), EcoFlow blog (Oct 2026).
+- What they lack: no equal-footing price (Generac MSRP excludes the ATS, Kohler -200SELS includes it), no year-by-year warranty coverage, no Mobile Link dollar figures, no fuel use per kWh, no multi-year total. Modernize's sound table contradicts itself; Rehlko's page has no numbers.
+- Our information gain: 7-unit table with the switch priced in and gas per kWh; what-each-document-says warranty table (Kohler's 2023 spec sheet vs its TP-7156 warranty disagree on labor after year 2); 10-year cost with assumptions; price chart; couldn't-verify line.
+- Pain gaps: 6 (failure to start, dealer waits, warranty disputes). Mobile Link fee complaints found for Generac only (about 8 ConsumerAffairs reviews), so not added as a cross-brand pain gap.
+
+### Published: "Quietest Power Station for a Bedroom: 12 dB Claims Checked" (power-stations)
+- Why: stored topic "quietest power station for bedroom (fan noise)", pain gap 1, and BLUETTI/EcoFlow Awin links earn on most rows (new /go/ links added for Elite 30 V2, Elite 100 V2, DELTA 3 Max, DELTA 3 Classic, DELTA 3000 Gen4, RIVER 520 Gen4).
+- Top results read: misec.net "12 Best Quiet Power Stations for Bedrooms", OUKITEL blog, Anker quiet home backup blog.
+- What they lack: no dB with load and distance, no maker vs measured comparison, no charging noise, no idle draw, no prices.
+- Our information gain: table with "load and distance stated?" and independent-measurement columns; maker vs measured chart (Notebookcheck 45 dB vs Anker's 20 dB claim on the C1000 Gen 2); overnight run-time table including idle draw; couldn't-verify line.
+- Pain gaps: 1 (fan noise), 14 (idle draw).
+- Not the same page as the CPAP guide: that one sizes nights per charge for CPAP; this one compares noise claims for any bedroom load. CPAP guide now links here.
+
+### Runner-ups
+- "best dual fuel generator for home backup" (only with a new angle: propane derate and tank run time, or skip), "best air purifier for wildfire smoke", "how many solar panels do I need" / "solar with battery vs without" (Solar hub still has no guide), "standby generator maintenance cost" (pain gap 6, pairs with today's guide), "crawl space dehumidifier cost to run per month", "mini split drain pan heater".
+- Data follow-ups: BLUETTI AC180 now shows "expected to ship late January"; the sump and cold guides still say in stock (fix at their refresh). Generac 18kW NG fuel figure looks like a typo on Generac's page.

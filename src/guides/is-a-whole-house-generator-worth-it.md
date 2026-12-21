@@ -110,7 +110,7 @@ A standby generator needs a licensed electrician for the transfer switch and a l
 
 1. Get your gas utility to confirm your meter can supply the generator's full-load rate (327 cubic feet per hour for the Generac 22kW) on top of your furnace and water heater.
 2. Ask each installer for a written, itemized quote: unit, transfer switch, pad, gas line run, electrical, permit, and the first year's maintenance.
-3. Ask for a load calculation, not a guess from square footage. Many homes are fine at 14-18kW with load management. Our guide to [what size standby generator you need](/guides/what-size-standby-generator-do-i-need/) walks through the running-load and AC start-up checks so you can sanity-check the quote.
+3. Ask for a load calculation, not a guess from square footage. Many homes are fine at 14-18kW with load management. Our guide to [what size standby generator you need](/guides/what-size-standby-generator-do-i-need/) walks through the running-load and AC start-up checks so you can sanity-check the quote. If the quotes come back as Generac against Kohler, our [Generac vs Kohler comparison](/guides/generac-vs-kohler-whole-house-generator/) prices both with the transfer switch included.
 4. Compare at least three. If one is far lower, find out what it leaves out.
 
 If you decide against a standby unit, the next question is a battery or a small portable. We compared those by outage length in [portable power station vs generator](/guides/portable-power-station-vs-generator/).

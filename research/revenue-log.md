@@ -130,3 +130,4 @@ Awin 18 Dec: EcoFlow, AlorAir Crawlspace approved; BLUETTI US pending. Alorair t
 - Added /go/bluetti, /go/bluetti-ac180, -ac70, -elite-200-v2, -elite-400, -apex-300, -pioneer-na (Awin deep links to bluettipower.com) and swapped the plain product links in 9 guides to them.
 - Removed the stray "?aff=2" parameter from Elite 200 V2 links: it was a BLUETTI affiliate tag that is not ours.
 - Next: click-test each /go/ link after deploy, then add BLUETTI picks to products.json "Price check" lines where missing.
+- Click-test 2026-12-21 (live site): /go/bluetti-ac180 -> bluettipower.com/products/ac180 and /go/bluetti-pioneer-na -> .../sodium-ion-battery-pioneer-na, both carrying Awin tracking (utm_source=Awin, publisher 3190435). Awin pending list is now 19 (BLUETTI moved to joined, 9 joined).

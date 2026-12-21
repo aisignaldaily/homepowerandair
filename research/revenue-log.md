@@ -119,3 +119,8 @@ Awin 18 Dec: EcoFlow, AlorAir Crawlspace approved; BLUETTI US pending. Alorair t
 - Published the cold-weather power station guide: uses /go/ecoflow-delta-pro-ultra and /go/ecoflow-delta-3-plus. The Pioneer Na and AC180 picks start earning if BLUETTI US approves us on Awin (pending).
 - Linked the cold guide from the winter outage checklist and the gas furnace guide.
 - Gap to close: the Solar hub still has no guide. Give it one of the next slots.
+
+## 2026-12-21: BLUETTI US approved on Awin
+- Awin emailed 21 Dec 2026 (about 02:00 CT) that BLUETTI US approved us. Awin shows 9 joined now (was 8 on 18 Dec).
+- The email gives no rate, cookie or merchant ID. Awin was signed out on 20-21 Dec, so I could not read the merchant ID or terms from the directory.
+- Next: when Raheel signs in to Awin, read BLUETTI US's merchant ID, rate and cookie from the Joined tab, build an awin1.com deep link, add /go/bluetti (and per-product links) to static/_redirects, click-test, then link the Pioneer Na and AC180 picks. Do not wire /go/bluetti until the merchant ID is confirmed.

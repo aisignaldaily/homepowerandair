@@ -124,3 +124,9 @@ Awin 18 Dec: EcoFlow, AlorAir Crawlspace approved; BLUETTI US pending. Alorair t
 - Awin emailed 21 Dec 2026 (about 02:00 CT) that BLUETTI US approved us. Awin shows 9 joined now (was 8 on 18 Dec).
 - The email gives no rate, cookie or merchant ID. Awin was signed out on 20-21 Dec, so I could not read the merchant ID or terms from the directory.
 - Next: when Raheel signs in to Awin, read BLUETTI US's merchant ID, rate and cookie from the Joined tab, build an awin1.com deep link, add /go/bluetti (and per-product links) to static/_redirects, click-test, then link the Pioneer Na and AC180 picks. Do not wire /go/bluetti until the merchant ID is confirmed.
+
+## 2026-12-21: BLUETTI US wired
+- Awin merchant ID 59271 (read from the merchant profile). Terms: tiered 5% to 10% commission, 30-day cookie, 45-day auto validation, 66-day average payment time. Rules: no bidding on BLUETTI or its trademarks, no direct linking in paid ads, only coupon codes BLUETTI provides, FTC disclosure.
+- Added /go/bluetti, /go/bluetti-ac180, -ac70, -elite-200-v2, -elite-400, -apex-300, -pioneer-na (Awin deep links to bluettipower.com) and swapped the plain product links in 9 guides to them.
+- Removed the stray "?aff=2" parameter from Elite 200 V2 links: it was a BLUETTI affiliate tag that is not ours.
+- Next: click-test each /go/ link after deploy, then add BLUETTI picks to products.json "Price check" lines where missing.

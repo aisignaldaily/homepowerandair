@@ -36,11 +36,11 @@ All 11 models in our database have enough continuous output for a modern fridge.
 
 | Model | Battery | AC output / surge | Est. hours (example fridge) | Price checked Dec 11, 2026 |
 | --- | --- | --- | --- | --- |
-| [BLUETTI AC70](https://www.bluettipower.com/products/ac70) | 768Wh | 1,000W / 1,500W | 9.5 | $359 |
+| [BLUETTI AC70](/go/bluetti-ac70) | 768Wh | 1,000W / 1,500W | 9.5 | $359 |
 | [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | 1,024Wh | 1,500W / 3,000W | 12.7 | $559 |
 | [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station) | 1,024Wh | 1,800W / 3,600W | 12.7 | $719 |
 | [Anker SOLIX C1000](https://www.anker.com/products/a1761) | 1,056Wh | 1,800W / not stated | 13.1 | price not shown on page |
-| [BLUETTI AC180](https://www.bluettipower.com/products/ac180) | 1,152Wh | 1,800W / 2,700W | 14.3 | $499 |
+| [BLUETTI AC180](/go/bluetti-ac180) | 1,152Wh | 1,800W / 2,700W | 14.3 | $499 |
 | [Goal Zero Yeti 1500X](https://goalzero.com/products/goal-zero-yeti-1500x-portable-power-station) | 1,516Wh | 2,000W / 3,500W | 18.8 | $1,124.89 (sold out) |
 | [Jackery Explorer 2000 v2](https://www.jackery.com/products/explorer-2000-v2) | 2,042Wh | 2,200W / not stated | 25.3 | $1,307 (not available on page) |
 | [BLUETTI AC200L](https://www.bluettipower.com/products/ac200l) | 2,048Wh | 2,400W / not stated | 25.4 | $899 (marked discontinued) |

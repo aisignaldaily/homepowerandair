@@ -22,9 +22,9 @@ Nine of these 12 won't charge below freezing, and two of the 1kWh favorites stop
 | --- | --- | --- | --- | --- |
 | [EcoFlow DELTA Pro Ultra](/go/ecoflow-delta-pro-ultra), 6,144Wh | -4°F | -4°F | [Yes, below 32°F](https://images.thdstatic.com/catalog/pdfImages/2b/2ba5f240-55ea-428f-b062-20a6db08f3be.pdf) | $4,399, ships early January |
 | [Jackery HomePower 3600 Plus](https://www.jackery.com/products/jackery-homepower-3600-plus), 3,584Wh | [-4°F](https://r.jackery.net/productGuide/Jackery%20HomePower%203600%20Plus%20Portable%20Power%20Station%20User%20Manual.pdf) | -4°F in the manual, 32°F in a store FAQ | Not described | $1,899, sold out |
-| [BLUETTI Pioneer Na](https://www.bluettipower.com/products/sodium-ion-battery-pioneer-na), 900Wh sodium-ion | -13°F | 5°F | Not mentioned | $699 |
-| [BLUETTI AC180](https://www.bluettipower.com/products/ac180), 1,152Wh | -4°F | 32°F | Not mentioned | $499, in stock |
-| [BLUETTI Elite 200 V2](https://www.bluettipower.com/products/elite-200-v2-portable-power-station), 2,080Wh | [-4°F](https://s4.bluettipower.com/bluetti/purchasePageBiz/2024/11/Elite%C2%A0200%C2%A0V2%C2%A0User%20Manual%20US%20EN-1731482812892-8cac.pdf) | 32°F | Not mentioned | $949, ships January 20 |
+| [BLUETTI Pioneer Na](/go/bluetti-pioneer-na), 900Wh sodium-ion | -13°F | 5°F | Not mentioned | $699 |
+| [BLUETTI AC180](/go/bluetti-ac180), 1,152Wh | -4°F | 32°F | Not mentioned | $499, in stock |
+| [BLUETTI Elite 200 V2](/go/bluetti-elite-200-v2), 2,080Wh | [-4°F](https://s4.bluettipower.com/bluetti/purchasePageBiz/2024/11/Elite%C2%A0200%C2%A0V2%C2%A0User%20Manual%20US%20EN-1731482812892-8cac.pdf) | 32°F | Not mentioned | $949, ships January 20 |
 | [Anker SOLIX C1000 Gen 2](https://www.ankersolix.com/products/c1000-gen2), 1,024Wh | -4°F | 32°F | Not mentioned | [$530](https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/) |
 | [Anker SOLIX C2000 Gen 2](https://www.ankersolix.com/blogs/outdoor/best-cold-weather-portable-power-station), 2,048Wh | -4°F | 32°F | Not mentioned | $1,000 (Electrek) |
 | [Anker SOLIX S2000](https://www.ankersolix.com/blogs/outdoor/best-cold-weather-portable-power-station), 2,010Wh | -4°F | 32°F | Not mentioned | $700 (Electrek) |

@@ -24,12 +24,12 @@ We used a 100W average load: about 68W for a 600 kWh-a-year fridge, and the rest
 
 | Model | Price | Runs the 100W basics for | Output / surge | Fuel for 24 hours | Noise (maker) | Can you get it? |
 | --- | --- | --- | --- | --- | --- | --- |
-| [BLUETTI AC180](https://www.bluettipower.com/products/ac180) | $499 | 9 hours | 1,800 / 2,700W | None | 45 dB charging, silent mode | In stock |
+| [BLUETTI AC180](/go/bluetti-ac180) | $499 | 9 hours | 1,800 / 2,700W | None | 45 dB charging, silent mode | In stock |
 | [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | $559 | 8 hours | 1,500 / 3,000W | None | 30 dB | By December 29 |
 | [EcoFlow DELTA 3](https://us.ecoflow.com/products/delta-3-portable-power-station) | $629 | 8 hours | 1,800 / 3,600W | None | Under 30 dB at 600W | Pre-order |
 | [Anker SOLIX S2000](https://www.ankersolix.com/products/s2000-portable-power-station) | $699.99 | 16 hours | 1,500 / 3,000W | None | 30 dB | 7 to 13 weeks |
 | [EcoFlow DELTA 3 Max](https://us.ecoflow.com/products/delta-3-max-series-portable-power-station) | $949 | 16 hours | 2,400 / 4,800W | None | 25 dB at 600W | Sold out |
-| [BLUETTI Elite 400](https://www.bluettipower.com/products/elite-400-portable-power-station) | $1,499 | 29 hours | 2,600W / no motor figure | None | Not published | Out of stock |
+| [BLUETTI Elite 400](/go/bluetti-elite-400) | $1,499 | 29 hours | 2,600W / no motor figure | None | Not published | Out of stock |
 | [EcoFlow DELTA Pro 3](/go/ecoflow-delta-pro-3) | $2,799 | 31 hours | 4,000 / 8,000W, 240V | None | 30 dB at its quietest | Sold out |
 | [PowerSmart 2500W inverter](https://www.walmart.com/ip/924589416) | $299.89 | 7.5 hours a tank | 1,900 / 2,500W | 3.4 gal, $11.51 | 59 or 69 dB at 23 ft (page conflicts) | By December 27 |
 | [PowerSmart 4800W inverter](https://www.walmart.com/ip/5231884002) | $629.99 | 10 hours a tank at half load | 3,800 / 4,800W | 8.2 gal, $27.93 at half load | 67 dB at 23 ft | By December 28 |
@@ -103,7 +103,7 @@ A battery has its own version of the problem. It loses charge on a shelf, and ma
 
 ## What can't a power station do?
 
-Heat a house, run central air, or handle a well pump, unless you move up to a 240V model. Those loads need 240V or a lot of starting power, and the cheapest 240V station we track is BLUETTI's [Apex 300](https://www.bluettipower.com/products/apex-300-500w), $1,699 when we read it on December 13.
+Heat a house, run central air, or handle a well pump, unless you move up to a 240V model. Those loads need 240V or a lot of starting power, and the cheapest 240V station we track is BLUETTI's [Apex 300](/go/bluetti-apex-300), $1,699 when we read it on December 13.
 
 Generators do it for less, and for longer. A 240V inverter model starts around $1,399 in our [inverter generator comparison](/guides/best-inverter-generator-for-home-backup/). If you plan to wire one into the panel, read [interlock vs transfer switch](/guides/generator-interlock-vs-transfer-switch/) before you buy, because your generator's neutral decides which one works. A gas furnace sits in between, and we worked that out [by gas bill](/guides/best-power-station-for-gas-furnace/).
 
@@ -150,7 +150,7 @@ Still sizing the battery side? The [outage run-time calculator](/outage-runtime-
 ## Sources
 
 - Maker and retailer pages, read December 15 to 19, 2026: linked in the table.
-- Charging rates: [BLUETTI AC180](https://www.bluettipower.com/products/ac180), [EcoFlow DELTA 3 Max](https://us.ecoflow.com/products/delta-3-max-series-portable-power-station).
+- Charging rates: [BLUETTI AC180](/go/bluetti-ac180), [EcoFlow DELTA 3 Max](https://us.ecoflow.com/products/delta-3-max-series-portable-power-station).
 - AC180 discharge test: [StorageReview](https://www.storagereview.com/review/bluetti-ac180-portable-power-station-review). DELTA 3 and Explorer 1000 v2: [OutdoorGearLab](https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-delta-3).
 - EIA: [2024 outage hours](https://www.eia.gov/todayinenergy/detail.php?id=66744), [electricity price](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a), and the December 14 gasoline price [as reported by IndexBox](https://www.indexbox.io/blog/us-gasoline-prices-fall-to-3393-per-gallon/).
 - CPSC, [winter storm generator warning](https://cpsc.gov/Newsroom/News-Releases/2026/Winter-Storm-May-Knock-Out-Power-CPSC-Warns-of-Deadly-Carbon-Monoxide-and-Fire-Risks), 2026.

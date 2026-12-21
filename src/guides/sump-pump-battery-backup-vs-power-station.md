@@ -59,7 +59,7 @@ Prices checked December 12, 2026, on the linked pages. Batteries for the 12V pum
 | [Wayne ESP25](https://powerequipmentdirect.com/wayne-esp25-sump-pump/p1171.html) | 12V backup pump | $399 | 1,500 GPH at 10 ft (retailer) | Not stated | Yes | Yes |
 | [Basement Watchdog Big Dog (BWD12-120C)](https://www.abt.com/Basement-Watchdog-Big-Dog-Battery-Operated-Backup-Sump-Pump-BWD12120C/p/58626.html) | 12V backup pump | $497 | 2,200 GPH at 10 ft | ~7.5 h continuous with the 7.5-hour battery | Yes | Yes |
 | [Zoeller Aquanot Fit 508](https://www.abt.com/Zoeller-Aquanot-Fit-508-Professional-Series-Battery-Backup-Pump-System-5080014/p/143196.html) | 12V backup pump, built-in Wi-Fi | $719 | 35 GPM (2,100 GPH) at 10 ft | Up to 6 h continuous | Yes | Yes |
-| [BLUETTI AC180](https://bluettipower.com/products/ac180) | Power station, 1,152Wh | $499 ($549 list) | 1,800W / 2,700W surge | ~7.3 h heavy rain (our math) | No | Only if wired as pass-through; UPS time not stated |
+| [BLUETTI AC180](/go/bluetti-ac180) | Power station, 1,152Wh | $499 ($549 list) | 1,800W / 2,700W surge | ~7.3 h heavy rain (our math) | No | Only if wired as pass-through; UPS time not stated |
 | [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | Power station, 1,024Wh | $559 | 1,500W / 3,000W surge | ~6.5 h heavy rain (our math) | No | Yes, UPS under 20 ms |
 | [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station) | Power station, 1,024Wh | $719 ($799 list), sold out, pre-order | 1,800W / 3,600W surge | ~6.5 h heavy rain (our math) | No | Yes, UPS under 10 ms |
 
@@ -115,7 +115,7 @@ Plug a sump pump straight into the power station or a heavy-duty cord rated for 
 - Basement Watchdog listings at Abt: [Emergency BWE](https://www.abt.com/Basement-Watchdog-Emergency-Battery-Operated-Backup-Sump-Pump-BWE/p/58621.html), [Big Dog BWD12-120C](https://www.abt.com/Basement-Watchdog-Big-Dog-Battery-Operated-Backup-Sump-Pump-BWD12120C/p/58626.html); [Power Equipment Direct Big Dog page](https://www.powerequipmentdirect.com/Basement-Watchdog-BWD12120C/p1853.html).
 - Wayne ESP25: [Power Equipment Direct listing](https://powerequipmentdirect.com/wayne-esp25-sump-pump/p1171.html) and [2014 spec sheet](https://www.powerequipmentdirect.com/manuals/2014_ESP25_Spec.pdf).
 - Zoeller Aquanot Fit 508 at [Abt](https://www.abt.com/Zoeller-Aquanot-Fit-508-Professional-Series-Battery-Backup-Pump-System-5080014/p/143196.html).
-- Maker pages: [BLUETTI AC180](https://bluettipower.com/products/ac180), [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2), [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station).
+- Maker pages: [BLUETTI AC180](/go/bluetti-ac180), [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2), [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station).
 - HomeServe, [How long does a sump pump battery backup last?](https://www.homeserve.com/blog/home-improvement/how-long-will-battery-backup-sump-pump-last)
 - Do it Best, [Basement Watchdog 7.5-hour battery](https://www.doitbest.com/product/435620/the-basement-watchdog-7-1-2-hr-big-standby-sump-pump-battery-435620/).
 - Bluetti, [Battery backup power for a sump pump](https://www.bluettipower.com/blogs/power-solution/battery-backup-power-for-sump-pump); EcoFlow, [switchover speed explainer](https://www.ecoflow.com/us/blog/optical-switch-speed-latency-sensitive-electronics).

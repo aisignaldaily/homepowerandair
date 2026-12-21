@@ -38,13 +38,13 @@ The S2000 wins on cost per hour, and the BLUETTI AC180 wins if it has to arrive 
 | --- | --- | --- | --- | --- | --- | --- |
 | [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | 1,024Wh | 1,500 / 3,000W | 9 | 5 | $559 | Ships by Dec 29 |
 | [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station) | 1,024Wh | 1,800 / 3,600W | 9 | 5 | $719 | Base unit sold out |
-| [BLUETTI AC180](https://www.bluettipower.com/products/ac180) | 1,152Wh | 1,800 / 2,700W | 10 | 6 | $499 | Ships late December |
+| [BLUETTI AC180](/go/bluetti-ac180) | 1,152Wh | 1,800 / 2,700W | 10 | 6 | $499 | Ships late December |
 | [Anker SOLIX S2000](https://www.ankersolix.com/products/s2000-portable-power-station) | 2,010Wh | 1,500 / 3,000W | 18 | 10 | $699.99 | Ships in 7-13 weeks |
 | [Anker SOLIX C2000 Gen 2](https://www.ankersolix.com/products/c2000-gen2) | 2,048Wh | 2,400 / 4,000W | 19 | 10 | Not shown on page | Ships in 8-15 weeks |
 | [BLUETTI Elite 200 V2](https://www.bluettipower.com/collections/elite-200-v2) | 2,080Wh | 2,600W / motor surge not stated | 19 | 10 | $949 | Date not shown; was Jan 20 on Dec 13 |
 | [EcoFlow DELTA 3000 Gen4](https://us.ecoflow.com/products/delta-3000-gen4) | 3,072Wh | 3,600 / 7,200W | 28 | 15 | $1,499 | Ships in February |
 | [Jackery HomePower 3600 Pro Max](https://www.jackery.com/products/homepower-3600-pro-max) | 3,584Wh | 2,000W at 120V / 33A start | 32 | 17 | $2,099 | Sold out |
-| [BLUETTI Elite 400](https://www.bluettipower.com/products/elite-400-portable-power-station) | 3,840Wh | 2,600W / motor surge not stated | 35 | 19 | $1,499 | Out of stock |
+| [BLUETTI Elite 400](/go/bluetti-elite-400) | 3,840Wh | 2,600W / motor surge not stated | 35 | 19 | $1,499 | Out of stock |
 | [EcoFlow DELTA Pro 3](https://us.ecoflow.com/products/delta-pro-3-portable-power-station) | 4,096Wh | 4,000 / 8,000W | 37 | 20 | $2,799 | Sold out |
 
 <figure><img src="/img/best-power-station-for-gas-furnace-hours.png" alt="Bar chart of hours a 2,010Wh power station runs a gas furnace by daily gas use: at 2 therms a day 33 hours for a newer blower and 19 for an older one, at 4 therms 18 and 10 hours, at 7 therms 11 and 6 hours" width="1200" height="640" loading="lazy"><figcaption>Our math: Wisconsin field-study kWh per therm, plus furnace standby, on an Anker SOLIX S2000 at 85% usable battery. Estimates, not tests.</figcaption></figure>

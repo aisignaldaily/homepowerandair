@@ -135,3 +135,5 @@ Awin 18 Dec: EcoFlow, AlorAir Crawlspace approved; BLUETTI US pending. Alorair t
 ## 2026-12-21
 - Added Awin deep links /go/bluetti-elite-30-v2, /go/bluetti-elite-100-v2, /go/ecoflow-delta-3-max, /go/ecoflow-delta-3-classic, /go/ecoflow-delta-3000-gen4, /go/ecoflow-river-520-gen4 (same tracking format as existing EcoFlow and BLUETTI links). Why: the new bedroom power station guide recommends these models, so most table rows now earn. Click-test them at the next weekly review.
 - Generac vs Kohler guide ends with "how to get 3 quotes" steps: the page to put an installer-quote box on first once a lead network (Kohler impact.com, Modernize, EnergySage) approves us.
+## 2026-12-22: BLUETTI link click-tests
+All seven /go/bluetti* links click-tested on the live site (home, ac180, ac70, elite-200-v2, elite-400, apex-300, pioneer-na): each lands on the right bluettipower.com page with Awin tracking (utm_source=Awin, sv_campaign_id=3190435, awc).

@@ -87,7 +87,7 @@ gtag('js',new Date());gtag('config','G-TJW17R570G');
 <script>
 (function(){
 var DB={
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "notes": "Figures from each maker's own product page on the date checked. null = the page did not state it. Prices change often; show them 'as of' the date checked.",
   "products": [
     {
@@ -817,15 +817,20 @@ var DB={
       "model": "Powerwall 3",
       "category": "home-battery",
       "price": null,
-      "installed_typical": 13473,
-      "price_note": "EnergySage typical installed price before incentives (page updated May 15, 2026); Tesla sells through installers",
+      "installed_typical": 15000,
+      "price_note": "Solar.com median installed with new solar, Nov 19 2026; EnergySage $13,473 (May 15 2026)",
       "usable_kwh": 13.5,
       "continuous_kw": 11.5,
       "url": "https://www.tesla.com/powerwall",
       "sources": [
-        "https://www.energysage.com/solar/solar-energy-storage/tesla-powerwall-home-battery/"
+        "https://digitalassets.tesla.com/tesla-contents/image/upload/powerwall-3-datasheet-na-en.pdf",
+        "https://www.solar.com/learn/can-i-use-solar-panels-without-a-battery/",
+        "https://www.energysage.com/energy-storage/best-home-batteries/franklinwh-apower-review/"
       ],
-      "checked": "2026-12-12"
+      "checked": "2026-12-22",
+      "usable_note": "datasheet lists 13.5 kWh nominal",
+      "lra": 185,
+      "warranty": "10 yr"
     },
     {
       "id": "basement-watchdog-bwe",
@@ -1042,8 +1047,8 @@ var DB={
       "brand": "AlorAir",
       "model": "Sentinel HDi90",
       "category": "dehumidifier",
-      "price": 1032.39,
-      "regular_price": 1147.11,
+      "price": 1167.4,
+      "regular_price": 1279.11,
       "pints_day": 90,
       "pints_rating": "80°F/60% (AHAM)",
       "coverage_sqft": 2600,
@@ -1058,8 +1063,8 @@ var DB={
         "https://www.sylvane.com/collections/energy-star-dehumidifiers/products/alorair-sentinel-90-pint-crawl-space-basement-water-damage-dehumidifier-2600-square-feet",
         "https://www.alorair.com/product-details/alorair-sentinel-hdi90-build-in-pump"
       ],
-      "checked": "2026-12-18",
-      "price_note": "alorair.com Dec 18; Sylvane $1,147 on Dec 13"
+      "checked": "2026-12-22",
+      "price_note": "alorair.com Wi-Fi model Dec 22; Sylvane $1,147 (page copy Dec 2)"
     },
     {
       "id": "aprilaire-e070",
@@ -1081,7 +1086,8 @@ var DB={
       "sources": [
         "https://www.sylvane.com/collections/large-room-dehumidifiers/products/aprilaire-e070-70-pint-dehumidifier"
       ],
-      "checked": "2026-12-13"
+      "checked": "2026-12-22",
+      "status": "backordered (Sylvane)"
     },
     {
       "id": "aprilaire-e080",
@@ -1096,14 +1102,16 @@ var DB={
       "pump": "no",
       "min_temp_f": 40,
       "noise": "45 dBA",
-      "watts": null,
+      "watts": 576,
       "l_per_kwh": 2.8,
       "warranty": "5 years",
       "url": "https://www.sylvane.com/products/aprilaire-e080-80-pint-crawlspace-dehumidifier-wall-mount-control",
       "sources": [
         "https://www.sylvane.com/products/aprilaire-e080-80-pint-crawlspace-dehumidifier-wall-mount-control"
       ],
-      "checked": "2026-12-13"
+      "checked": "2026-12-22",
+      "watts_note": "4.8 A x 120 V from spec sheet",
+      "price_note": "Sylvane page copy Dec 3, 2026"
     },
     {
       "id": "santa-fe-compact70",
@@ -1125,14 +1133,15 @@ var DB={
       "sources": [
         "https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/santa-fe-compact70-dehumidifier"
       ],
-      "checked": "2026-12-13"
+      "checked": "2026-12-22",
+      "status": "backordered (Sylvane)"
     },
     {
       "id": "dri-eaz-phd-200",
       "brand": "Dri-Eaz",
       "model": "PHD 200",
       "category": "dehumidifier",
-      "price": 1619.95,
+      "price": 1623.99,
       "regular_price": 1709,
       "pints_day": 74,
       "pints_rating": "80°F/60% (AHAM)",
@@ -1147,7 +1156,8 @@ var DB={
       "sources": [
         "https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/dri-eaz-phd-200-dehumidifier"
       ],
-      "checked": "2026-12-13"
+      "checked": "2026-12-22",
+      "status": "backordered (Sylvane)"
     },
     {
       "id": "alorair-sentinel-hdi65s",
@@ -1169,7 +1179,7 @@ var DB={
       "sources": [
         "https://alorair.com/product/alorair-sentinel-hdi65s"
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-22"
     },
     {
       "id": "alorair-sentinel-hd55s",
@@ -1213,7 +1223,7 @@ var DB={
       "sources": [
         "https://www.sylvane.com/collections/energy-star-dehumidifiers/products/frigidaire-high-humidity-50-pint-energy-star-dehumidifier"
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-22",
       "price_note": "Home Depot $279 (W1, copy of Dec 1)",
       "pump_lift": "5 m (16.4 ft) per Home Depot Q&A for the earlier FFAP5033W1"
     },
@@ -3228,9 +3238,129 @@ var DB={
         "https://elliottelectric.com/P/Item/GNR/RXSW200A3"
       ],
       "checked": "2026-12-21"
+    },
+    {
+      "brand": "Enphase",
+      "model": "IQ Battery 5P",
+      "category": "home-battery",
+      "price": null,
+      "installed_typical": 10300,
+      "installed_no_backup": 6000,
+      "price_note": "Solar.com median installed with new solar, Nov 19 2026",
+      "usable_kwh": 5.0,
+      "continuous_kw": 3.84,
+      "peak": "7.68 kVA 3 s",
+      "lra": null,
+      "warranty": "15 yr or 6,000 cycles (60% capacity)",
+      "rte": 0.9,
+      "url": "https://us.sunpower.com/home-solar/solar-battery-storage-enphase-iq-battery-5p",
+      "sources": [
+        "https://solartown.com/content/IQ%20Battery-5P-DSH-00010-2.0-EN-US_DC_20240821%20-DS.pdf",
+        "https://www.solar.com/learn/can-i-use-solar-panels-without-a-battery/"
+      ],
+      "checked": "2026-12-22",
+      "id": "enphase-iq-battery-5p"
+    },
+    {
+      "brand": "Enphase",
+      "model": "IQ Battery 10C",
+      "category": "home-battery",
+      "price": null,
+      "installed_typical": 14000,
+      "price_note": "Solar.com median installed with new solar, Nov 19 2026",
+      "usable_kwh": 10.0,
+      "continuous_kw": 7.08,
+      "lra": 90,
+      "warranty": "15 yr or 6,000 cycles (60% capacity)",
+      "rte": 0.9,
+      "url": "https://sunpower.com/home-solar/solar-battery-storage-enphase-iq-battery-10c",
+      "sources": [
+        "https://solartown.com/content/IQBATTERY-10C-1P-NA-Datasheet%202025-07-31%20-DS.pdf",
+        "https://www.solar.com/learn/can-i-use-solar-panels-without-a-battery/"
+      ],
+      "checked": "2026-12-22",
+      "id": "enphase-iq-battery-10c"
+    },
+    {
+      "brand": "FranklinWH",
+      "model": "aPower 2",
+      "category": "home-battery",
+      "price": null,
+      "installed_typical": 17000,
+      "price_note": "Solar.com median Nov 19 2026; EnergySage $17,655 (May 15 2026)",
+      "usable_kwh": 15,
+      "continuous_kw": 10,
+      "lra": 185,
+      "warranty": "15 yr or 60 MWh",
+      "rte": 0.9,
+      "url": "https://www.franklinwh.com/products/apower2-home-battery-backup/",
+      "sources": [
+        "https://www.franklinwh.com/document/apower-2-datasheet",
+        "https://www.solar.com/learn/can-i-use-solar-panels-without-a-battery/"
+      ],
+      "checked": "2026-12-22",
+      "id": "franklinwh-apower-2"
+    },
+    {
+      "brand": "Generac",
+      "model": "PWRcell 2 (M3-M6)",
+      "category": "home-battery",
+      "price": null,
+      "installed_typical": null,
+      "price_note": "quote only",
+      "usable_kwh": "9-18",
+      "continuous_kw": "5.2-10.5",
+      "lra": "65-130",
+      "warranty": "10 yr or 7.56 MWh",
+      "rte": 0.88,
+      "url": "https://www.generac.com/solar-battery-storage/pwrcell-product-overview",
+      "sources": [
+        "https://www.generac.com/globalassets/residential/dealers--installers/generac-installer-programs/solar--battery-installer-support/pwrcell2_specsheet.pdf"
+      ],
+      "checked": "2026-12-22",
+      "id": "generac-pwrcell-2"
+    },
+    {
+      "brand": "EcoFlow",
+      "model": "OCEAN Pro",
+      "category": "home-battery",
+      "price": null,
+      "installed_typical": null,
+      "price_note": "quote only",
+      "usable_kwh": "10-80 (usable not stated)",
+      "continuous_kw": 24,
+      "lra": 205,
+      "warranty": "15 yr",
+      "url": "https://energy.ecoflow.com/us/products/ocean-pro-home-solar-battery",
+      "sources": [
+        "https://energy.ecoflow.com/us/products/ocean-pro-home-solar-battery",
+        "https://www.energysage.com/news/ecoflow-releases-new-ocean-pro-home-battery/"
+      ],
+      "checked": "2026-12-22",
+      "id": "ecoflow-ocean-pro"
+    },
+    {
+      "brand": "Anker SOLIX",
+      "model": "X1",
+      "category": "home-battery",
+      "price": null,
+      "installed_typical": null,
+      "price_note": "quote only",
+      "usable_kwh": "5 kWh modules, 5-180",
+      "continuous_kw": "6 on grid, 6.6 backup",
+      "peak": "12 kW 10 s",
+      "lra": null,
+      "warranty": "10 yr",
+      "url": "https://www.ankersolix.com/x1-energy-storage-system-hes",
+      "sources": [
+        "https://www.ankersolix.com/x1-energy-storage-system-hes"
+      ],
+      "checked": "2026-12-22",
+      "id": "anker-solix-x1"
     }
   ]
-};
+}
+;
 var D=[["Refrigerator (Energy Star)",190,1010,8,1],["Freezer (Energy Star)",190,1010,8,0],["LED light bulb",10,0,6,4],["Wi-Fi router and modem",20,0,24,1],["Phone charging",10,0,3,2],["Laptop",75,0,4,0],["LED TV",120,0,4,0],["CPAP without humidifier (check your device)",40,0,8,0],["Microwave (1,000 W)",1000,0,0.25,0],["Coffee maker",1000,0,0.2,0],["Sump pump 1/2 HP",1050,1100,2,0],["Well pump 1/2 HP",1000,2100,2,0],["Window AC 10,000 BTU",1500,700,6,0],["Space heater",1800,0,4,0],["Furnace fan blower 1/2 HP",800,2350,8,0]];
 var $=function(i){return document.getElementById(i)};
 var rows=$("ps-rows");

@@ -121,7 +121,7 @@ If you decide against a standby unit, the next question is a battery or a small 
 
 **How much does it cost to run a whole house generator for a day?** About $81 on natural gas or $171 on propane for 24 hours at half load, using Generac's 22kW fuel figures and today's EIA prices. Full load roughly costs half again as much.
 
-**Generator or Powerwall: which is better?** A generator runs as long as fuel lasts and handles big motor loads. A Powerwall is silent, needs no fuel or upkeep, and costs about the same up front, but it covers roughly half a day of essentials per unit without solar.
+**Generator or Powerwall: which is better?** A generator runs as long as fuel lasts and handles big motor loads. A Powerwall is silent, needs no fuel or upkeep, and costs about the same up front, but it covers roughly half a day of essentials per unit without solar. With rooftop panels it recharges each sunny day; [solar with battery vs without](/guides/solar-with-battery-vs-without/) runs the numbers.
 
 **What size whole house generator do I need?** Most 2,000-2,500 sq ft homes end up in the 16-22kW range, but square footage is a rough proxy. The real answer comes from adding your AC, well pump and other motor loads, which an installer's load calculation does.
 

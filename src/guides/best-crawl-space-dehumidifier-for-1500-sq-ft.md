@@ -48,7 +48,7 @@ Skip the Santa Fe Compact70 for a cold crawl space. It stops at 49°F, the highe
 
 ## What does a crawl space dehumidifier cost to run per month?
 
-About $18 to $26 a month to pull 20 pints a day, and $62 to $97 a month if it runs nonstop at full power, at the US average of [18.17 cents per kWh](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) (EIA, September 2026).
+About $18 to $26 a month to pull 20 pints a day, and $62 to $97 a month if it runs nonstop at full power, at the US average of [18.17 cents per kWh](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) (EIA, September 2026). For costs by state and what owners report paying, see [crawl space dehumidifier cost to run per month](/guides/crawl-space-dehumidifier-cost-to-run-per-month/).
 
 We worked it out from each maker's efficiency rating in liters per kWh. Twenty pints is 9.46 liters, so the AlorAir HDi90 at 2.69 L/kWh uses 9.46 ÷ 2.69 = 3.5kWh a day, or about **$19 a month**. The 20-pint figure is our assumption for a humid summer month in a sealed crawl space; a wet, unsealed one can need far more.
 

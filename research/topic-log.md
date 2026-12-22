@@ -245,3 +245,25 @@ Live guides before this run: 21. Autocomplete was refused again (WebFetch permis
 ### Runner-ups
 - "best dual fuel generator for home backup" (only with a new angle: propane derate and tank run time, or skip), "best air purifier for wildfire smoke", "how many solar panels do I need" / "solar with battery vs without" (Solar hub still has no guide), "standby generator maintenance cost" (pain gap 6, pairs with today's guide), "crawl space dehumidifier cost to run per month", "mini split drain pan heater".
 - Data follow-ups: BLUETTI AC180 now shows "expected to ship late January"; the sump and cold guides still say in stock (fix at their refresh). Generac 18kW NG fuel figure looks like a typo on Generac's page.
+
+## 2026-12-22 (daily run, Tuesday: two new guides; site under 30 guides so no refresh slot yet)
+Live guides before this run: 23. Autocomplete was refused again (WebFetch permission for suggestqueries.google.com and api.bing.com withdrawn, unattended run). Both topics are stored both-engine wordings (CLAUDE.md Solar starter list; Dec 21 runner-ups); WebSearch shows live result pages for both. Re-check in autocomplete when it works.
+
+### Published: "Solar With Battery vs Without: Is the Battery Worth It?" (solar-generators, first guide in the Solar hub = pillar for now)
+- Why: Solar hub had no guide; "solar with battery vs without" is on the CLAUDE.md starter list; ties to outage season; lead-gen page once an installer network approves us.
+- Top results read: Solar.com (updated Nov 19, 2026, strongest: median battery prices), EnergySage standalone vs solar-plus-storage (2023), energy.gov (would not load).
+- What they lack: no payback math for the battery increment under net metering vs net billing, no motor-start (LRA) comparison, no hours of essentials, no "no-backup battery gives no outage power" warning beyond one line.
+- Our information gain: 8-option table with LRA column (pain gap 2, surge) and hours of essentials; value-per-kWh-shifted table for 1:1 net metering vs 5¢/10¢ net billing; payback vs warranty chart; installer questions; couldn't-verify line.
+- PVWatts and EIA could not be reached from the shell; EIA Table 5.6.A was read via WebFetch (Oct 2026). Battery shift of 10 kWh/day is stated as an assumption with a PVWatts link for readers.
+
+### Published: "Crawl Space Dehumidifier Cost to Run per Month (By State)" (dehumidifiers)
+- Why: stored topic and Dec 21 runner-up; crawl space dehumidifier ~950 Bing impressions (demand test for the Feb 15 basement-site review).
+- Top results read: AlorAir blog (Aug 2026, unsourced $100-400/yr), inspectandtest.net ($0.15/kWh, illustrative only), HomeGuide ($10-30/mo, no assumptions), Energy Vanguard (estimate, 2010/2023).
+- What they lack: real model efficiency, state electricity prices, cost per gallon removed, any metered owner data.
+- Our information gain: 7-model table with cost per gallon and three moisture loads; by-state chart (EIA Oct 2026); owner/audit-reported cost table (GBA metered 2.6-3.4 kWh/day, BITOG $2 vs $70/mo, Tideland audit incl. 228 W pump); couldn't-verify line.
+- Pain gaps: 8 (warranty, via pillar link) and a candidate pattern: units running nonstop in vented/wet crawl spaces (BITOG, Energy Vanguard, Tideland). Not added to pain-gaps.md: no two brands named by owners.
+- Not the same page as the 1500 sq ft pillar: that one picks a unit and has one cost section; this one answers the monthly cost query by state and moisture load. Pillar now links here.
+
+### Runner-ups
+- "standby generator maintenance cost" (pain gap 6), "how many solar panels do I need" (second Solar guide; link to today's pillar), "best air purifier for wildfire smoke", "mini split drain pan heater", "best dual fuel generator for home backup" (only with a propane derate angle).
+- Data follow-ups: Sylvane shows Aprilaire E070, Santa Fe Compact70 and Dri-Eaz PHD 200 backordered today; Santa Fe Advance90 discontinued at DoMyOwn.

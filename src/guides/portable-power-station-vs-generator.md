@@ -10,11 +10,13 @@ minutes: 9
 
 Outages under about 16 hours: buy a portable power station. Longer than a day: buy a generator, if you have somewhere outdoors to run it. **Sixteen hours** is how long a $700 2,000Wh station carries a fridge, Wi-Fi and lights before it's empty.
 
-If you get multi-day outages, the best value is a small one of each. An inverter generator from about $300 and a $499 battery cost less together than one $949 power station, and they'll run those same basics for a week on about 5 gallons of gas.
+If you get multi-day outages, the best value is a small one of each. An inverter generator from about $300 and a $549 battery cost less together than one $949 power station, and they'll run those same basics for a week on about 5 gallons of gas.
 
 Live in an apartment? Then it's the battery. A generator can't run indoors, in a garage or on a balcony, ever.
 
 Researched from specs, prices and owner feedback. We haven't tested these ourselves.
+
+*What changed, Dec 23:* [BLUETTI's AC180](/go/bluetti-ac180) went from $499 to $549 and now ships in late January, while Jackery's Explorer 1000 v2 page says "in stock". We moved the quick pick to the Jackery and redid every sum that uses the AC180's price. Generator prices are from December 19.
 
 ## How long will each one run a fridge, Wi-Fi and lights?
 
@@ -24,11 +26,11 @@ We used a 100W average load: about 68W for a 600 kWh-a-year fridge, and the rest
 
 | Model | Price | Runs the 100W basics for | Output / surge | Fuel for 24 hours | Noise (maker) | Can you get it? |
 | --- | --- | --- | --- | --- | --- | --- |
-| [BLUETTI AC180](/go/bluetti-ac180) | $499 | 9 hours | 1,800 / 2,700W | None | 45 dB charging, silent mode | In stock |
-| [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | $559 | 8 hours | 1,500 / 3,000W | None | 30 dB | By December 29 |
+| [BLUETTI AC180](/go/bluetti-ac180) | $549 | 9 hours | 1,800 / 2,700W | None | 45 dB charging, silent mode | Late January |
+| [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | $559 | 8 hours | 1,500 / 3,000W | None | 30 dB | In stock (Dec 23) |
 | [EcoFlow DELTA 3](https://us.ecoflow.com/products/delta-3-portable-power-station) | $629 | 8 hours | 1,800 / 3,600W | None | Under 30 dB at 600W | Pre-order |
 | [Anker SOLIX S2000](https://www.ankersolix.com/products/s2000-portable-power-station) | $699.99 | 16 hours | 1,500 / 3,000W | None | 30 dB | 7 to 13 weeks |
-| [EcoFlow DELTA 3 Max](https://us.ecoflow.com/products/delta-3-max-series-portable-power-station) | $949 | 16 hours | 2,400 / 4,800W | None | 25 dB at 600W | Sold out |
+| [EcoFlow DELTA 3 Max](/go/ecoflow-delta-3-max) | $949 | 16 hours | 2,400 / 4,800W | None | 25 dB at 600W | Sold out |
 | [BLUETTI Elite 400](/go/bluetti-elite-400) | $1,499 | 29 hours | 2,600W / no motor figure | None | Not published | Out of stock |
 | [EcoFlow DELTA Pro 3](/go/ecoflow-delta-pro-3) | $2,799 | 31 hours | 4,000 / 8,000W, 240V | None | 30 dB at its quietest | Sold out |
 | [PowerSmart 2500W inverter](https://www.walmart.com/ip/924589416) | $299.89 | 7.5 hours a tank | 1,900 / 2,500W | 3.4 gal, $11.51 | 59 or 69 dB at 23 ft (page conflicts) | By December 27 |
@@ -47,7 +49,7 @@ Around hour 16, if all you're running is the basics. Past that, every extra batt
 
 | Outage length | Battery only | Generator only | Our pick |
 | --- | --- | --- | --- |
-| 4 hours | $499 (AC180) | $300 plus $2 of gas | Battery, or just keep the fridge shut |
+| 4 hours | $549 (AC180) | $300 plus $2 of gas | Battery, or just keep the fridge shut |
 | 12 hours | $699.99 (S2000) | $300 plus $6 | Battery |
 | 24 hours | $1,499 (Elite 400, out of stock) | $300 plus $12 | Generator |
 | 3 days | Needs solar or a way to recharge | $300 plus $35 and 10 gallons | Both |
@@ -73,7 +75,7 @@ It isn't only theory. The Solar Lab's writers describe getting through a three-d
 
 Two things to get right. Set the battery's charging speed below the generator's running watts: a DELTA 3 Max pulls 1,800W, which is everything an EU2200i has. And use an inverter generator, since its cleaner power is what chargers and electronics want.
 
-Don't buy the battery just to save fuel, though. It saves about $9 a day, so a $499 station needs 55 outage days to pay for itself. Buy it for the quiet and for the short outages when you never touch the generator.
+Don't buy the battery just to save fuel, though. It saves about $9 a day, so a $549 station needs 61 outage days to pay for itself. Buy it for the quiet and for the short outages when you never touch the generator.
 
 ## Which costs less over ten years?
 
@@ -81,10 +83,10 @@ For short outages they're close, and the battery is less work. For long ones the
 
 | Ten-year cost | 11 outage hours a year | 72 outage hours a year |
 | --- | --- | --- |
-| BLUETTI AC180 | $502 (covers 9 hours at a time) | Can't do it alone |
+| BLUETTI AC180 | $552 (covers 9 hours at a time) | Can't do it alone |
 | Anker SOLIX S2000 | $703 | Can't do it alone |
 | PowerSmart 2500W | $603 | $895 |
-| PowerSmart 2500W plus AC180 | $1,060 | $1,122 |
+| PowerSmart 2500W plus AC180 | $1,110 | $1,172 |
 | Honda EU2200i | $1,493 | $1,736 |
 
 We added the price, fuel or recharging at 18.17 cents per kWh, and $25 a year of generator upkeep. The $25 is our assumption for oil, stabilizer and the gas you burn exercising it, doing the work yourself. Cords, gas cans and any wiring are extra. Change the numbers in the [battery vs generator calculator](/battery-vs-generator-cost-calculator/).
@@ -111,15 +113,15 @@ For a house that has to stay fully on with nobody home, neither of these is the 
 
 ## Which would we buy?
 
-**Short outages, or no yard:** the AC180 at $499, since it's actually in stock. If you can wait out the back order, the S2000 gives you nearly twice the hours for $200 more. The full list is in [power stations under $1,000](/guides/best-portable-power-station-under-1000/).
+**Short outages, or no yard:** the Jackery Explorer 1000 v2 at $559, since it was the one in stock on December 23. The AC180 runs about an hour longer for $549 if a late January delivery is fine. If you can wait out the back order, the S2000 gives you twice the hours for $141 more. The full list is in [power stations under $1,000](/guides/best-portable-power-station-under-1000/).
 
-**Storm country, on a budget:** a small inverter generator plus the AC180. With the PowerSmart 2500W that's about $799. One catch: the Walmart listing doesn't clearly say it has a carbon monoxide shutoff. Confirm that before ordering. If it doesn't, the 4800W model lists a CO alarm and brings the pair to $1,129.
+**Storm country, on a budget:** a small inverter generator plus the AC180. With the PowerSmart 2500W that's about $849. One catch: the Walmart listing doesn't clearly say it has a carbon monoxide shutoff. Confirm that before ordering. If it doesn't, the 4800W model lists a CO alarm and brings the pair to $1,179.
 
 **Storm country, close neighbors:** swap in the Honda EU2200i. It's the quietest generator here on the makers' figures, and its CO-MINDER shuts the engine off when carbon monoxide builds up. It isn't sold in California.
 
-We'd skip a $2,799 battery bought only for outages. For that money you could have the Honda, the AC180 and $1,100 left over.
+We'd skip a $2,799 battery bought only for outages. For that money you could have the Honda, the AC180 and about $1,050 left over.
 
-**Price check (Dec 19, 2026):** cheapest generator here is the PowerSmart 2500W at $299.89 from a marketplace seller at Walmart. Cheapest station is the AC180 at $499 from BLUETTI. EcoFlow's [own store](/go/ecoflow) had the DELTA 3 at $629 on pre-order. Sam's Club had the iGen5000DFc at $999 in an October page copy, well under Westinghouse's $1,399.
+**Price check (Dec 19, 2026):** cheapest generator here is the PowerSmart 2500W at $299.89 from a marketplace seller at Walmart. Cheapest station is the AC180, $549 at BLUETTI on December 23 ($499 on December 19). EcoFlow's [own store](/go/ecoflow) had the DELTA 3 at $629 on pre-order. Sam's Club had the iGen5000DFc at $999 in an October page copy, well under Westinghouse's $1,399.
 
 **What we couldn't verify:** fuel use at a true 100W load (no maker here publishes it), how efficiently each battery charges from a generator (we assumed 85%), and the PowerSmart's noise, where the listing gives two figures.
 

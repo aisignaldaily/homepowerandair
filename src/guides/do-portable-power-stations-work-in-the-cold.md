@@ -14,6 +14,8 @@ For a house, the fix is free: keep it indoors and run a cord out. Only pay for a
 
 Researched from specs, prices and owner feedback, checked December 20, 2026. We haven't tested these in the cold.
 
+*What changed, Dec 23:* [BLUETTI's AC180](/go/bluetti-ac180) went from $499 to $549 and now ships in late January. We updated its row and the sums that use its price. The other prices are from December 20.
+
 ## What temperature can each power station handle? (12 compared)
 
 Nine of these 12 won't charge below freezing, and two of the 1kWh favorites stop running at 14°F.
@@ -23,7 +25,7 @@ Nine of these 12 won't charge below freezing, and two of the 1kWh favorites stop
 | [EcoFlow DELTA Pro Ultra](/go/ecoflow-delta-pro-ultra), 6,144Wh | -4°F | -4°F | [Yes, below 32°F](https://images.thdstatic.com/catalog/pdfImages/2b/2ba5f240-55ea-428f-b062-20a6db08f3be.pdf) | $4,399, ships early January |
 | [Jackery HomePower 3600 Plus](https://www.jackery.com/products/jackery-homepower-3600-plus), 3,584Wh | [-4°F](https://r.jackery.net/productGuide/Jackery%20HomePower%203600%20Plus%20Portable%20Power%20Station%20User%20Manual.pdf) | -4°F in the manual, 32°F in a store FAQ | Not described | $1,899, sold out |
 | [BLUETTI Pioneer Na](/go/bluetti-pioneer-na), 900Wh sodium-ion | -13°F | 5°F | Not mentioned | $699 |
-| [BLUETTI AC180](/go/bluetti-ac180), 1,152Wh | -4°F | 32°F | Not mentioned | $499, in stock |
+| [BLUETTI AC180](/go/bluetti-ac180), 1,152Wh | -4°F | 32°F | Not mentioned | $549, ships late January (Dec 23) |
 | [BLUETTI Elite 200 V2](/go/bluetti-elite-200-v2), 2,080Wh | [-4°F](https://s4.bluettipower.com/bluetti/purchasePageBiz/2024/11/Elite%C2%A0200%C2%A0V2%C2%A0User%20Manual%20US%20EN-1731482812892-8cac.pdf) | 32°F | Not mentioned | $949, ships January 20 |
 | [Anker SOLIX C1000 Gen 2](https://www.ankersolix.com/products/c1000-gen2), 1,024Wh | -4°F | 32°F | Not mentioned | [$530](https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/) |
 | [Anker SOLIX C2000 Gen 2](https://www.ankersolix.com/blogs/outdoor/best-cold-weather-portable-power-station), 2,048Wh | -4°F | 32°F | Not mentioned | $1,000 (Electrek) |
@@ -85,18 +87,18 @@ We'd be wary of the Jackery HomePower 3600 Plus for this job too. Its manual say
 
 ## Is a cold-weather power station worth the extra money?
 
-For a house, no. Keeping a $499 AC180 in a closet costs nothing and beats every option here.
+For a house, no. Keeping a $549 AC180 in a closet costs nothing and beats every option here.
 
 For a cabin, a van or a detached shed, it depends on what you're willing to carry inside:
 
 | Plan | What you pay | What you get |
 | --- | --- | --- |
-| AC180 kept indoors | $499 | About 1,030Wh delivered, no cold limits |
+| AC180 kept indoors | $549 | About 1,030Wh delivered, no cold limits |
 | Jackery 1000 v2 plus heated bag | $688, and about $12 a winter if the bag runs nonstop for 90 days | 1,024Wh, protected down to -4°F by the bag's rating |
 | BLUETTI Pioneer Na | $699 | 790 to 850Wh delivered, charges at 5°F |
 | DELTA Pro Ultra | $4,399 | 6,144Wh, charges at -4°F, powers 240V loads |
 
-So the Pioneer Na costs $200 more than the AC180 for roughly 20% less energy. Paid over five winters that's $40 a year to stop hauling 35 lb indoors. If you have solar on an unheated cabin, that's a fair deal. If you don't, skip it.
+So the Pioneer Na costs $150 more than the AC180 for roughly 20% less energy. Paid over five winters that's $30 a year to stop hauling 35 lb indoors. If you have solar on an unheated cabin, that's a fair deal. If you don't, skip it.
 
 Know its limits first. BLUETTI says it only refills to 60% below 14°F, and it isn't weatherproof. [How-To Geek's reviewer](https://www.howtogeek.com/bluetti-pioneer-na-review/) left one out overnight at about 10°F and it charged a laptop fine, then charged it at 5°F after hours in a freezer, slowly at first. The delivered figure comes from [Best Batteries](https://en.best-batteries.com/reviews/bluetti-pioneer-na/), which doesn't explain its method. And one site [calls the model discontinued](https://backuppowerhub.com/bluetti-pioneer-na-review/) while BLUETTI still shows a buy button, so ask about warranty support.
 
@@ -128,7 +130,7 @@ If the furnace is the thing you're trying to keep alive, size for that first wit
 - Don't plug a station into a wall outlet to power the house. That needs a transfer switch or interlock fitted by a licensed electrician.
 - Running medical equipment? Confirm power needs with the device maker or your doctor, and keep the station in a heated room.
 
-**Price check (Dec 20, 2026):** the cheapest station here rated to run at -4°F is the BLUETTI AC180 at $499, in stock at BLUETTI. The cheapest that charges below freezing is the Pioneer Na at $699.
+**Price check (Dec 20, 2026):** the cheapest station here rated to run at -4°F is the BLUETTI AC180. It was $499 and in stock that day; on December 23 it was $549 and shipping in late January. The cheapest that charges below freezing is the Pioneer Na at $699.
 
 **What we couldn't verify:** charge and discharge limits for the DELTA Pro 3, since the manuals we opened only give storage figures. Nobody publishes a delivered-energy test of a frozen station either, including BLUETTI's claim of 80% capacity at -13°F. Anker prices come from Electrek's December 15 sale post because Anker's pages didn't show them.
 

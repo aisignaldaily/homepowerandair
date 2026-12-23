@@ -4,11 +4,13 @@ description: Eleven power stations under $1,000 ranked by hours of fridge time a
 hub: power-stations
 type: Buying guide
 date: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 minutes: 9
 ---
 
-Buy the **Anker SOLIX S2000 ($699.99)** if you can wait for it, and the BLUETTI AC180 ($499) if you can't. The S2000 should keep a typical fridge going for about 23 hours and costs the least per unit of power you actually get out. But Anker quotes 7 to 13 weeks on new orders. The AC180 manages about 12 hours, and BLUETTI's page said "in stock and ready to ship" when we checked on December 18.
+Buy the **Anker SOLIX S2000 ($699.99)** if you can wait for it, and the Jackery Explorer 1000 v2 ($559) if you can't. The S2000 should keep a typical fridge going for about 23 hours and costs the least per unit of power you actually get out. But Anker quotes 7 to 13 weeks on new orders. The Explorer 1000 v2 manages about 11 hours, and Jackery's page said "in stock" with a working cart button when we checked on December 23.
+
+*What changed, Dec 23:* the BLUETTI AC180 was our quick pick at $499. [BLUETTI's page](/go/bluetti-ac180) now shows $549 and "expected to ship in last January", so the in-stock Jackery takes that spot. We re-read nine of the eleven rows on the makers' product or category pages; the S2000 figures are from a December 22 copy of Anker's page and the C1000 Gen 2 row is still from December 18.
 
 Most of this price range is on back order right now, so the ship date matters as much as the specs. We put both in the table.
 
@@ -16,20 +18,20 @@ Researched from specs, prices and owner feedback, plus other outlets' published 
 
 ## Which power station under $1,000 gives you the most for an outage?
 
-The S2000, on fridge hours per dollar. Here are eleven, cheapest delivered power first. Prices and stock are from the linked pages, read December 18, 2026; a few were copies saved on December 17.
+The S2000, on fridge hours per dollar. Here are eleven, cheapest delivered power first. Prices and stock are from the linked maker pages and each brand's category page, read December 23, 2026, except the two Anker rows (see the note above).
 
 | Model | Price | Power you get out | Fridge hours | Cost per delivered kWh | Output / motor surge | Can you get it? |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Anker SOLIX S2000](https://www.ankersolix.com/products/s2000-portable-power-station) | $699.99 ($999.99 list) | 1,709Wh (est.) | 22.9 | $410 | 1,500 / 3,000W | Orders since Nov 26: 7-13 weeks |
-| [BLUETTI AC180](/go/bluetti-ac180) | $499 ($549 list) | 1,030Wh ([StorageReview](https://www.storagereview.com/review/bluetti-ac180-portable-power-station-review)) | 12.3 | $484 | 1,800 / 2,700W | In stock, per BLUETTI |
 | [BLUETTI Elite 200 V2](/go/bluetti-elite-200-v2) | $949 | 1,910Wh ([StorageReview](https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review)) | 23.7 | $497 | 2,600W / no motor figure | Ships January 20 |
-| [EcoFlow DELTA 3 Max](https://us.ecoflow.com/collections/all/products/delta-3-max-series-portable-power-station) | $949 ($1,199 list) | 1,741Wh (est.) | 21.6 | $545 | 2,400 / 4,800W | Sold out, pre-order, no date |
+| [BLUETTI AC180](/go/bluetti-ac180) | $549 | 1,030Wh ([StorageReview](https://www.storagereview.com/review/bluetti-ac180-portable-power-station-review)) | 12.3 | $533 | 1,800 / 2,700W | Ships late January, per BLUETTI |
+| [EcoFlow DELTA 3 Max](/go/ecoflow-delta-3-max) | $949 ($1,199 list) | 1,741Wh (est.) | 21.6 | $545 | 2,400 / 4,800W | Product page: sold out, pre-order. EcoFlow's category page: "in stock" |
 | [Anker SOLIX C1000 Gen 2](https://www.ankersolix.com/products/c1000-gen2?gad_source=1) | About $530 ([price tracker](https://backuppowerhub.com/?p=10024); none on Anker's page) | 890Wh ([OutdoorGearLab](https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-delta-3)) | 11.1 | $595 | 2,000 / 3,000W | 3-7 weeks from Anker |
-| [EcoFlow DELTA 3 Classic](https://us.ecoflow.com/products/delta-3-classic-portable-power-station) | $529 ($599 list) | 870Wh (est.) | 10.8 | $608 | 1,800 / 3,600W | Sold out, pre-order, no date |
-| [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | $559 | 910Wh (OutdoorGearLab) | 11.3 | $614 | 1,500 / 3,000W | Ships by December 29 |
-| [BLUETTI Elite 100 V2](https://www.bluettipower.com/products/elite-100-v2-portable-power-station) | $549 | 870Wh (est.) | 10.8 | $631 | 1,800 / 2,700W | Late December, but also marked out of stock |
-| [EcoFlow DELTA 3](https://us.ecoflow.com/products/delta-3-portable-power-station) | $629 ($699 list) | 870Wh (OutdoorGearLab) | 10.8 | $723 | 1,800 / 3,600W | Pre-order, mid to late December |
-| [Jackery Explorer 1500 v2](https://www.jackery.com/products/jackery-explorer-1500-v2-portable-power-station) | $949 | 1,306Wh (est.) | 16.2 | $727 | 2,000 / 4,000W | Page shows both "sold out" and a cart button |
+| [EcoFlow DELTA 3 Classic](/go/ecoflow-delta-3-classic) | $529 ($599 list) | 870Wh (est.) | 10.8 | $608 | 1,800 / 3,600W | Pre-order, no date |
+| [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | $559 | 910Wh (OutdoorGearLab) | 11.3 | $614 | 1,500 / 3,000W | In stock, per Jackery |
+| [BLUETTI Elite 100 V2](/go/bluetti-elite-100-v2) | $549 | 870Wh (est.) | 10.8 | $631 | 1,800 / 2,700W | Ships January 20; also marked out of stock |
+| [EcoFlow DELTA 3](https://us.ecoflow.com/products/delta-3-portable-power-station) | $629 ($699 list) | 870Wh (OutdoorGearLab) | 10.8 | $723 | 1,800 / 3,600W | Pre-sale; orders from Dec 28 ship mid-January |
+| [Jackery Explorer 1500 v2](https://www.jackery.com/products/jackery-explorer-1500-v2-portable-power-station) | $949 | 1,306Wh (est.) | 16.2 | $727 | 2,000 / 4,000W | "Shop now" on Jackery's category page |
 | [EcoFlow DELTA 3 Plus](/go/ecoflow-delta-3-plus) | $719 ($799 list) | 910Wh ([StorageReview](https://www.storagereview.com/review/ecoflow-delta-3-plus-review)) | 11.3 | $790 | 1,800 / 3,600W | Sold out alone, no date |
 
 "Est." means we didn't have a published discharge test to work from, so we took 85% of the rated battery. That's in line with the tested units, which gave back 85% to 92%.
@@ -54,7 +56,7 @@ So for a small, steady load like a fridge or a router, a low idle draw is worth 
 
 **You want the longest fridge time per dollar: S2000.** Its weak spot is output. At 1,500W continuous it'll run a fridge and Wi-Fi all day, but GearJunkie's reviewer tripped it with a portable planer, so don't plan on a space heater plus anything else.
 
-**You need it this month: AC180.** It's 35 lb, its idle draw is the highest we found here, and BLUETTI doesn't publish a switchover time. For $499 in a storm month, with stock, we'd live with all three. The Explorer 1000 v2 is the runner-up at $559 with a December 29 ship date, and it's 11 lb lighter.
+**You need it this month: Explorer 1000 v2.** At $559 it was the only product page we read on December 23 that said "in stock". It gives up about an hour of fridge time to the AC180 and its 1,500W output ties the S2000 for lowest here, but it's 11 lb lighter and Jackery claims a switchover under 20 ms. The AC180 was this pick until its price went back to $549 and its ship date slid to late January. If that date works for you, it's still $10 cheaper with 300W more output.
 
 **You have a sump pump or an older fridge: DELTA 3 Max.** It's the only 2,000Wh unit in this group with a published motor surge above 3,000W (4,800W). It's also sold out at EcoFlow, with no date given. If you can't wait, a 1,024Wh DELTA 3 has 3,600W of surge and half the battery.
 
@@ -64,7 +66,7 @@ We'd skip the DELTA 3 Plus at $719 for fridge backup. It costs $90 more than the
 
 ## Is it better to buy one 2,000Wh station or two 1,000Wh ones?
 
-One 2,000Wh station, if you only have a fridge to save. Two AC180s cost $998 and deliver about 2,060Wh, but each one burns its own 15W while it's on. One S2000 costs $298 less, weighs half as much as the pair and has a 6W idle draw.
+One 2,000Wh station, if you only have a fridge to save. Two AC180s cost $1,098 and deliver about 2,060Wh, but each one burns its own 15W while it's on. One S2000 costs $398 less, weighs half as much as the pair and has a 6W idle draw.
 
 Two small ones make sense in one case: a sump pump in the basement and a fridge upstairs, with nobody home to move anything.
 
@@ -90,7 +92,7 @@ Demand. ShopSolarKits, a retailer that posts ship dates, [updated its list on De
 
 Prices are moving too. One tracker saw the DELTA 3 Max Plus jump [from $1,199 to $1,520 on Amazon in a day](https://computingforgeeks.com/power-station-prices/) on December 8. Check the maker's own store before paying a marketplace price, and read the ship date on the checkout page, not the banner.
 
-**Price check (Dec 18, 2026):** cheapest here is the AC180 at $499 from BLUETTI. Cheapest 2,000Wh unit is the S2000 at $699.99 from Anker. [EcoFlow's store](/go/ecoflow) had the DELTA 3 Classic at $529 and the DELTA 3 Max at $949, both on back order.
+**Price check (Dec 23, 2026):** cheapest here is the [DELTA 3 Classic](/go/ecoflow-delta-3-classic) at $529 from EcoFlow, on pre-order. Cheapest with an in-stock label is the Explorer 1000 v2 at $559 from Jackery. Cheapest 2,000Wh unit is the S2000 at $699.99 from Anker (December 22 page copy, 7 to 13 weeks).
 
 **What we couldn't verify:** discharge tests for the five units marked "est.", idle draw for seven of the eleven, which store the tracker's C1000 Gen 2 price comes from, and whether any quoted ship date will hold.
 
@@ -100,11 +102,11 @@ Plug appliances straight into the station. Never feed it into a wall outlet; tyi
 
 ## FAQ
 
-**What is the best portable power station under $1,000?** The Anker SOLIX S2000 at $699.99, for outage use: about 23 hours of fridge time and the lowest cost per delivered kWh of the eleven we compared. It's on a long back order, so the BLUETTI AC180 at $499 is the one to get quickly.
+**What is the best portable power station under $1,000?** The Anker SOLIX S2000 at $699.99, for outage use: about 23 hours of fridge time and the lowest cost per delivered kWh of the eleven we compared. It's on a long back order, so the Jackery Explorer 1000 v2 at $559 is the one to get quickly.
 
 **How long will a 1,000Wh power station run a refrigerator?** About 11 to 12 hours for a 600 kWh-a-year fridge, after losses and the station's own draw. A newer, smaller fridge stretches it.
 
-**What size power station can I get for $1,000?** About 2,000Wh. Three 2kWh units were priced from $699.99 to $949 on December 18, though none could ship right away.
+**What size power station can I get for $1,000?** About 2,000Wh. Three 2kWh units were priced from $699.99 to $949 on December 23, though none had a firm ship date before mid-January.
 
 **Can a power station under $1,000 run a space heater?** Yes, but not for long. A 1,500W heater would empty a 2,000Wh station in a little over an hour and a 1,000Wh one in about 40 minutes.
 
@@ -114,7 +116,7 @@ Need to add up more than a fridge? The [power station size calculator](/power-st
 
 ## Sources
 
-- Maker pages, read Dec 17-18, 2026: linked in the table.
+- Maker pages, read Dec 23, 2026 (Anker S2000 Dec 22, C1000 Gen 2 Dec 18): linked in the table, plus the category pages for [BLUETTI](https://www.bluettipower.com/collections/elite-portable-power-stations), [EcoFlow](https://us.ecoflow.com/collections/portable-power-stations) and [Jackery](https://www.jackery.com/collections/portable-power-stations).
 - Published tests: StorageReview on the [AC180](https://www.storagereview.com/review/bluetti-ac180-portable-power-station-review), [Elite 200 V2](https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review) and [DELTA 3 Plus](https://www.storagereview.com/review/ecoflow-delta-3-plus-review); [OutdoorGearLab](https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-delta-3) on the DELTA 3, C1000 Gen 2 and Explorer 1000 v2; [GearJunkie](https://gearjunkie.com/technology/anker-solix-s2000-review) on the S2000.
 - Owner measurement: [Didier Stevens, My fridge, my portable power station](https://blog.didierstevens.com/2025/06/10/my-fridge-my-portable-power-station/).
 - Stock and price tracking: [ShopSolarKits shipping updates](https://shopsolarkits.com/pages/shipping-updates-winter-2026-27), [Computing for Geeks price tracker](https://computingforgeeks.com/power-station-prices/), [Backup Power Hub](https://backuppowerhub.com/?p=10024).

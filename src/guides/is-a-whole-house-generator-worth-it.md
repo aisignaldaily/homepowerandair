@@ -59,7 +59,7 @@ Usually, yes, until outages get long. The trade is runtime: a battery stops when
 | [Kohler 20RCAL-200SELS](https://www.fergusonhome.com/kohler-power-systems-20rcal-200sels/s2111069) | $6,649, 200A transfer switch included | 18kW gas / 20kW LP | Gas: unlimited. LP: ~87 h | 161 cu ft/h gas or 2.3 gal/h LP at 50% | [66-70 dB(A) at 7 m](https://cdn.shopify.com/s/files/1/0682/6786/8458/files/g4272.pdf) | 5 yr / 2,000 h |
 | [Briggs & Stratton PowerProtect 22kW](https://energy.briggsandstratton.com/na/en_us/product-catalog/standby-generators/powerprotect-22kw-standby-generator.html) | $6,037 MSRP, switch sold separately | 22kW gas or LP | Gas: unlimited | 194,000 BTU/h gas at 50% | 68 dB(A) | 7 yr |
 | [Tesla Powerwall 3](https://www.energysage.com/solar/solar-energy-storage/tesla-powerwall-home-battery/) | $13,473 typical installed (EnergySage) | 11.5kW | ~13.5 h (13.5 kWh usable) | Grid or solar | Quiet, no engine | Not checked today |
-| [EcoFlow DELTA Pro Ultra + Extra Battery + Smart Home Panel 2](https://us.ecoflow.com/collections/delta-pro-ultra) | $6,999 sale ($11,296 list) + electrician | 7.2kW | ~10 h (12.3 kWh × 85%) | Grid, solar or generator | Fan only | 5 yr (maker page, Dec 11) |
+| [EcoFlow DELTA Pro Ultra + Extra Battery + Smart Home Panel 2](/go/ecoflow-delta-pro-ultra) | $6,999 sale ($11,296 list) + electrician | 7.2kW | ~10 h (12.3 kWh × 85%) | Grid, solar or generator | Fan only | 5 yr (maker page, Dec 11) |
 
 *Our assumption for essentials (fridge, furnace blower, sump pump, lights, Wi-Fi) averaging 1kW. Propane hours assume a 250-gallon tank filled to 80% (200 gallons) at the half-load rate. Battery figures use our 85% usable rule for the EcoFlow; Powerwall's 13.5 kWh is already usable capacity.
 

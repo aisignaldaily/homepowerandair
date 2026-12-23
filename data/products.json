@@ -79,12 +79,12 @@
       "weight_lb": 23.8,
       "warranty_yr": 5,
       "warranty_note": "3 years + 2 extended",
-      "status": "pre-order, ships by Dec 29",
+      "status": "in stock, add to cart (maker page)",
       "url": "https://www.jackery.com/products/jackery-explorer-1000-v2",
       "sources": [
         "https://www.jackery.com/products/jackery-explorer-1000-v2"
       ],
-      "checked": "2026-12-21",
+      "checked": "2026-12-23",
       "delivered_wh": 910,
       "delivered_source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-delta-3",
       "discharge_min_f": 14,
@@ -95,8 +95,8 @@
       "brand": "BLUETTI",
       "model": "AC180",
       "category": "power-station",
-      "price": 499,
-      "regular_price": 549,
+      "price": 549,
+      "regular_price": null,
       "wh": 1152,
       "ac_w": 1800,
       "surge_w": 2700,
@@ -109,12 +109,12 @@
       "noise": "45 dB in silent charging mode",
       "weight_lb": 35.3,
       "warranty_yr": 5,
-      "status": "expected to ship late January (maker)",
+      "status": "expected to ship late January (maker); price back to $549 from $499",
       "url": "https://www.bluettipower.com/products/ac180",
       "sources": [
         "https://www.bluettipower.com/products/ac180"
       ],
-      "checked": "2026-12-21",
+      "checked": "2026-12-23",
       "idle_w": 15,
       "delivered_wh": 1030,
       "delivered_source": "https://www.storagereview.com/review/bluetti-ac180-portable-power-station-review",
@@ -383,7 +383,7 @@
       "sources": [
         "https://bluettipower.com/products/elite-30-v2-portable-power-station"
       ],
-      "checked": "2026-12-21",
+      "checked": "2026-12-23",
       "idle_w": 4.5
     },
     {
@@ -407,12 +407,12 @@
       "weight_lb": 10.1,
       "warranty_yr": 3,
       "warranty_note": "2 years + 1 with registration",
-      "status": "pre-order, ships mid-January 2027",
+      "status": "sold out badge; pre-order, ships mid-January 2027 (page copy Dec 22)",
       "url": "https://us.ecoflow.com/products/river-520-gen-4",
       "sources": [
         "https://us.ecoflow.com/products/river-520-gen-4"
       ],
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "idle_w": 1
     },
     {
@@ -958,12 +958,12 @@
       "noise": null,
       "weight_lb": 59.52,
       "warranty_yr": 5,
-      "status": "sold out",
+      "status": "sold out; page now titled HomePower 3000",
       "url": "https://www.jackery.com/products/explorer-3000-v2-portable-power-station",
       "sources": [
         "https://www.jackery.com/products/explorer-3000-v2-portable-power-station"
       ],
-      "checked": "2026-12-13"
+      "checked": "2026-12-23"
     },
     {
       "id": "jackery-explorer-5000-plus",
@@ -2255,7 +2255,7 @@
       "sources": [
         "https://us.ecoflow.com/products/delta-3000-gen4"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-23"
     },
     {
       "id": "bluetti-elite-400",
@@ -2709,8 +2709,8 @@
       "weight_lb": 26.7,
       "warranty_yr": 5,
       "warranty_note": "3 standard + 2 with app registration",
-      "status": "pre-order on page; metadata says in stock",
-      "checked": "2026-12-21"
+      "status": "pre-order on product page; $529 on category page",
+      "checked": "2026-12-23"
     },
     {
       "id": "ecoflow-delta-3",
@@ -2791,8 +2791,8 @@
       "noise": "30 dB under 600W",
       "weight_lb": 25,
       "warranty_yr": null,
-      "status": "ships late December",
-      "checked": "2026-12-21"
+      "status": "out of stock label; ships Jan 20 for orders from Dec 22 (maker)",
+      "checked": "2026-12-23"
     },
     {
       "id": "jackery-explorer-1500-v2",

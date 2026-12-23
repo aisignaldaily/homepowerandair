@@ -8,11 +8,13 @@ updated: 2026-12-16
 minutes: 9
 ---
 
-Get about **2,000Wh**. On a cold day that runs a newer gas furnace for roughly 18 hours, or a pre-2019 one for about 10. Our pick is the Anker SOLIX S2000 at $699.99, because it's the cheapest 2,000Wh unit we found and it idles at only 6W. The catch is delivery: orders placed now ship in 7 to 13 weeks. Need something this month? The BLUETTI AC180 ($499) ships in late December and covers about half as long.
+Get about **2,000Wh**. On a cold day that runs a newer gas furnace for roughly 18 hours, or a pre-2019 one for about 10. Our pick is the Anker SOLIX S2000 at $699.99, because it's the cheapest 2,000Wh unit we found and it idles at only 6W. The catch is delivery: orders placed now ship in 7 to 13 weeks. Need something sooner? The Jackery Explorer 1000 v2 ($559) was in stock on December 23 and covers about half as long.
 
 Size isn't what usually stops a furnace, though. The neutral wire is. Skip to [that section](#why-wont-my-furnace-light-on-a-power-station) before you buy anything.
 
 Researched from specs, prices and owner feedback, checked December 16, 2026. We haven't run a furnace on any of these.
+
+*What changed, Dec 23:* the BLUETTI AC180 was our quick-delivery pick at $499. [BLUETTI's page](/go/bluetti-ac180) now shows $549 and a late January ship date, and Jackery's Explorer 1000 v2 page says "in stock", so the Jackery takes that spot. We also re-read the Elite 200 V2 and DELTA 3 Plus pages. The other rows are from December 16.
 
 ## How much power does a gas furnace use in an outage?
 
@@ -32,20 +34,20 @@ An electric furnace is a different animal. It makes heat from electricity, and n
 
 ## Which power station runs a furnace longest for the money? (10 compared)
 
-The S2000 wins on cost per hour, and the BLUETTI AC180 wins if it has to arrive soon. Hours below are for a 4-therm day with the furnace as the only load, using 85% of the rated battery (our estimate for inverter losses).
+The S2000 wins on cost per hour, and the Jackery Explorer 1000 v2 wins if it has to arrive soon. Hours below are for a 4-therm day with the furnace as the only load, using 85% of the rated battery (our estimate for inverter losses).
 
 | Power station | Battery | Output / surge | Hours, newer furnace | Hours, older furnace | Price, Dec 16 | Can you get it? |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | 1,024Wh | 1,500 / 3,000W | 9 | 5 | $559 | Ships by Dec 29 |
-| [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station) | 1,024Wh | 1,800 / 3,600W | 9 | 5 | $719 | Base unit sold out |
-| [BLUETTI AC180](/go/bluetti-ac180) | 1,152Wh | 1,800 / 2,700W | 10 | 6 | $499 | Ships late December |
+| [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | 1,024Wh | 1,500 / 3,000W | 9 | 5 | $559 | In stock (Dec 23) |
+| [EcoFlow DELTA 3 Plus](/go/ecoflow-delta-3-plus) | 1,024Wh | 1,800 / 3,600W | 9 | 5 | $719 | Base unit sold out, pre-order |
+| [BLUETTI AC180](/go/bluetti-ac180) | 1,152Wh | 1,800 / 2,700W | 10 | 6 | $549 (Dec 23) | Ships late January |
 | [Anker SOLIX S2000](https://www.ankersolix.com/products/s2000-portable-power-station) | 2,010Wh | 1,500 / 3,000W | 18 | 10 | $699.99 | Ships in 7-13 weeks |
 | [Anker SOLIX C2000 Gen 2](https://www.ankersolix.com/products/c2000-gen2) | 2,048Wh | 2,400 / 4,000W | 19 | 10 | Not shown on page | Ships in 8-15 weeks |
-| [BLUETTI Elite 200 V2](https://www.bluettipower.com/collections/elite-200-v2) | 2,080Wh | 2,600W / motor surge not stated | 19 | 10 | $949 | Date not shown; was Jan 20 on Dec 13 |
-| [EcoFlow DELTA 3000 Gen4](https://us.ecoflow.com/products/delta-3000-gen4) | 3,072Wh | 3,600 / 7,200W | 28 | 15 | $1,499 | Ships in February |
+| [BLUETTI Elite 200 V2](/go/bluetti-elite-200-v2) | 2,080Wh | 2,600W / motor surge not stated | 19 | 10 | $949 | Ships January 20 (Dec 23) |
+| [EcoFlow DELTA 3000 Gen4](/go/ecoflow-delta-3000-gen4) | 3,072Wh | 3,600 / 7,200W | 28 | 15 | $1,499 | Ships in February |
 | [Jackery HomePower 3600 Pro Max](https://www.jackery.com/products/homepower-3600-pro-max) | 3,584Wh | 2,000W at 120V / 33A start | 32 | 17 | $2,099 | Sold out |
 | [BLUETTI Elite 400](/go/bluetti-elite-400) | 3,840Wh | 2,600W / motor surge not stated | 35 | 19 | $1,499 | Out of stock |
-| [EcoFlow DELTA Pro 3](https://us.ecoflow.com/products/delta-pro-3-portable-power-station) | 4,096Wh | 4,000 / 8,000W | 37 | 20 | $2,799 | Sold out |
+| [EcoFlow DELTA Pro 3](/go/ecoflow-delta-pro-3) | 4,096Wh | 4,000 / 8,000W | 37 | 20 | $2,799 | Sold out |
 
 <figure><img src="/img/best-power-station-for-gas-furnace-hours.png" alt="Bar chart of hours a 2,010Wh power station runs a gas furnace by daily gas use: at 2 therms a day 33 hours for a newer blower and 19 for an older one, at 4 therms 18 and 10 hours, at 7 therms 11 and 6 hours" width="1200" height="640" loading="lazy"><figcaption>Our math: Wisconsin field-study kWh per therm, plus furnace standby, on an Anker SOLIX S2000 at 85% usable battery. Estimates, not tests.</figcaption></figure>
 
@@ -55,7 +57,7 @@ A brutal night cuts the hours hard. At 7 therms a day the S2000 is down to 11 ho
 
 Want the fridge on the same battery? That roughly halves the time. Run your own mix through the [outage run-time calculator](/outage-runtime-calculator/), and look for at least 3,600W of surge.
 
-**Price check (Dec 16, 2026):** the S2000 is $699.99 at Anker, down from a $999.99 list price, or about 35 cents per watt-hour. The AC180 works out to 43 cents. Nothing else in the table with a posted price beats 39 cents.
+**Price check (Dec 16, 2026):** the S2000 is $699.99 at Anker, down from a $999.99 list price, or about 35 cents per watt-hour. The AC180 works out to 48 cents at its December 23 price of $549. Nothing else in the table with a posted price beats 39 cents.
 
 ## Will it start the blower?
 

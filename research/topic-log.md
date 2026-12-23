@@ -289,3 +289,27 @@ STALE BANK 2026-12-23: last Google + Bing autocomplete pull for this site was 20
 ### Runner-ups
 - "how many solar panels do I need" (second Solar guide), "best air purifier for wildfire smoke", "mini split drain pan heater", "best dual fuel generator for home backup" (propane derate angle only), "whole house generator cost installed" (head term; only with dated quotes), "best sump pump battery backup system" (refresh angle vs existing sump guide).
 - Data follow-ups: Anker F3800 Plus and C2000 Gen 2 pages show no price today; DELTA Pro 3 new and refurbished both sold out; Kohler 20RCA kit GM118295 listed as discontinued at Norwall.
+
+## 2026-12-23 (weekly revenue review: steering for the daily runs)
+Autocomplete: refused again. Shell: suggestqueries.google.com and api.bing.com are not on this session's network allowlist (proxy 403). WebFetch: permission request not answered (unattended). So no fresh pull; the STALE BANK 2026-12-23 line above stands. Last full Google + Bing pull: 2026-12-11/12. A pull from Raheel's browser ("my computer is ON") is the fix.
+
+What changed in the market this week (all read Dec 23 unless noted):
+- BLUETTI AC180: $549 (was $499), "expected to ship in last January". It was the quick-ship pick in five guides. Sources: https://www.bluettipower.com/products/ac180 and https://www.bluettipower.com/collections/elite-portable-power-stations
+- Jackery Explorer 1000 v2: $559, "in stock", add to cart. Now the only sub-$1,000 station whose product page we read says in stock. https://www.jackery.com/products/jackery-explorer-1000-v2
+- Jackery's Explorer 3000 v2 page is now titled "HomePower 3000" ($1,499, sold out, same 3,072Wh / 3,600W / 7,200W). https://www.jackery.com/products/explorer-3000-v2-portable-power-station
+- Jackery 5000 Plus alone: $3,499, pre-order, ships by Jan 8. DELTA Pro Ultra: $4,399, pre-order, early January 2027. DELTA Pro 3: sold out, restock TBD. Apex 300: $1,699, out of stock, pre-order banner early February. Elite 200 V2 and Elite 100 V2: January 20.
+- CES 2027 is in early January: Jackery put out a teaser release on Dec 21 (https://www.globenewswire.com/news-release/2026/12/21/3425467/0/en/what-s-next-for-solar-power-the-world-s-no-1-solar-generator-brand-will-reveal-it-at-ces-2027.html). Expect new models and renamed lines from Jackery, EcoFlow, Anker and BLUETTI in the week of Jan 4-10; re-check model names before publishing any "best" list that week.
+
+PRIORITY for the next 7 runs (storm season, sold-out market, CES week ahead):
+1. "best dual fuel generator for home backup" (home-backup; Bing ~1.7K; runner-up since Dec 16; propane derate angle). Generators are in stock when batteries aren't, which is the story this month. Mention the Generac GP-series and Cummins P5000iDF recalls if those models come up.
+2. "best air purifier for wildfire smoke" (air-purifiers; biggest Bing term on the site, feeds the room size calculator; AHAM smoke rule; no health claims).
+3. "how many solar panels do I need" (second Solar guide; the hub has one). Tax credit status re-checked Dec 23: IRS FS-2025-05 unchanged, 25D ends for spending after Dec 31, 2025, 25C for property placed in service after that date.
+4. "power station in stock" / "which power stations ship before <month>" angle: no autocomplete proof yet, so do it as a dated section inside the pillar refresh, not a new guide, until a pull confirms the wording.
+5. After CES (from Jan 8): one news-led comparison of whatever replaces the DELTA 3 / Explorer v2 lines, only with prices on the makers' pages.
+6. "best sump pump battery backup system" (refresh angle; spring-rain season starts inside the 8-week window).
+Unused on the site from the bank: "mini split drain pan heater", "whole house generator cost installed" (head term, needs dated quotes), "net metering explained", "solar panel cost for a 2,000 sq ft house", "air purifier running cost", "best air purifier for basement".
+
+Data notes for writers:
+- Don't call the AC180 "in stock" or "$499" again without reading the page that day. Ten guides carried it; all now say $549 with a Dec 23 date.
+- Link EcoFlow and BLUETTI table rows through the existing /go/ links (19 in static/_redirects). On Dec 23 we swapped 16 plain maker links in seven older guides. The plain DELTA 3 and the AC200L have no /go/ link yet.
+- Jackery rows are untracked. Jackery US is on Awin (merchant 59183, 30-day cookie; Jackery's own page says "at least 5%"); it needs Raheel to request it.

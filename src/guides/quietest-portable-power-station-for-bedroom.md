@@ -26,12 +26,12 @@ Four of the twelve we checked give a decibel figure with both the load and the d
 | [EcoFlow DELTA 3 Classic](/go/ecoflow-delta-3-classic) | $529 ($599 list), page says pre-order | 1,024Wh | "≤30dB at 600W" | Load only | None found | Not stated |
 | [Jackery Explorer 1000 v2](https://jackery.com/products/explorer-1000-portable-power-station) | $559, pre-order, ships by Dec 29 | 1,024Wh | "30 dB, it's as quiet as a whisper" | No | [OutdoorGearLab](https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/jackery-explorer-1000-v2): fans "stayed nearly silent" near max | Not stated |
 | [BLUETTI Elite 30 V2](/go/bluetti-elite-30-v2) | $299.99, some colors ship early January | 288Wh | "below 30dB", "silent running under light loads" | No | [MacRumors](https://www.macrumors.com/review/bluetti-elite-30-v2-power-station/): "a noise I could sleep through" | 4.5W standby |
-| [BLUETTI Elite 100 V2](/go/bluetti-elite-100-v2) | $549, ships late December | 1,024Wh | "only 30dB under 600W" | Load only | None found | Not stated |
+| [BLUETTI Elite 100 V2](/go/bluetti-elite-100-v2) | $549, ships January 20 (Dec 23) | 1,024Wh | "only 30dB under 600W" | Load only | None found | Not stated |
 | [Anker SOLIX C2000 Gen 2](https://www.ankersolix.com/products/c2000-gen2) | Not shown; ships in 8-15 weeks | 2,048Wh | "30 dB (<1,000W)" | Load only | [Notebookcheck](https://www.notebookcheck.net/11-6-kg-lighter-than-its-predecessor-Powerstation-Anker-Solix-C2000-Gen-2-review.1233558.0.html): 35 dB at 1 m under high load | 9W |
 | [Anker SOLIX S2000](https://www.ankersolix.com/products/s2000-portable-power-station) | $699.99 ($999.99 list), ships in 4-13 weeks | 2,010Wh | "30 dB Quiet Power" | No | None found | 6W |
 | [Anker SOLIX C1000 Gen 2](https://www.ankersolix.com/products/c1000-gen2) | Not shown ($530 in a [Dec 15 sale](https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/)) | 1,024Wh | "20 dB under 200W" | Load only | [Notebookcheck](https://www.notebookcheck.net/Lighter-stronger-and-faster-but-Anker-Solix-C1000-Gen-2-power-station-review.1190194.0.html): 45 dB at 1 m at high output and fast charging | Not stated |
 | [BLUETTI Elite 200 V2](/go/bluetti-elite-200-v2) | $949, orders ship January 20 | 2,080Wh | "Whisper-Quiet at 16 dB" | No | None found | Not stated |
-| [BLUETTI AC180](/go/bluetti-ac180) | $499 ($549 list), ships late January | 1,152Wh | "45dB in the silent charging mode" | No | None found | About 15W |
+| [BLUETTI AC180](/go/bluetti-ac180) | $549 (Dec 23), ships late January | 1,152Wh | "45dB in the silent charging mode" | No | None found | About 15W |
 
 Status lines are copied from each maker's page today, and a few pages contradict themselves (EcoFlow's DELTA 3 Classic says pre-order in one place and in stock in another).
 

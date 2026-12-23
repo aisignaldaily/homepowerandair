@@ -141,3 +141,38 @@ All seven /go/bluetti* links click-tested on the live site (home, ac180, ac70, e
 ## 2026-12-23 (daily run)
 - Published "Can a Power Station Run a Mini Split?" with /go/ (Awin) links on 7 of 10 rows (EcoFlow and BLUETTI) and a cost-per-hour-of-heat column that points readers to the 2kWh tier (Elite 200 V2, DELTA 3 Max). Why: bridges mini split readers to commissionable power stations.
 - Published "Standby Generator Maintenance Cost" and linked it from the generator pillar and Generac vs Kohler page. Why: keeps generator buyers on site, and the dealer-plan section is a natural spot for installer lead gen once a network approves us.
+
+## 2026-12-23: weekly revenue review
+Found:
+- Click-test of the six Dec 21 deep links. The Awin hop itself (awin1.com) could not be followed from this session: the shell proxy blocks awin1.com, us.ecoflow.com and bluettipower.com, and WebFetch only reads the destination. So this test covers the destination pages, not the tracking parameters. All six `ued=` targets are live single-product pages, none 404 and none a category page:
+  - /go/bluetti-elite-30-v2 -> https://www.bluettipower.com/products/elite-30-v2-portable-power-station ("BLUETTI Elite 30 V2 | 288Wh 600W", $299.99, some colors ship early January)
+  - /go/bluetti-elite-100-v2 -> https://www.bluettipower.com/products/elite-100-v2-portable-power-station ($549, out-of-stock label, ships Jan 20 for orders from Dec 22)
+  - /go/ecoflow-delta-3-max -> https://us.ecoflow.com/products/delta-3-max-series-portable-power-station ($949, $1,199 list, sold out, pre-order; the page also sells the Max Plus)
+  - /go/ecoflow-delta-3-classic -> https://us.ecoflow.com/products/delta-3-classic-portable-power-station (read through the same product's /collections/delta-series/ URL: "EcoFlow DELTA 3 Classic Portable Power Station", 1,024Wh, pre-order; $529 on EcoFlow's category page)
+  - /go/ecoflow-delta-3000-gen4 -> https://us.ecoflow.com/products/delta-3000-gen4 ($1,499, $1,699 list, ships before Feb 10, 2027)
+  - /go/ecoflow-river-520-gen4 -> https://us.ecoflow.com/products/river-520-gen-4 ($309, $569 list, pre-order mid-January; page copy dated Dec 22)
+  No redirect target changed. Still open: one real click on each from Raheel's Chrome to see the Awin parameters (awc, sv_campaign_id=3190435) on the landing URL.
+- BLUETTI AC180 price and stock changed: $549 with no sale price, "expected to ship in last January" (https://www.bluettipower.com/products/ac180; $549 also on https://www.bluettipower.com/collections/elite-portable-power-stations). It was $499 and our "need it this month" pick in the under-$1,000, furnace, vs-generator and pillar guides.
+- Jackery Explorer 1000 v2: $559, "in stock", cart button live (https://www.jackery.com/products/jackery-explorer-1000-v2). Jackery 5000 Plus alone $3,499, pre-order, ships by Jan 8 (https://www.jackery.com/products/jackery-explorer-5000-plus-10kwh). Jackery's 3000 v2 page is now titled HomePower 3000, $1,499, sold out (https://www.jackery.com/products/explorer-3000-v2-portable-power-station).
+- EcoFlow: DELTA Pro Ultra $4,399, now pre-order for early January 2027 (https://us.ecoflow.com/products/delta-pro-ultra); DELTA Pro 3 $2,799 sold out, restock TBD; DELTA 3 Plus $719 sold out, pre-order; DELTA 3 $629, orders from Dec 28 ship mid-January (https://us.ecoflow.com/collections/portable-power-stations). BLUETTI Apex 300 $1,699, out of stock, pre-order banner early February (https://www.bluettipower.com/products/apex-300-home-battery-backup). Elite 200 V2 $949, ships Jan 20.
+- Anker: C2000 Gen 2 page shows no price, orders ship in 8-15 weeks (https://www.ankersolix.com/products/c2000-gen2). A Dec 20 copy of Anker's 2-3kWh category page showed $1,199.99, which we did not use because it is not today's page. S2000 $699.99, 7-13 weeks (Dec 22 copy).
+- Tax credits: IRS FS-2025-05 (Aug 21, 2025) unchanged. 25D not allowed for expenditures after Dec 31, 2025; 25C not for property placed in service after Dec 31, 2025. No page touched that mentions them. https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb
+- Recalls: nothing new found. Goal Zero Yeti 3000X (CPSC 26-712, Aug 20, 2026, about 46,200 units, firmware repair) is not in our guides; the cold guide lists the Yeti 1500, a different model. https://www.cpsc.gov/Recalls/2026/Goal-Zero-Recalls-YETI-3000X-Power-Stations-Due-to-Serious-Risk-of-Injury-from-Fire-and-Burn-Hazards
+- Programs (read only, nothing applied for): Jackery US is on Awin, merchant 59183, 30-day cookie (profile copy dated Oct 26; rate on a commission-groups page that was not read). Jackery's own affiliate page says "at least 5%" and lists Awin, Affiliatly, Impact, CJ and AvantLink. https://ui.awin.com/merchant-profile/59183 and https://www.jackery.com/pages/affiliate-program
+- CES 2027 is in early January; Jackery sent a teaser release on Dec 21. New model names will land in the week of Jan 4-10.
+- Autocomplete refused again (see topic-log.md).
+
+Changed:
+- best-portable-power-station-under-1000: quick pick moved from the AC180 to the in-stock Jackery Explorer 1000 v2; AC180 row now $549, $533 per delivered kWh, late January; nine rows re-read; DELTA 3 Max, DELTA 3 Classic and Elite 100 V2 rows now use their /go/ links; "What changed" note; price check re-dated; updated Dec 23.
+- best-power-station-for-home-backup (pillar): ten of eleven rows re-read; AC180 $549 and $561 per usable kWh; DELTA Pro Ultra and Jackery 5000 Plus stock lines; HomePower 3000 name note; "What changed" note; price check re-dated; updated Dec 23. Removed two affiliate tags that are not ours (?aff=1363 on a Jackery link, ?aff=149 on an EcoFlow source link).
+- AC180 price corrected in eight more guides (dated note in the first four, dated table cell in the rest): gas furnace (quick pick now the Jackery; AC180 48 cents/Wh), power station vs generator (pair $849 and $1,179; ten-year $552, $1,110, $1,172; 61 outage days), cold weather (Pioneer Na gap now $150, $30 a year), winter outage checklist, CPAP, fridge, sump, bedroom. These were corrections, not full refreshes, so their `updated` dates were left alone.
+- Money: 16 plain EcoFlow/BLUETTI links in table rows of seven older guides now go through /go/ links that already existed (delta-3-plus, delta-pro-3, delta-pro-ultra, delta-3-max, delta-3000-gen4, river-520-gen4, elite-30-v2, elite-200-v2). No new redirects were created.
+- products.json: AC180 549; status and checked date for Explorer 1000 v2, Explorer 3000 v2, Elite 100 V2, Elite 30 V2, DELTA 3000 Gen4, DELTA 3 Classic, RIVER 520 Gen4.
+- topic-log.md: new priority list and data notes.
+
+Watch next week:
+- CES week: model renames and price moves (Jackery HomePower line, EcoFlow, Anker, BLUETTI). Re-read the pillar and under-$1,000 tables on Jan 8-10.
+- Whether the Explorer 1000 v2 stays in stock and whether the AC180 returns to $499.
+- January restocks: DELTA Pro 3 (TBD), Apex 300 (early February), Elite 200 V2 and Elite 100 V2 (Jan 20), DELTA Pro Ultra (early January).
+- Full refreshes due: gas furnace (Dec 16), winter checklist (Dec 14), sump (Dec 12), fridge and CPAP (Dec 11). Several now carry mixed dates.
+- Needs Raheel: (1) Awin join request for Jackery US (59183): three of our top picks are Jackery and earn nothing. (2) One Chrome click on each of the six Dec 21 /go/ links to confirm Awin tracking on the landing URL. (3) A browser autocomplete pull; the bank is 11 days old.

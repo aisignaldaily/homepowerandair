@@ -32,14 +32,14 @@ Nights assume 8 hours a night and 85% usable capacity. Noise and UPS switchover 
 
 | Model | Battery | Nights: no humidifier (7W) / humidifier (22W) / + heated tube (34W) | Fan noise (maker) | UPS switchover (maker) | Price checked Dec 11, 2026 |
 | --- | --- | --- | --- | --- | --- |
-| [BLUETTI Elite 30 V2](https://bluettipower.com/products/elite-30-v2-portable-power-station) | 288Wh LFP | 4.4 / 1.4 / 0.9 | below 30 dB | ≤10 ms | $289.99 |
+| [BLUETTI Elite 30 V2](/go/bluetti-elite-30-v2) | 288Wh LFP | 4.4 / 1.4 / 0.9 | below 30 dB | ≤10 ms | $289.99 |
 | [Jackery Explorer 300 v2](https://www.jackery.com/products/jackery-explorer-300-v2-portable-power-station) | 288Wh LFP | 4.4 / 1.4 / 0.9 | not stated | ≤20 ms | $299 (unit sold out; $419 with 40W panel) |
-| [EcoFlow RIVER 520 Gen4](https://us.ecoflow.com/products/river-520-gen-4) | 512Wh LFP | 7.8 / 2.5 / 1.6 | about 30 dB at 0.5 m, 200W | <10 ms | $309 pre-order (regular $569), ships mid-Jan 2027 |
+| [EcoFlow RIVER 520 Gen4](/go/ecoflow-river-520-gen4) | 512Wh LFP | 7.8 / 2.5 / 1.6 | about 30 dB at 0.5 m, 200W | <10 ms | $309 pre-order (regular $569), ships mid-Jan 2027 |
 | [BLUETTI AC70](/go/bluetti-ac70) | 768Wh LFP | 11.7 / 3.7 / 2.4 | 45 dB in silent charging | 20 ms | $359 |
 | [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | 1,024Wh LFP | 15.5 / 4.9 / 3.2 | 30 dB | <20 ms | $559 |
-| [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station) | 1,024Wh LFP | 15.5 / 4.9 / 3.2 | <30 dB at 600W | <10 ms | $719 (regular $799) |
+| [EcoFlow DELTA 3 Plus](/go/ecoflow-delta-3-plus) | 1,024Wh LFP | 15.5 / 4.9 / 3.2 | <30 dB at 600W | <10 ms | $719 (regular $799) |
 | [Anker SOLIX C1000](https://www.anker.com/products/a1761) | 1,056Wh LFP | 16.0 / 5.1 / 3.3 | not stated | not stated | price not shown on page |
-| [BLUETTI AC180](/go/bluetti-ac180) | 1,152Wh LFP | 17.5 / 5.6 / 3.6 | 45 dB in silent charging | not stated | $499 (regular $549) |
+| [BLUETTI AC180](/go/bluetti-ac180) | 1,152Wh LFP | 17.5 / 5.6 / 3.6 | 45 dB in silent charging | not stated | $549 (re-checked Dec 23) |
 
 A few things the table doesn't show:
 

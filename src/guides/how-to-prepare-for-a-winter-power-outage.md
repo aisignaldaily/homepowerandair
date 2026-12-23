@@ -12,6 +12,8 @@ Do four things before the storm: fill the freezer, charge every battery, find yo
 
 This guide is researched from specs, prices and owner feedback, checked on December 14, 2026. We haven't tested these products ourselves.
 
+*What changed, Dec 23:* we re-read the AC180, Explorer 1000 v2, DELTA 3 Plus and Elite 200 V2 pages. The AC180 is now $549 and ships in late January; the Explorer 1000 v2 shows "in stock". The other rows are from December 13-14.
+
 ## What should be on a winter power outage checklist?
 
 Twelve things, in the order they matter. Most cost nothing. The ones that cost money are about heat and the food clock.
@@ -69,14 +71,14 @@ Here's how nine options stack up on the three loads that matter in winter. Price
 
 | Option | Price | Usable Wh (85%) | Surge | Starts fridge? | Starts furnace blower? | Hours with furnace (344W) | Price per usable kWh | Stock |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [BLUETTI AC180](/go/bluetti-ac180) | $499 | 979 | 2,700W | Usually | Alone, yes; with fridge, no | 2.8 | $510 | Orderable, ships late Dec |
-| [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2?aff=1363) | $559 | 870 | 3,000W | Yes | Alone, yes; with fridge, no | 2.5 | $642 | Orderable, ships by Dec 29 |
-| [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station) | $719 | 870 | 3,600W | Yes | Yes, just | 2.5 | $826 | Pre-order |
+| [BLUETTI AC180](/go/bluetti-ac180) | $549 | 979 | 2,700W | Usually | Alone, yes; with fridge, no | 2.8 | $561 | Ships late January (Dec 23) |
+| [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | $559 | 870 | 3,000W | Yes | Alone, yes; with fridge, no | 2.5 | $642 | In stock (Dec 23) |
+| [EcoFlow DELTA 3 Plus](/go/ecoflow-delta-3-plus) | $719 | 870 | 3,600W | Yes | Yes, just | 2.5 | $826 | Sold out, pre-order (Dec 23) |
 | [BLUETTI Elite 200 V2](/go/bluetti-elite-200-v2) | $949 | 1,768 | Not stated for motors | Likely | Not stated | 5.1 | $537 | Ships Jan 20 |
 | [Anker SOLIX C2000 Gen 2](https://www.ankersolix.com/products/c2000-gen2) | $1,498 (Dec 13) | 1,741 | 4,000W | Yes | Yes | 5.1 | $861 | Ships in 8-15 weeks |
 | [Jackery Explorer 3000 v2](https://www.jackery.com/products/explorer-3000-v2-portable-power-station) | $1,499 | 2,611 | 7,200W | Yes | Yes | 7.6 | $574 | Sold out |
-| [EcoFlow DELTA Pro 3](https://us.ecoflow.com/products/delta-pro-3-portable-power-station) | $2,799 | 3,482 | 8,000W | Yes | Yes | 10.1 | $804 | Sold out, restock TBD |
-| [EcoFlow DELTA Pro Ultra](https://us.ecoflow.com/collections/delta-pro-ultra) (1 inverter + 1 battery) | $4,399 | 5,222 | 10,800W ([our Dec 13 check](/guides/best-power-station-for-home-backup/)) | Yes | Yes | 15.2 | $842 | Orderable, ships early Jan |
+| [EcoFlow DELTA Pro 3](/go/ecoflow-delta-pro-3) | $2,799 | 3,482 | 8,000W | Yes | Yes | 10.1 | $804 | Sold out, restock TBD |
+| [EcoFlow DELTA Pro Ultra](/go/ecoflow-delta-pro-ultra) (1 inverter + 1 battery) | $4,399 | 5,222 | 10,800W ([our Dec 13 check](/guides/best-power-station-for-home-backup/)) | Yes | Yes | 15.2 | $842 | Orderable, ships early Jan |
 | [Champion 9,000W tri-fuel inverter generator (201176)](https://www.homedepot.com/p/Champion-Power-Equipment-9000-7250-Watt-Electric-Start-Gas-Propane-Natural-Gas-Tri-Fuel-Open-Frame-Inverter-Generator-Free-3-Year-Warranty-201176/325556659) | $1,399 | n/a | 9,000W start | Yes | Yes | 14 per 4.3 gal tank, then refuel | n/a | Not shown |
 
 "Starts" columns use EWEB's generic figures: 2,900W for a fridge, 2,100W for a 1/3 HP blower and 3,600W for both at once. Your appliances may start far more gently. The Elite 200 V2's 3,900W "Power Lifting" mode is for [resistive loads only](/go/bluetti-elite-200-v2), like kettles and blankets, so we didn't count it for motors.
@@ -117,7 +119,7 @@ Never plug a generator or power station into a wall outlet to feed the house. Ba
 
 **What we couldn't verify:** the Anker C2000 Gen 2's price today (ankersolix.com shows none; $1,498 was the eufy store price on Dec 13); surge for motor loads on the Elite 200 V2; the Champion's stock and fuel use below 25% load; and how fast a typical house cools without heat.
 
-**Price check (Dec 14, 2026):** cheapest station we found that starts a fridge and ships this month is the Jackery Explorer 1000 v2 at $559 on Jackery's site (ships by Dec 29). Cheapest overall is the BLUETTI AC180 at $499 on BLUETTI's site, ships late December.
+**Price check (Dec 23, 2026, stations only):** cheapest station we found that starts a fridge and was in stock is the Jackery Explorer 1000 v2 at $559 on Jackery's site. Cheapest overall is the BLUETTI AC180 at $549 on BLUETTI's site, shipping in late January.
 
 ## FAQ
 
@@ -141,5 +143,5 @@ Never plug a generator or power station into a wall outlet to feed the house. Ba
 - Eugene Water & Electric Board, [Generator sizing considerations](https://www.eweb.org/documents/emergency-preparedness/generator-sizing-considerations.pdf) (running and starting watts).
 - Anker SOLIX, [Winter storm power outage guide](https://www.ankersolix.com/blogs/home-power-backup/winter-storm-power-outage) (gas furnace blower and igniter watts).
 - EIA, [Gasoline and diesel fuel update](https://www.eia.gov/PETROLEUM/GASDIESEL/index.php) (regular gasoline, week of Dec 7, 2026).
-- Maker and retailer pages checked Dec 13-14, 2026 (Champion listing Dec 11): [BLUETTI AC180](/go/bluetti-ac180), [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2?aff=1363), [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station), [BLUETTI Elite 200 V2](/go/bluetti-elite-200-v2), [Anker SOLIX C2000 Gen 2](https://www.ankersolix.com/products/c2000-gen2), [Jackery Explorer 3000 v2](https://www.jackery.com/products/explorer-3000-v2-portable-power-station), [EcoFlow DELTA Pro 3](https://us.ecoflow.com/products/delta-pro-3-portable-power-station), [EcoFlow DELTA Pro Ultra](https://us.ecoflow.com/collections/delta-pro-ultra), [Champion 201176 at Home Depot](https://www.homedepot.com/p/Champion-Power-Equipment-9000-7250-Watt-Electric-Start-Gas-Propane-Natural-Gas-Tri-Fuel-Open-Frame-Inverter-Generator-Free-3-Year-Warranty-201176/325556659).
+- Maker and retailer pages checked Dec 13-14, 2026 (Champion listing Dec 11): [BLUETTI AC180](/go/bluetti-ac180), [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2), [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station), [BLUETTI Elite 200 V2](/go/bluetti-elite-200-v2), [Anker SOLIX C2000 Gen 2](https://www.ankersolix.com/products/c2000-gen2), [Jackery Explorer 3000 v2](https://www.jackery.com/products/explorer-3000-v2-portable-power-station), [EcoFlow DELTA Pro 3](https://us.ecoflow.com/products/delta-pro-3-portable-power-station), [EcoFlow DELTA Pro Ultra](https://us.ecoflow.com/collections/delta-pro-ultra), [Champion 201176 at Home Depot](https://www.homedepot.com/p/Champion-Power-Equipment-9000-7250-Watt-Electric-Start-Gas-Propane-Natural-Gas-Tri-Fuel-Open-Frame-Inverter-Generator-Free-3-Year-Warranty-201176/325556659).
 - Owner reports of inverters tripping on motor start-up, for example on the [Northern Arizona Wind & Sun forum](https://forum.solar-electric.com/discussion/comment/77327).

@@ -59,9 +59,9 @@ Prices checked December 12, 2026, on the linked pages. Batteries for the 12V pum
 | [Wayne ESP25](https://powerequipmentdirect.com/wayne-esp25-sump-pump/p1171.html) | 12V backup pump | $399 | 1,500 GPH at 10 ft (retailer) | Not stated | Yes | Yes |
 | [Basement Watchdog Big Dog (BWD12-120C)](https://www.abt.com/Basement-Watchdog-Big-Dog-Battery-Operated-Backup-Sump-Pump-BWD12120C/p/58626.html) | 12V backup pump | $497 | 2,200 GPH at 10 ft | ~7.5 h continuous with the 7.5-hour battery | Yes | Yes |
 | [Zoeller Aquanot Fit 508](https://www.abt.com/Zoeller-Aquanot-Fit-508-Professional-Series-Battery-Backup-Pump-System-5080014/p/143196.html) | 12V backup pump, built-in Wi-Fi | $719 | 35 GPM (2,100 GPH) at 10 ft | Up to 6 h continuous | Yes | Yes |
-| [BLUETTI AC180](/go/bluetti-ac180) | Power station, 1,152Wh | $499 ($549 list) | 1,800W / 2,700W surge | ~7.3 h heavy rain (our math) | No | Only if wired as pass-through; UPS time not stated |
+| [BLUETTI AC180](/go/bluetti-ac180) | Power station, 1,152Wh | $549 (re-checked Dec 23) | 1,800W / 2,700W surge | ~7.3 h heavy rain (our math) | No | Only if wired as pass-through; UPS time not stated |
 | [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | Power station, 1,024Wh | $559 | 1,500W / 3,000W surge | ~6.5 h heavy rain (our math) | No | Yes, UPS under 20 ms |
-| [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station) | Power station, 1,024Wh | $719 ($799 list), sold out, pre-order | 1,800W / 3,600W surge | ~6.5 h heavy rain (our math) | No | Yes, UPS under 10 ms |
+| [EcoFlow DELTA 3 Plus](/go/ecoflow-delta-3-plus) | Power station, 1,024Wh | $719 ($799 list), sold out, pre-order | 1,800W / 3,600W surge | ~6.5 h heavy rain (our math) | No | Yes, UPS under 10 ms |
 
 The sources don't agree on the Wayne ESP25's flow. Wayne's [2014 spec sheet](https://www.powerequipmentdirect.com/manuals/2014_ESP25_Spec.pdf) says 3,300 GPH at 0 ft and 2,300 at 10 ft; the retailer page today says 2,880 and 1,500. We used the lower retailer figure. Wayne and the retailer also don't publish a runtime claim.
 
@@ -73,9 +73,9 @@ Less than you'd guess for the 12V pumps, as long as you budget for batteries. Ou
 
 - Basement Watchdog Emergency: $179 + two or three batteries = **$479 to $629** over 10 years.
 - Big Dog: $497 + two or three batteries = $797 to $947.
-- BLUETTI AC180: $499, no battery swaps assumed in 10 years for its LiFePO4 cells. But it covers outages only, not pump failure.
+- BLUETTI AC180: $549 (December 23 price), no battery swaps assumed in 10 years for its LiFePO4 cells. But it covers outages only, not pump failure.
 
-The power station's real advantage is that the same $499 also runs a fridge or CPAP during the outage. See [what size power station runs a refrigerator](/guides/what-size-power-station-to-run-a-refrigerator/).
+The power station's real advantage is that the same $549 also runs a fridge or CPAP during the outage. See [what size power station runs a refrigerator](/guides/what-size-power-station-to-run-a-refrigerator/).
 
 ## Can I leave a power station plugged in as an automatic sump backup?
 
@@ -91,7 +91,7 @@ For long, frequent outages with a busy pit, neither battery option holds out for
 
 Basement damp as well as at risk of flooding? Here's how [dehumidifiers with a built-in pump](/guides/best-basement-dehumidifier-with-pump/) compare on lift and running cost.
 
-**Price check (Dec 12, 2026):** cheapest backup pump we found was the Basement Watchdog Emergency at $179 (Abt, in store or by phone), battery extra. Cheapest station with enough surge for a 1/3 HP pump: BLUETTI AC180 at $499 on Bluetti's site.
+**Price check (Dec 12, 2026):** cheapest backup pump we found was the Basement Watchdog Emergency at $179 (Abt, in store or by phone), battery extra. Cheapest station with enough surge for a 1/3 HP pump: BLUETTI AC180, $549 on BLUETTI's site when re-checked December 23 (ships late January).
 
 ## Safety notes
 

@@ -38,15 +38,15 @@ All 11 models in our database have enough continuous output for a modern fridge.
 | --- | --- | --- | --- | --- |
 | [BLUETTI AC70](/go/bluetti-ac70) | 768Wh | 1,000W / 1,500W | 9.5 | $359 |
 | [Jackery Explorer 1000 v2](https://www.jackery.com/products/jackery-explorer-1000-v2) | 1,024Wh | 1,500W / 3,000W | 12.7 | $559 |
-| [EcoFlow DELTA 3 Plus](https://us.ecoflow.com/products/delta-3-plus-portable-power-station) | 1,024Wh | 1,800W / 3,600W | 12.7 | $719 |
+| [EcoFlow DELTA 3 Plus](/go/ecoflow-delta-3-plus) | 1,024Wh | 1,800W / 3,600W | 12.7 | $719 |
 | [Anker SOLIX C1000](https://www.anker.com/products/a1761) | 1,056Wh | 1,800W / not stated | 13.1 | price not shown on page |
-| [BLUETTI AC180](/go/bluetti-ac180) | 1,152Wh | 1,800W / 2,700W | 14.3 | $499 |
+| [BLUETTI AC180](/go/bluetti-ac180) | 1,152Wh | 1,800W / 2,700W | 14.3 | $549 (re-checked Dec 23) |
 | [Goal Zero Yeti 1500X](https://goalzero.com/products/goal-zero-yeti-1500x-portable-power-station) | 1,516Wh | 2,000W / 3,500W | 18.8 | $1,124.89 (sold out) |
 | [Jackery Explorer 2000 v2](https://www.jackery.com/products/explorer-2000-v2) | 2,042Wh | 2,200W / not stated | 25.3 | $1,307 (not available on page) |
 | [BLUETTI AC200L](https://www.bluettipower.com/products/ac200l) | 2,048Wh | 2,400W / not stated | 25.4 | $899 (marked discontinued) |
 | [Anker SOLIX F3800 Plus](https://www.ankersolix.com/products/f3800-plus) | 3,840Wh | 6,000W / not stated | 47.7 | price varies by bundle |
-| [EcoFlow DELTA Pro 3](https://us.ecoflow.com/products/delta-pro-3-portable-power-station) | 4,096Wh | 4,000W / 8,000W | 50.8 | $2,799 (sold out) |
-| [EcoFlow DELTA Pro Ultra](https://us.ecoflow.com/products/delta-pro-ultra) | 6,144Wh | 7,200W / 10,800W | 76.2 | $4,399 |
+| [EcoFlow DELTA Pro 3](/go/ecoflow-delta-pro-3) | 4,096Wh | 4,000W / 8,000W | 50.8 | $2,799 (sold out) |
+| [EcoFlow DELTA Pro Ultra](/go/ecoflow-delta-pro-ultra) | 6,144Wh | 7,200W / 10,800W | 76.2 | $4,399 |
 
 The BLUETTI AC70's 1,500W surge covers Honda's 1,200W Energy Star start-up figure with little room to spare. For an older or larger fridge, or if you are not sure what yours needs, a station with a published surge of 2,500W or more is the safer pick (our rule of thumb, not a maker figure).
 

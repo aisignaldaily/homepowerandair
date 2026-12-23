@@ -94,7 +94,7 @@ For comparison, a 22kW standby generator ran about $13,000 installed in our [who
 
 ## Who should skip a power station for home backup?
 
-Skip it if your heat is electric. A heat pump or electric furnace draws several kilowatts and would empty even the 6kWh DELTA Pro Ultra in a couple of hours. Look at a standby generator instead, or keep the station for the fridge and plan to heat one room another way.
+Skip it if your heat is electric. A heat pump or electric furnace draws several kilowatts and would empty even the 6kWh DELTA Pro Ultra in a couple of hours. Look at a standby generator instead, or keep the station for the fridge and plan to heat one room another way. A single mini split is the exception: a 12K unit draws about 900 W at 5°F ([hours by model](/guides/can-a-power-station-run-a-mini-split/)).
 
 Also skip it, or plan on a generator alongside it, if you're on a well pump with a 240V motor and lose power for days at a time, or if your area's outages regularly run past 24 hours with no sun for solar recharging. A station is a battery. When it's empty, it's empty.
 

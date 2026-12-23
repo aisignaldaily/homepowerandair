@@ -267,3 +267,25 @@ Live guides before this run: 23. Autocomplete was refused again (WebFetch permis
 ### Runner-ups
 - "standby generator maintenance cost" (pain gap 6), "how many solar panels do I need" (second Solar guide; link to today's pillar), "best air purifier for wildfire smoke", "mini split drain pan heater", "best dual fuel generator for home backup" (only with a propane derate angle).
 - Data follow-ups: Sylvane shows Aprilaire E070, Santa Fe Compact70 and Dri-Eaz PHD 200 backordered today; Santa Fe Advance90 discontinued at DoMyOwn.
+
+## 2026-12-23 (daily run, Wednesday: two new guides; site under 30 guides so no refresh slot yet)
+Live guides before this run: 25. Autocomplete refused again (WebFetch permission for suggestqueries.google.com withdrawn, unattended run). Both topics are stored wordings (CLAUDE.md standby generator list "standby generator maintenance"; daily topic list "can a power station or home battery run a mini split"); WebSearch shows live result pages for both.
+STALE BANK 2026-12-23: last Google + Bing autocomplete pull for this site was 2026-12-11/12 (one Google check Dec 17). Needs a fresh pull from Raheel's browser or the weekly review.
+
+### Published: "Standby Generator Maintenance Cost: DIY vs Dealer Plan" (home-backup)
+- Why: Dec 21 and Dec 22 runner-up, pain gap 6, Dec-Mar generator priority; supports the pillar (is-a-whole-house-generator-worth-it) and the Generac vs Kohler page, both now link here. Not a duplicate: those pages use one $350/yr maintenance line; this one breaks it down by maker schedule, kit and DIY vs dealer.
+- Top results read: Modernize (Aug 12, 2026: $150-400/visit, $250-600 plans, no sources), EcoFlow ten-year guide ($2,000-6,000, inconsistent tables, sells competing batteries), originalpricing.com (kit prices only), Angi/HomeAdvisor titles.
+- What they lack: maker intervals by brand, Generac's own conflicting schedules, kit contents and oil, battery price, what a long outage does to the hour intervals, DIY-and-warranty rules.
+- Our information gain: 8-unit table with interval, oil, kit, parts per year; what-each-maker-says table (Generac yearly vs 2 yr/200 h); 10-year DIY vs dealer math with chart; outage-hours section; couldn't-verify line.
+- Pain gap: 6 (failure to start, dealer waits, warranty disputes).
+
+### Published: "Can a Power Station Run a Mini Split? Hours by Model" (mini-splits)
+- Why: on the daily topic list, ties the power and mini split hubs, winter outage season, EcoFlow/BLUETTI /go/ links on 7 of 10 rows.
+- Top results read: Jackery blog (Sep 28, 2026: assumes 600-1,000 W, no heating draw, no 240V), PickHVAC wattage table (no start vs run split), OUKITEL (unsourced 3-5x surge claim), The Cool Down on an r/AskElectricians thread.
+- What they lack: heating draw at low temperature from a real submittal, 240V output column, hardwired-connection problem, cost per hour of heat, space heater comparison.
+- Our information gain: 10-station table with 240V column, hours at three loads and $ per hour of 5°F heat; chart against an 8-hour night; COP vs space heater math; couldn't-verify line.
+- Pain gaps: 2 (surge: inverter units soft-start, fixed-speed units don't), 19 (stations won't charge below 32°F). Candidate new gap: mini splits are hardwired, so owners can't plug in (one Reddit thread via The Cool Down; not added until a second brand/owner shows up).
+
+### Runner-ups
+- "how many solar panels do I need" (second Solar guide), "best air purifier for wildfire smoke", "mini split drain pan heater", "best dual fuel generator for home backup" (propane derate angle only), "whole house generator cost installed" (head term; only with dated quotes), "best sump pump battery backup system" (refresh angle vs existing sump guide).
+- Data follow-ups: Anker F3800 Plus and C2000 Gen 2 pages show no price today; DELTA Pro 3 new and refurbished both sold out; Kohler 20RCA kit GM118295 listed as discontinued at Norwall.

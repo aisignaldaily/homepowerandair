@@ -137,3 +137,7 @@ Awin 18 Dec: EcoFlow, AlorAir Crawlspace approved; BLUETTI US pending. Alorair t
 - Generac vs Kohler guide ends with "how to get 3 quotes" steps: the page to put an installer-quote box on first once a lead network (Kohler impact.com, Modernize, EnergySage) approves us.
 ## 2026-12-22: BLUETTI link click-tests
 All seven /go/bluetti* links click-tested on the live site (home, ac180, ac70, elite-200-v2, elite-400, apex-300, pioneer-na): each lands on the right bluettipower.com page with Awin tracking (utm_source=Awin, sv_campaign_id=3190435, awc).
+
+## 2026-12-23 (daily run)
+- Published "Can a Power Station Run a Mini Split?" with /go/ (Awin) links on 7 of 10 rows (EcoFlow and BLUETTI) and a cost-per-hour-of-heat column that points readers to the 2kWh tier (Elite 200 V2, DELTA 3 Max). Why: bridges mini split readers to commissionable power stations.
+- Published "Standby Generator Maintenance Cost" and linked it from the generator pillar and Generac vs Kohler page. Why: keeps generator buyers on site, and the dealer-plan section is a natural spot for installer lead gen once a network approves us.

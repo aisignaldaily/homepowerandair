@@ -24,7 +24,7 @@ The upfront part is the hard number to pin down, because the sources don't agree
 
 That's $13,019 before the first outage. Then add the running costs:
 
-- Maintenance: $350 a year, the middle of [ConsumerAffairs' $200 to $500](https://www.consumeraffairs.com/homeowners/is-a-whole-house-generator-worth-it.html).
+- Maintenance: $350 a year, the middle of [ConsumerAffairs' $200 to $500](https://www.consumeraffairs.com/homeowners/is-a-whole-house-generator-worth-it.html). Doing the oil change yourself cuts that to about $95 a year; see our [standby generator maintenance cost guide](/guides/standby-generator-maintenance-cost/).
 - Outage fuel: we assumed 24 hours of outages a year at half load. Generac lists 221 cubic feet per hour of natural gas or 2.53 gallons of propane at 50% load. At the [2025 US residential gas price of $15.23 per thousand cubic feet](https://www.eia.gov/dnav/ng/hist/n3010us3a.htm), that's about $81 a year. Propane at [$2.814 a gallon (EIA, week of Dec 7, 2026, before tax)](https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGal_w.htm) comes to about $171.
 - Weekly self-test: Generac's Quiet-Test runs 5 or 12 minutes. Nobody publishes fuel use for it, so we used the half-load figure for 12 minutes a week as a ceiling: about $35 a year on gas, $74 on propane.
 - Propane tank: $1,000, the middle of Cummins' $500 to $1,500 for a 250-gallon tank. Natural gas homes skip this.

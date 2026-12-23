@@ -104,7 +104,7 @@ The math: 6,000 heating degree days, our 155 BTU/h per degree heat loss, and 18.
 
 Halve the winter and you halve the gap. In a mild climate the $817 Leto is perfectly sensible, and paying extra for Hyperformance isn't.
 
-Heating a garage instead? The doors and slab change the answer, so use our [garage mini split guide](/guides/best-diy-mini-split-for-garage/). And if you're counting on it in an outage, check the voltage against the [power station size calculator](/power-station-size-calculator/) first, because most mid-size stations are 120V only.
+Heating a garage instead? The doors and slab change the answer, so use our [garage mini split guide](/guides/best-diy-mini-split-for-garage/). And if you're counting on it in an outage, check the voltage against the [power station size calculator](/power-station-size-calculator/) first, because most mid-size stations are 120V only. Our guide to [running a mini split on a power station](/guides/can-a-power-station-run-a-mini-split/) has the hours by model.
 
 ## Safety notes
 

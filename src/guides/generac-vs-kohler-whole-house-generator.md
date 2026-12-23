@@ -124,7 +124,7 @@ Generators make carbon monoxide. Generac says to keep units 5 ft from windows, d
 
 **Does a Generac come with a transfer switch?** Not at the list prices on Generac's site. Add about $916 for its 200A service-entrance switch, or ask for a model number that bundles one.
 
-**How long do Generac and Kohler generators last?** Neither maker publishes a lifespan. Both warranties stop at 5 years or 2,000 hours, so use that as the floor, and plan on yearly maintenance.
+**How long do Generac and Kohler generators last?** Neither maker publishes a lifespan. Both warranties stop at 5 years or 2,000 hours, so use that as the floor, and plan on yearly maintenance ([what that costs](/guides/standby-generator-maintenance-cost/)).
 
 **Is Generac Mobile Link free?** Basic status is free. Real-time alerts need Premium, $54.99 a year on the web or $74.99 in the app.
 

@@ -313,3 +313,25 @@ Data notes for writers:
 - Don't call the AC180 "in stock" or "$499" again without reading the page that day. Ten guides carried it; all now say $549 with a Dec 23 date.
 - Link EcoFlow and BLUETTI table rows through the existing /go/ links (19 in static/_redirects). On Dec 23 we swapped 16 plain maker links in seven older guides. The plain DELTA 3 and the AC200L have no /go/ link yet.
 - Jackery rows are untracked. Jackery US is on Awin (merchant 59183, 30-day cookie; Jackery's own page says "at least 5%"); it needs Raheel to request it.
+
+## 2026-12-24 (daily run, Thursday: two new guides; site under 30 guides so no refresh slot)
+Live guides before this run: 27. Autocomplete refused again (WebFetch permission for suggestqueries.google.com withdrawn, unattended run). Both topics are PRIORITY 1 and 2 from the Dec 23 weekly review (stored wordings, Bing Webmaster volumes); WebSearch shows live result pages for both.
+STALE BANK 2026-12-24: last Google + Bing autocomplete pull for this site was 2026-12-11/12. Needs a pull from Raheel's browser ("my computer is ON") or a session with WebFetch approval.
+
+### Published: "Best Dual Fuel Generator for Home Backup: Propane Math" (home-backup)
+- Why: weekly review priority 1; Bing "dual fuel generator" ~1.7K; generators are in stock when batteries aren't. Not a duplicate of the inverter guide: that one picks by 120V/240V and neutral; this one is open-frame-led and about propane (derate, tanks per day, cold vaporization, won't-start pattern, recalls).
+- Top results read: PopSci (Mar 2025, no prices), Outdoor Life (Jun 2024), PowerOutage.us (undated), Bob Vila (Nov 16, 2026, has derate and some 20 lb run times).
+- What they lack: dated prices, propane cost per hour, tanks per day, cold-weather vaporization limits, neutral type, 2026 recalls (Generac GP DF models Apr 16, Cummins P5000iDF Nov 12), owner propane-start problems.
+- Our information gain: 12-model table with propane watts and hours per 20 lb tank; tanks-per-day and Btu/h vs vaporization math (Flame Engineering, Kohler); 3-day fuel and 5-year cost table; owner-complaint pattern; recalls; couldn't-verify line.
+- Pain gaps: 9 (neutral) and new 20 (won't start on propane).
+
+### Published: "Best Air Purifier for Wildfire Smoke (and Power Shutoffs)" (air-purifiers)
+- Why: weekly review priority 2; air purifier is the biggest Bing term on the site (37.5K). Off-season for smoke, but the review chose it for volume and the page needs months to rank before summer. Site-fit angle: PSPS shutoffs and battery hours.
+- Top results read: HouseFresh (Jul 2026, strongest, measured CADR), Outdoor Life (Jan 2025), Bob Vila (Oct 2025), PopSci (May 2024). Consumer Reports paywalled.
+- What they lack: AHAM/EPA 2/3 math applied, yearly filter cost, any power-outage or PSPS guidance (EPA/CARB have none either), EPA's own DIY CADR numbers, carbon honesty.
+- Our information gain: 10-unit + DIY table with battery hours at top speed and filter cost; power station hours chart (top vs quiet speed); clean-room plan; owner-complaint pattern (smell stays, auto mode doesn't react); couldn't-verify line.
+- Pain gaps: 10 (filter bills), 13 (box room claims). Smell/auto-mode pattern is mostly Levoit owners plus the r/AirPurifiers FAQ and Smart Air data: not added to pain-gaps.md until a second brand's owners show up.
+
+### Runner-ups
+- "how many solar panels do I need" (priority 3), "best sump pump battery backup system" (spring-rain window), "mini split drain pan heater", "whole house generator cost installed" (needs dated quotes), "best air purifier for basement", "air purifier running cost".
+- Data follow-ups: Honeywell HPA300 discontinued on Honeywell's store (older air purifier guides list it; fix at refresh). Champion's Home Depot and Lowe's pages showed no prices this week. Gasoline: EIA page served a Nov 16 stored copy; we used $3.32 for Dec 21 via Advisor Perspectives.

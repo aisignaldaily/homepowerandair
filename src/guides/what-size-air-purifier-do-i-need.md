@@ -27,7 +27,7 @@ About two-thirds of the floor area, with an 8 ft ceiling. That's [AHAM's rule](h
 | Studio apartment | 20 x 22 ft, 440 sq ft | 294 | 440 |
 | Open-plan kitchen and living | 24 x 25 ft, 600 sq ft | 400 | 600 |
 
-Wildfire smoke gets a tougher rule: smoke CADR equal to the full square footage, as [Sylvane's sizing guide](https://www.sylvane.com/blogs/knowledge-center/air-purifier-room-size-calculator-guide) also puts it. If smoke season is the reason you're shopping, use that column.
+Wildfire smoke gets a tougher rule: smoke CADR equal to the full square footage, as [Sylvane's sizing guide](https://www.sylvane.com/blogs/knowledge-center/air-purifier-room-size-calculator-guide) also puts it. If smoke season is the reason you're shopping, use that column, and see our [wildfire smoke picks](/guides/best-air-purifier-for-wildfire-smoke/), which also work out battery hours for a power shutoff.
 
 Tall ceilings add air. AHAM just says to size up, so we scale it: a 10 ft ceiling needs 25% more. Our [air purifier room size calculator](/air-purifier-room-size-calculator/) does that and lists the models that clear your number.
 

@@ -109,7 +109,7 @@ Pick tri-fuel if your house has a gas line, because you won't be queuing at a ga
 
 Check the gas line first. Champion's [manual](https://www.championpowerequipment.com/wp-content/uploads/2025/09/201176-om-english.pdf) wants a dedicated line that delivers 135,000 BTU an hour, connected by a certified plumber. A Lowe's reviewer points out that a half-inch pipe may not keep up beyond 20 feet.
 
-Propane stores well but goes quickly. A 20 lb tank gives the iGen8200TFc 9.8 hours at quarter load.
+Propane stores well but goes quickly. A 20 lb tank gives the iGen8200TFc 9.8 hours at quarter load. Our [dual fuel generator guide](/guides/best-dual-fuel-generator-for-home-backup/) works out tanks per day and why a grill tank struggles at 0°F.
 
 ## Who should buy something else?
 

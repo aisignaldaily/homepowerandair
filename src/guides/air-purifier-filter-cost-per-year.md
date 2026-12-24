@@ -131,7 +131,7 @@ If you use them, check the fit (air leaking around the frame skips the filter en
 
 Easily, from a power station. At 8.5 watts, a 1,024Wh unit like the Jackery Explorer 1000 v2 works out to about 100 hours by our usual 85% math. Expect less in practice, because the station's own inverter uses power too, and at a load this small that overhead matters. Try it in the [outage run-time calculator](/outage-runtime-calculator/), or see [which power station to buy for home backup](/guides/best-power-station-for-home-backup/).
 
-If you plan to run a generator during smoke season, remember an air purifier with a particle filter does nothing about carbon monoxide.
+For smoke-season picks and hours on a power station, see the [best air purifier for wildfire smoke](/guides/best-air-purifier-for-wildfire-smoke/). If you plan to run a generator during smoke season, remember an air purifier with a particle filter does nothing about carbon monoxide.
 
 ## Who shouldn't buy one at all?
 

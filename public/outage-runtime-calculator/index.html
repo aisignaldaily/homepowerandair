@@ -83,7 +83,7 @@ gtag('js',new Date());gtag('config','G-TJW17R570G');
 <script>
 (function(){
 var DB={
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "notes": "Figures from each maker's own product page on the date checked. null = the page did not state it. Prices change often; show them 'as of' the date checked.",
   "products": [
     {
@@ -224,12 +224,17 @@ var DB={
       "noise": "45 dB in silent charging mode",
       "weight_lb": 22.5,
       "warranty_yr": 5,
-      "status": "in stock",
+      "status": "sold out (maker store)",
       "url": "https://www.bluettipower.com/products/ac70",
       "sources": [
         "https://www.bluettipower.com/products/ac70"
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-25",
+      "surge_note": "Power Lifting 2,000W is resistive loads only (maker)",
+      "delivered_wh": 690,
+      "delivered_source": "https://www.storagereview.com/review/bluetti-ac70-and-ac2a-portable-power-station-review",
+      "charge_min_f": 32,
+      "discharge_min_f": -4
     },
     {
       "id": "bluetti-ac200l",
@@ -462,12 +467,12 @@ var DB={
       "noise": "below 30 dB (maker)",
       "weight_lb": 9.5,
       "warranty_yr": 5,
-      "status": "some colors ship early January",
+      "status": "Deep/Light Gray ship early January; Blush Pink 2-5 business days",
       "url": "https://bluettipower.com/products/elite-30-v2-portable-power-station",
       "sources": [
         "https://bluettipower.com/products/elite-30-v2-portable-power-station"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "idle_w": 4.5
     },
     {
@@ -491,13 +496,14 @@ var DB={
       "weight_lb": 10.1,
       "warranty_yr": 3,
       "warranty_note": "2 years + 1 with registration",
-      "status": "sold out badge; pre-order, ships mid-January 2027 (page copy Dec 22)",
+      "status": "pre-order, ships mid-January 2027",
       "url": "https://us.ecoflow.com/products/river-520-gen-4",
       "sources": [
         "https://us.ecoflow.com/products/river-520-gen-4"
       ],
-      "checked": "2026-12-22",
-      "idle_w": 1
+      "checked": "2026-12-25",
+      "idle_w": 1,
+      "surge_note": "X-Boost 1,000W lowers voltage; not motor surge (maker)"
     },
     {
       "id": "mrcool-diy-select-12k-115v",
@@ -3735,6 +3741,355 @@ var DB={
       ],
       "note": "Levoit gives one CADR figure, not labelled smoke",
       "checked": "2026-12-24"
+    },
+    {
+      "id": "oukitel-p1000-plus",
+      "brand": "Oukitel",
+      "model": "P1000 Plus",
+      "category": "power-station",
+      "price": 429,
+      "regular_price": 699,
+      "wh": 1024,
+      "ac_w": 1800,
+      "surge_w": 3600,
+      "volts": "120V",
+      "chemistry": "LFP",
+      "cycles": "4,000 to 80%",
+      "ups_ms": "<10",
+      "ups_note": "1,400W backup output in UPS mode (maker)",
+      "ac_charge": "0-80% in 39 min, full about 0.85 h at 1,200W",
+      "solar_w": 500,
+      "noise": "29 dB under 500W (maker)",
+      "weight_lb": 26.46,
+      "warranty_yr": 2,
+      "warranty_note": "2 years + 1 extra year with subscription",
+      "status": "available, ships from US warehouse, 3-7 days",
+      "url": "https://oukitelpower.com/products/oukitel-p1000-plus-portable-power-station",
+      "sources": [
+        "https://oukitelpower.com/products/oukitel-p1000-plus-portable-power-station"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "bluetti-ac70p",
+      "brand": "BLUETTI",
+      "model": "AC70P",
+      "category": "power-station",
+      "price": 469,
+      "regular_price": null,
+      "wh": 864,
+      "ac_w": 1000,
+      "surge_w": 2000,
+      "surge_note": "Power Lifting 2,000W is resistive loads only (maker)",
+      "volts": "120V",
+      "chemistry": "LFP",
+      "cycles": "3,000+ to 80%",
+      "ups_ms": "20",
+      "ac_charge": "about 1.5-2 h at 950W",
+      "solar_w": 500,
+      "noise": "45 dB in silent charging mode",
+      "weight_lb": 22.5,
+      "warranty_yr": 5,
+      "status": "sold out",
+      "url": "https://www.bluettipower.com/products/bluetti-ac70p",
+      "sources": [
+        "https://www.bluettipower.com/products/bluetti-ac70p"
+      ],
+      "checked": "2026-12-25",
+      "charge_min_f": 32,
+      "discharge_min_f": -4
+    },
+    {
+      "id": "ecoflow-river-2-pro",
+      "brand": "EcoFlow",
+      "model": "RIVER 2 Pro",
+      "category": "power-station",
+      "price": 369,
+      "regular_price": 529,
+      "wh": 768,
+      "ac_w": 800,
+      "surge_w": null,
+      "surge_note": "X-Boost 1,600W lowers voltage; not motor surge (maker)",
+      "volts": "120V",
+      "chemistry": "LFP",
+      "cycles": "3,000 to 80%+",
+      "ups_ms": "<30",
+      "ac_charge": "0-100% in 70 min",
+      "solar_w": 220,
+      "noise": "up to 62 dB at high load (maker)",
+      "weight_lb": 18.2,
+      "warranty_yr": 5,
+      "status": "sold out; pre-order, ships late December",
+      "url": "https://us.ecoflow.com/collections/river-series/products/river-2-pro-portable-power-station",
+      "sources": [
+        "https://us.ecoflow.com/collections/river-series/products/river-2-pro-portable-power-station"
+      ],
+      "checked": "2026-12-25",
+      "delivered_wh": 600,
+      "delivered_source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-river-2-pro",
+      "charge_min_f": 32,
+      "discharge_min_f": 14
+    },
+    {
+      "id": "jackery-explorer-600-v2",
+      "brand": "Jackery",
+      "model": "Explorer 600 v2",
+      "category": "power-station",
+      "price": 499,
+      "regular_price": 499,
+      "wh": 640,
+      "ac_w": 500,
+      "surge_w": 1000,
+      "volts": "120V",
+      "chemistry": "LFP",
+      "cycles": "6,000+",
+      "ups_ms": "<=10",
+      "ac_charge": "about 100 min",
+      "solar_w": 200,
+      "noise": null,
+      "weight_lb": 14.11,
+      "warranty_yr": 5,
+      "warranty_note": "3 + 2 years",
+      "status": "sold out",
+      "url": "https://www.jackery.com/products/jackery-explorer-600-v2-portable-power-station",
+      "sources": [
+        "https://www.jackery.com/products/jackery-explorer-600-v2-portable-power-station"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "jackery-explorer-500-v2",
+      "brand": "Jackery",
+      "model": "Explorer 500 v2",
+      "category": "power-station",
+      "price": 399,
+      "regular_price": 399,
+      "wh": 512,
+      "ac_w": 500,
+      "surge_w": 1000,
+      "volts": "120V",
+      "chemistry": "LFP",
+      "cycles": "6,000 to 70%+",
+      "ups_ms": "<=20",
+      "ac_charge": "about 1.3 h",
+      "solar_w": 200,
+      "noise": "<=30 dB (maker)",
+      "weight_lb": 12.6,
+      "warranty_yr": 5,
+      "warranty_note": "3 + 2 years",
+      "idle_w": 12,
+      "status": "sold out (store page copy Dec 24)",
+      "url": "https://www.jackery.com/products/explorer-500-v2-series",
+      "sources": [
+        "https://www.jackery.com/products/explorer-500-v2-series",
+        "https://faq.jackery.com/hc/en-us/articles/52303620087963-Explorer-500-V2-Basic-Information"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "ecoflow-river-3",
+      "brand": "EcoFlow",
+      "model": "RIVER 3",
+      "category": "power-station",
+      "price": 249,
+      "regular_price": null,
+      "price_note": "from $249 on a listing card",
+      "wh": 245,
+      "ac_w": 300,
+      "surge_w": null,
+      "surge_note": "X-Boost 600W lowers voltage (maker)",
+      "volts": "120V",
+      "chemistry": null,
+      "ups_ms": "<20",
+      "noise": "<30 dB (maker)",
+      "status": "listed as new",
+      "url": "https://us.ecoflow.com/products/river-3-plus-wireless",
+      "sources": [
+        "https://us.ecoflow.com/products/river-3-plus-wireless"
+      ],
+      "checked": "2026-12-25",
+      "delivered_wh": 210,
+      "delivered_source": "https://www.storagereview.com/review/ecoflow-river-3-review"
+    },
+    {
+      "id": "qcells-qtron-blk-m-g2-430",
+      "brand": "Qcells",
+      "model": "Q.TRON BLK M-G2+ 430",
+      "category": "solar-panel",
+      "watts": 430,
+      "efficiency_pct": 22.0,
+      "area_sqft": 21.02,
+      "warranty_yr": 25,
+      "power_warranty": "90.58% at year 25",
+      "price": null,
+      "price_note": "no retail price published",
+      "url": "https://solartown.com/content/Qcells_Data_sheet_Q.TRON_BLK_M-G2.pdf",
+      "sources": [
+        "https://solartown.com/content/Qcells_Data_sheet_Q.TRON_BLK_M-G2.pdf"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "rec-alpha-pure-rx-470",
+      "brand": "REC",
+      "model": "Alpha Pure-RX 470",
+      "category": "solar-panel",
+      "watts": 470,
+      "efficiency_pct": 22.6,
+      "area_sqft": 22.41,
+      "warranty_yr": 20,
+      "power_warranty": "92% at year 25; 25-yr product via REC Certified installer",
+      "price": null,
+      "price_note": "no retail price published",
+      "url": "https://www.recgroup.com/sites/default/files/2026-03/DS_Alpha_Pure-RX_UL%20DC.pdf",
+      "sources": [
+        "https://www.recgroup.com/sites/default/files/2026-03/DS_Alpha_Pure-RX_UL%20DC.pdf"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "maxeon-spr-max6-440",
+      "brand": "Maxeon",
+      "model": "SPR-MAX6-440",
+      "category": "solar-panel",
+      "watts": 440,
+      "efficiency_pct": 22.8,
+      "area_sqft": 20.79,
+      "warranty_yr": 40,
+      "power_warranty": "98% year 1, max 0.25%/yr; 40-yr terms need registration and Maxeon Partner",
+      "price": null,
+      "price_note": "no retail price published",
+      "url": "https://public.files.energysage.com/LBSFT30-05zomcAlHBqCZw",
+      "sources": [
+        "https://public.files.energysage.com/LBSFT30-05zomcAlHBqCZw"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "canadian-solar-cs6r-440t",
+      "brand": "Canadian Solar",
+      "model": "TOPHiKu6 CS6R-440T",
+      "category": "solar-panel",
+      "watts": 440,
+      "efficiency_pct": 22.5,
+      "area_sqft": 21.02,
+      "warranty_yr": 12,
+      "power_warranty": "30-yr linear, <=1% year 1, <=0.4%/yr",
+      "price": null,
+      "price_note": "no retail price published",
+      "url": "https://cdn.enfsolar.com/z/pp/2024/11/ejh89b70h6911u/cs-datasheet-tophiku6-cs6r-t-v2-1-en-uni-9177.pdf",
+      "sources": [
+        "https://cdn.enfsolar.com/z/pp/2024/11/ejh89b70h6911u/cs-datasheet-tophiku6-cs6r-t-v2-1-en-uni-9177.pdf"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "silfab-prime-sil-430-qd",
+      "brand": "Silfab",
+      "model": "Prime SIL-430 QD",
+      "category": "solar-panel",
+      "watts": 430,
+      "efficiency_pct": 22.1,
+      "area_sqft": 20.99,
+      "warranty_yr": 25,
+      "power_warranty": "90.8% at year 25; product 12 yr, 25 with registration",
+      "price": null,
+      "price_note": "no retail price published",
+      "url": "https://public.files.energysage.com/yaHU3hGRN_pLS8CpFt0qiw",
+      "sources": [
+        "https://public.files.energysage.com/yaHU3hGRN_pLS8CpFt0qiw"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "jinko-jkm440n-54hl4r-b",
+      "brand": "Jinko",
+      "model": "Tiger Neo JKM440N-54HL4R-B",
+      "category": "solar-panel",
+      "watts": 440,
+      "efficiency_pct": 22.02,
+      "area_sqft": 21.51,
+      "warranty_yr": 25,
+      "power_warranty": "99% year 1, 0.40%/yr, 87.4% at year 30",
+      "price": null,
+      "price_note": "no retail price published",
+      "url": "https://www.jinkosolar.com/uploads/664b0f09/JKM430-455N-54HL4R-B-F8-EN.pdf",
+      "sources": [
+        "https://www.jinkosolar.com/uploads/664b0f09/JKM430-455N-54HL4R-B-F8-EN.pdf"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "trina-vertex-s-plus-445",
+      "brand": "Trina",
+      "model": "Vertex S+ NEG9RH.28 445",
+      "category": "solar-panel",
+      "watts": 445,
+      "efficiency_pct": 22.3,
+      "area_sqft": 21.51,
+      "warranty_yr": null,
+      "power_warranty": "1% year 1, 0.4%/yr, 87.4% at year 30; product warranty stated as both 15 and up to 25 yr",
+      "price": null,
+      "price_note": "no retail price published",
+      "url": "https://www-cdn.trinasolar.com/wwwstorage/sites/3/NEG9RH.28.pdf",
+      "sources": [
+        "https://www-cdn.trinasolar.com/wwwstorage/sites/3/NEG9RH.28.pdf"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "aptos-dna-120-mf10-440",
+      "brand": "Aptos",
+      "model": "DNA-120-MF10-440W",
+      "category": "solar-panel",
+      "watts": 440,
+      "efficiency_pct": 20.39,
+      "area_sqft": 23.23,
+      "warranty_yr": 30,
+      "power_warranty": "'30 year warranty'; power curve not readable",
+      "price": null,
+      "price_note": "no retail price published",
+      "url": "https://public.files.energysage.com/1uZhFBOlkvPrmtO71xnhpQ",
+      "sources": [
+        "https://public.files.energysage.com/1uZhFBOlkvPrmtO71xnhpQ"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "longi-lr7-54hgbb-440m",
+      "brand": "LONGi",
+      "model": "Hi-MO 7 LR7-54HGBB-440M",
+      "category": "solar-panel",
+      "watts": 440,
+      "efficiency_pct": 21.6,
+      "area_sqft": 21.97,
+      "warranty_yr": 25,
+      "power_warranty": "<1% year 1, 0.4%/yr, about 87.4% at year 30",
+      "price": null,
+      "price_note": "no retail price published",
+      "url": "https://cdnjs1.enf.com.cn/z/pp/2025/5/p0cmc612wh1w7m/hi-mo-7-lr-7-54-hgbb-440-460-m-v2-30-30-and-15frame-only-for.pdf",
+      "sources": [
+        "https://cdnjs1.enf.com.cn/z/pp/2025/5/p0cmc612wh1w7m/hi-mo-7-lr-7-54-hgbb-440-460-m-v2-30-30-and-15frame-only-for.pdf"
+      ],
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "sunpro-440w-bifacial",
+      "brand": "SunPro Power",
+      "model": "440W Bifacial",
+      "category": "solar-panel",
+      "watts": 440,
+      "efficiency_pct": 22.53,
+      "area_sqft": 21.49,
+      "warranty_yr": 15,
+      "power_warranty": "30-year power warranty, details not stated",
+      "price": 160.6,
+      "price_note": "Signature Solar, 10-panel minimum",
+      "url": "https://signaturesolar.com/sunpro-power-440w-bifacial-solar-panel/",
+      "sources": [
+        "https://signaturesolar.com/sunpro-power-440w-bifacial-solar-panel/"
+      ],
+      "checked": "2026-12-25"
     }
   ]
 }

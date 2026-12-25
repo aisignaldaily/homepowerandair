@@ -335,3 +335,26 @@ STALE BANK 2026-12-24: last Google + Bing autocomplete pull for this site was 20
 ### Runner-ups
 - "how many solar panels do I need" (priority 3), "best sump pump battery backup system" (spring-rain window), "mini split drain pan heater", "whole house generator cost installed" (needs dated quotes), "best air purifier for basement", "air purifier running cost".
 - Data follow-ups: Honeywell HPA300 discontinued on Honeywell's store (older air purifier guides list it; fix at refresh). Champion's Home Depot and Lowe's pages showed no prices this week. Gasoline: EIA page served a Nov 16 stored copy; we used $3.32 for Dec 21 via Advisor Perspectives.
+
+## 2026-12-25 (daily run, Friday: two new guides; 29 live before this run, so no refresh slot yet; Tue/Sat refresh slots start next week)
+Autocomplete refused again: WebFetch permission requests for suggestqueries.google.com and api.bing.com were not answered (unattended run); shell can't reach them. Both topics are stored wordings from the Dec 23 weekly review and the daily topic list; WebSearch shows live result pages for both.
+STALE BANK 2026-12-25: last Google + Bing autocomplete pull for this site was 2026-12-11/12. Needs a pull from Raheel's browser ("my computer is ON") or a session with WebFetch approval.
+
+### Published: "How Many Solar Panels Do I Need? Counts by State" (solar-generators)
+- Why: weekly review priority 3; second guide for the Solar hub (pillar solar-with-battery-vs-without now links here; this links to it and the solar payback calculator). Lead gen ending (3 quotes, no form).
+- Top results read: EnergySage (Oct 5, 2026: formula, 440W, ratio 1.1-1.6, CA and MA only, no shading or net metering), This Old House (May 28, 2026: 400W, ratio 1.2-1.4, no degradation, no 2026 credit status, no net metering), NerdWallet (hub page only, no content). Lowe's, Aurora, Angi titles seen.
+- What they lack: state-by-state counts from real usage, sun-class range with a primary source, panel models with roof area and year-25 output, net metering effect on sizing, tax credit status after 2025, payback with assumptions.
+- Our information gain: 13-row state table (EIA 2024 use and price) x three NREL ATB sun classes; 10-panel datasheet table with panels needed, roof area and year-25 guaranteed output; payback math ($2.62/W EnergySage H1 2026, no credit, 11.3 yr); owner-complaint pattern on output below estimate; couldn't-verify line; chart.
+- PVWatts note: NREL's API and PVWatts site are not reachable from this runner (proxy 403, WebFetch permission not answered), so production uses NREL ATB 2023 capacity factors by resource class (first-year DC, optimal tilt) and tells readers to run PVWatts. Re-run with PVWatts for a few cities when Raheel's browser is available.
+- Pain gap: none of the 20 fits rooftop sizing (they're about stations, generators, mini splits, dehumidifiers, purifiers). Added the owner pattern "output below the estimate" as a section (GBA 5 kW shaded string, MA 8 kW at 100°F, RI half a neighbor's output). Not added to pain-gaps.md: no panel or installer brands named, so it doesn't meet 2+ brands.
+- Tax credit re-checked today on the IRS OBBB FAQ: 25D not allowed for expenditures after Dec 31, 2025; install completed after that date counts as after.
+
+### Published: "Best Power Station Under $500 for Outages (In Stock?)" (power-stations)
+- Why: daily topic list ("best power station under $500"); gift-card week buyers; commissionable (BLUETTI and EcoFlow /go/ rows); not a duplicate of the under-$1,000 guide (that one starts at ~1kWh/$529 and is about 2kWh value). Under-$1,000 guide now links here.
+- Top results: not read in full this run (data collection took the time); the field is the usual "best budget power station" roundups without stock status, idle draw or surge-vs-lifting notes. Re-read top 3 at the first refresh.
+- Our information gain: 9-station table with stock status read Dec 25, usable Wh (tests or 85%), idle draw, fridge hours, CPAP nights, cost per usable kWh; surge vs Power Lifting/X-Boost explanation; ownership cost; couldn't-verify line; chart.
+- Pain gaps: 2 (surge; lifting and X-Boost don't start compressors) and 14 (idle draw on small stations).
+- Data notes: Oukitel P1000 Plus $429 available (re-read myself Dec 25; "2+1 year" warranty, 1,400W UPS-mode output); Anker C1000 Gen 2 and C800 Plus pages show no price (9to5Toys had C1000 Gen 2 at $530 Dec 23); RIVER 3 Plus has no US product page with a price; DJI Power 500 US store not reachable. Oukitel has no affiliate program in our notes: check Awin/Impact at the next review, since it's the only in-stock pick.
+
+### Runner-ups
+- "best sump pump battery backup system" (refresh angle on the existing sump comparison, spring-rain window), "mini split drain pan heater" (pain gap 18), "whole house generator cost installed" (needs dated quotes), "best air purifier for basement", "air purifier running cost", "net metering explained" (third Solar guide; not next to another solar guide).

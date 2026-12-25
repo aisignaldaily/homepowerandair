@@ -5,6 +5,7 @@
 Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
 
 ## Power stations
+- [Best Power Station Under $500 for Outages (In Stock?)](https://homepowerandair.com/guides/best-power-station-under-500/): The Oukitel P1000 Plus ($429, 1,024Wh, in stock on Dec 25) is the only station under $500 big enough to carry a fridge through a night. Nine models compared by fridge hours, CPAP nights, idle draw and real surge, with stock status from each maker's store.
 - [Best Portable Power Station Under $1,000 for Outages](https://homepowerandair.com/guides/best-portable-power-station-under-1000/): Eleven power stations under $1,000 ranked by hours of fridge time and price per delivered kWh, using published discharge tests where they exist, plus idle draw, motor surge and who can ship before a January storm.
 - [Best Power Station for Home Backup: What Size Runs a Day?](https://homepowerandair.com/guides/best-power-station-for-home-backup/): For most homes, a 3,000-4,000Wh power station with 3,600W+ surge and a transfer-switch option runs a fridge, Wi-Fi, lights and a gas furnace blower for 8-10 hours, or a full day without the furnace. 11 models compared on surge, 240V, switchover time, price per usable kWh and what's in stock.
 - [Quietest Power Station for a Bedroom: 12 dB Claims Checked](https://homepowerandair.com/guides/quietest-portable-power-station-for-bedroom/): Every maker says "whisper quiet", but only four say at what load and distance. Twelve power stations compared by noise claim, independent measurements, idle draw and overnight run time, with the one habit that matters more than the model.
@@ -22,6 +23,7 @@ Independent buying guides by Raheel, researched from maker specifications, price
 - [Is a Whole House Generator Worth It? The 10-Year Math vs a Home Battery](https://homepowerandair.com/guides/is-a-whole-house-generator-worth-it/): A 22kW standby generator costs about $13,000 installed and roughly $17,700 to $20,000 over 10 years. It's worth it if you lose power for days at a time or need heat, AC or a well pump through long outages. For a few hours a year, a home battery or power station costs less.
 
 ## Solar
+- [How Many Solar Panels Do I Need? Counts by State](https://homepowerandair.com/guides/how-many-solar-panels-do-i-need/): The average US home needs about 17 panels of 440W (a 7.5 kW system) to cover its 10,356 kWh a year, or 14 in the sunniest places and 22 in the cloudiest. Counts by state from EIA usage, ten panels compared by roof area and year-25 output, and the cost math.
 - [Solar With Battery vs Without: Is the Battery Worth It?](https://homepowerandair.com/guides/solar-with-battery-vs-without/): Without a battery, rooftop solar shuts off in a blackout. A battery adds $6,000 to $17,000 installed, never pays back under 1:1 net metering, and takes 13 to 19 years to pay back under California-style net billing. Buy one for outages, not for savings.
 
 ## Outage prep

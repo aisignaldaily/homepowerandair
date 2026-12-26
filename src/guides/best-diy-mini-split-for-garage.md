@@ -47,7 +47,7 @@ Get **115V if your garage only has standard outlets nearby and you want 12,000 B
 
 ## Can I really install a DIY mini split in my garage myself?
 
-Yes, the pre-charged MRCOOL DIY units are sold for homeowner installation: you mount the indoor and outdoor units, drill one wall hole, route the line set, tighten the quick-connect fittings and open the valves, with no vacuum pump or refrigerant gauges. The two traps owners run into:
+Yes, the pre-charged MRCOOL DIY units are sold for homeowner installation: you mount the indoor and outdoor units, drill one wall hole, route the line set, tighten the quick-connect fittings and open the valves, with no vacuum pump or refrigerant gauges. Pioneer and Senville can't say the same; see how their warranty rules differ in [MRCOOL DIY vs Pioneer vs Senville](/guides/mrcool-diy-vs-pioneer-vs-senville/). The two traps owners run into:
 
 - **Line set length.** Pre-charged line sets come in fixed lengths and can't be cut or shortened; cutting one releases refrigerant and can void the warranty ([AC Direct](https://www.acdirect.com/blog/mrcool-diy-installation-mistakes), [The Furnace Outlet](https://thefurnaceoutlet.com/blogs/hvac-tips/avoid-these-common-diy-mistakes-when-working-with-mrcool-pre-charged-linesets)). Measure the route, including the path down the wall to the outdoor unit, before you order.
 - "DIY" vs "Tech-Install" models. MRCOOL says its Tech-Install units are [not designed for self-installation](https://support.mrcool.com/hc/en-us/articles/36828528767892). Check the model name, and check each brand's warranty rules: they differ ([The Furnace Outlet's warranty explainer](https://thefurnaceoutlet.com/diy-mini-split-warranties-explained-can-self-installation-affect-your-coverage/)).

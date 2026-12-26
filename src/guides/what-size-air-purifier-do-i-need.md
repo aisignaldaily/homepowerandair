@@ -84,7 +84,7 @@ Noise is the one that quietly undoes the sizing. The four machines in our chart 
 
 ## Who should size differently, or not buy one?
 
-Skip it if the real trouble is damp or a musty smell. CADR measures particles only, and a [dehumidifier](/guides/best-crawl-space-dehumidifier-for-1500-sq-ft/) is the tool for moisture. An air purifier does nothing about carbon monoxide or a gas leak.
+Skip it if the real trouble is damp or a musty smell. CADR measures particles only, and a [dehumidifier](/guides/best-crawl-space-dehumidifier-for-1500-sq-ft/) is the tool for moisture. Our [basement air purifier guide](/guides/best-air-purifier-for-basement/) covers when you need both. An air purifier does nothing about carbon monoxide or a gas leak.
 
 If you're buying for asthma, allergies or any medical reason, ask your doctor what to look for. We compare published ratings and costs, not health results. During heavy smoke, follow your local air agency.
 

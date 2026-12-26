@@ -78,7 +78,7 @@ So don't buy an 18K "to be safe" for a tight 500 sq ft room.
 
 Only the MRCOOL DIY units here are sold for that. They come with a sealed, pre-charged line set that clicks together with no vacuum pump.
 
-You pay for the privilege. The Hyper Heat costs $1,169 more than the Pioneer Hyperformance. [Angi puts](https://angi.com/articles/how-much-does-it-cost-install-ductless-mini-split-ac.htm) single-zone labor at $300 to $2,000, so a fair installer quote can make the "pro" unit the cheaper job. Get a quote before you assume DIY saves money.
+You pay for the privilege. The Hyper Heat costs $1,169 more than the Pioneer Hyperformance. [Angi puts](https://angi.com/articles/how-much-does-it-cost-install-ductless-mini-split-ac.htm) single-zone labor at $300 to $2,000, so a fair installer quote can make the "pro" unit the cheaper job. Get a quote before you assume DIY saves money. Our [MRCOOL DIY vs Pioneer vs Senville comparison](/guides/mrcool-diy-vs-pioneer-vs-senville/) works out the break-even labor quote for each pairing.
 
 Two traps owners keep falling into:
 

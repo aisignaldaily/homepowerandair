@@ -358,3 +358,27 @@ STALE BANK 2026-12-25: last Google + Bing autocomplete pull for this site was 20
 
 ### Runner-ups
 - "best sump pump battery backup system" (refresh angle on the existing sump comparison, spring-rain window), "mini split drain pan heater" (pain gap 18), "whole house generator cost installed" (needs dated quotes), "best air purifier for basement", "air purifier running cost", "net metering explained" (third Solar guide; not next to another solar guide).
+
+## 2026-12-26 (daily run, Saturday: two new guides; 31 live before this run. Saturday refresh slot not used: the oldest guide is from Dec 11, 15 days old, and the refresh rule needs 30+ days)
+Autocomplete refused again: WebFetch permission for suggestqueries.google.com not answered (unattended run); shell can't reach it. Both topics are stored wordings: "MRCOOL DIY vs Pioneer vs Senville" from the daily topic list and pain gap 5's planned guide; "best air purifier for basement" from CLAUDE.md's air purifier long-tail list (Bing Webmaster demand check). WebSearch shows live result pages for both.
+STALE BANK 2026-12-26: last Google + Bing autocomplete pull for this site was 2026-12-11/12. Needs a pull from Raheel's browser ("my computer is ON") or a session with WebFetch approval.
+Why no generator or home battery guide today: checked "whole house generator cost installed" (the worth-it pillar already has the cost table and source disagreement), "Powerwall vs Enphase vs FranklinWH vs EcoFlow" (solar-with-battery-vs-without already compares 7 home batteries) and "can a power station run a whole house" (the home backup pillar covers it). All three would cannibalize. "best sump pump battery backup system" is also covered by the sump comparison (7 options). Next generator slot: "standby generator transfer switch explained" (whole-house vs essential-circuit ATS, service-rated, load shedding; the interlock guide covers portables only).
+
+### Published: "MRCOOL DIY vs Pioneer vs Senville: Warranty and Real Cost" (mini-splits)
+- Why: on the daily topic list and planned in pain gap 5; commissionable through MRCOOL DIY Direct, HVACDirect and Sylvane; heating season.
+- Top results read: AC Direct "MRCOOL DIY vs Pioneer" (seller of both, no sources, unsourced $3,150 DIY cost), Filterbuy "MRCOOL vs Senville" (Aug 27, 2026; sells its own split; break-even idea without sourced numbers; blank FAQ), AC Direct "vs Senville", PickHVAC DIY roundup (titles seen).
+- What they lack: dated prices, a warranty-rules table quoting each brand's own terms, Pioneer's one-week vs 90-day registration conflict, MRCOOL Easy Pro warranty conflict, break-even labor quote from sourced numbers, heat at 5°F from AHRI/ENERGY STAR, owner warranty-claim costs.
+- Our information gain: 8-system table (price + date, install, heat at 5°F, low temp, HSPF2, line set, warranty); "what each brand says" warranty table; break-even labor math (Angi $300-$2,000 + $250 circuit); HSPF2 running-cost example; owner-complaint pattern; couldn't-verify line; installed-cost chart.
+- Pain gaps: 5 (DIY install surprises: line set length, warranty rules), 12 (nameplate vs heat at 5°F), 18 (pan heater), new 21 (warranty covers parts, owners pay labor/refrigerant/shipping).
+
+### Published: "Best Air Purifier for Basement Rooms (and the Musty Smell)" (air-purifiers)
+- Why: air purifier is the biggest Bing term on the site (37.5K); "for basement" is in CLAUDE.md's long-tail list; ties the air purifier and dehumidifier hubs; Levoit (Vesync on Awin) and AlorAir (Awin, /go/) are commissionable.
+- Top results read: HouseFresh basement guide (Oct 29, 2026: strongest, measured; no humidity or dehumidifier discussion), RTINGS (paywalled, one pick visible), Family Handyman (May 2025: 10 picks, no carbon weights, filter or energy cost; only one dehumidifier mention).
+- What they lack: a problem table (damp, mold, radon vs purifier, with EPA quotes), basement-size column from the 2/3 rule, carbon weight, yearly filter + power cost, scrubber honesty (airflow is not CADR, 213W), "dehumidifier first" ordering.
+- Our information gain: 8-unit table with basement area, carbon, filters and power per year; problem/fix table; 3-year cost math; yearly cost chart; owner pattern (smell left after dehumidifying); couldn't-verify line.
+- Pain gaps: 10 (filter bills), 13 (box room claims at 1 ACH).
+- Money: new /go/alorair-cleanshield-550 (Awin, AlorAir mid 104549) for the scrubber row, recommended only for cleanup use.
+
+### Runner-ups
+- "standby generator transfer switch explained" (home-backup, next generator slot), "mini split drain pan heater" (pain gap 18; partly in the cold-climate guide), "air purifier running cost", "net metering explained" (third Solar guide), "Pioneer Hyperformance vs MRCOOL Hyper Heat" (if autocomplete shows it), "how to charge a power station during an outage" (outage-prep how-to).
+- Data follow-ups: MRCOOL Easy Pro warranty (Sylvane 3/5 vs MRCOOL support 1/2: ask MRCOOL); Blueair 211i Max CADR 435 (Blueair) vs 410 (Sylvane); Coway Airmega 400 both colors sold out on cowaymega.com; several Sylvane pages served Dec 23 stored copies.

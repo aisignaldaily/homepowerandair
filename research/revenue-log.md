@@ -176,3 +176,7 @@ Watch next week:
 - January restocks: DELTA Pro 3 (TBD), Apex 300 (early February), Elite 200 V2 and Elite 100 V2 (Jan 20), DELTA Pro Ultra (early January).
 - Full refreshes due: gas furnace (Dec 16), winter checklist (Dec 14), sump (Dec 12), fridge and CPAP (Dec 11). Several now carry mixed dates.
 - Needs Raheel: (1) Awin join request for Jackery US (59183): three of our top picks are Jackery and earn nothing. (2) One Chrome click on each of the six Dec 21 /go/ links to confirm Awin tracking on the landing URL. (3) A browser autocomplete pull; the bank is 11 days old.
+
+## 2026-12-26 (daily run)
+- Added /go/alorair-cleanshield-550 (Awin, AlorAir mid 104549, same publisher id as the existing AlorAir links) for the AlorAir CleanShield HEPA 550 row in the new basement air purifier guide. Why: AlorAir is approved on Awin at about 10%, and basement/crawl readers already reach us through the dehumidifier hub. The guide recommends it only for unfinished-basement cleanup (213W, 73.7 dBA measured by HouseFresh), not as a living-space purifier.
+- New MRCOOL vs Pioneer vs Senville comparison links retailers untracked (Sylvane, HVACDirect, P.C. Richard, WebstaurantStore). MRCOOL DIY Direct (4%), HVACDirect and Sylvane programs still need applying for; that needs Raheel. Once approved, swap these rows to /go/ links.

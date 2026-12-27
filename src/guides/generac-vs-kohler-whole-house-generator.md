@@ -122,7 +122,7 @@ Generators make carbon monoxide. Generac says to keep units 5 ft from windows, d
 
 **Is Kohler better than Generac?** On published terms, Kohler's RCAL gives more for a similar price: switch included, parts covered to year 5, free monitoring. Generac is cheaper at 14kW and 18kW, and the local dealer matters more than the brand.
 
-**Does a Generac come with a transfer switch?** Not at the list prices on Generac's site. Add about $916 for its 200A service-entrance switch, or ask for a model number that bundles one.
+**Does a Generac come with a transfer switch?** Not at the list prices on Generac's site. Add about $916 for its 200A service-entrance switch, or ask for a model number that bundles one. Our [transfer switch guide](/guides/standby-generator-transfer-switch/) compares nine switches.
 
 **How long do Generac and Kohler generators last?** Neither maker publishes a lifespan. Both warranties stop at 5 years or 2,000 hours, so use that as the floor, and plan on yearly maintenance ([what that costs](/guides/standby-generator-maintenance-cost/)).
 

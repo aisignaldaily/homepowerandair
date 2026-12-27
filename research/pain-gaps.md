@@ -36,6 +36,7 @@ Method: owner complaints that recur across several brands, from owner forums (DI
 
 ## 6. Standby generator service and failure-to-start (added 2026-12-12)
 - Evidence: recurring themes across recent ConsumerAffairs owner reviews of Generac (https://www.consumeraffairs.com/homeowners/generac-power-systems.html?page=2: failure to start or shut down in outages, weeks-long dealer and parts waits, warranty disputes, repair bills on top of maintenance plans) and Kohler (https://www.consumeraffairs.com/homeowners/kohler-generators.html?page=2: seized/failed engines in outages, slow dealer response, warranty refusals); detailed Kohler 14kW owner thread with missed self-tests and failed starts (https://forum.solar-electric.com/discussion/comment/421019); Generac 48kW owner thread "DOA, unable to repair" (https://www.tractorbynet.com/forums/goto/post?id=5822431). Review sites skew negative: a pattern, not a failure rate.
+- More evidence (2026-12-27): transfer switch that didn't move while the generator ran: Generac lists MLCB off, control wires 194/23 and three ATS fuses (https://support.generac.com/articles/Knowledge/Home-standby-generator-power-transfer-issues-Troubleshooting-the-Automatic-Transfer-Switch); owner threads https://www.tractorbynet.com/forums/threads/generac-running-but-no-power-in-house.453039/post-6300838 and https://www.garagejournal.com/forum/goto/post?id=9166254 (both Generac). Covered in standby-generator-transfer-switch.
 - What we do: in generator guides, an "owners complain about" section plus installer questions (who services it, response time, whether a maintenance plan is required for warranty); column ideas: warranty years/hours, transfer switch included.
 
 ## 7. Sump backup battery replacement and real runtime (added 2026-12-12)
@@ -91,6 +92,7 @@ Method: owner complaints that recur across several brands, from owner forums (DI
 
 ## 19. Power stations that won't charge below 32°F (added 2026-12-20)
 - Evidence (spec gap, not a proven owner pattern; owner forums could not be opened): 9 of 12 models checked stop charging at 32°F. Third-party pages disagree on which have battery heaters. EcoFlow's DELTA Pro Ultra manual describes automatic heating below 32°F. Jackery's HomePower 3600 Plus manual says -4°F while its store FAQ says 32°F.
+- More evidence (2026-12-27): all nine stations in how-to-charge-a-power-station-during-an-outage list a 32°F charge floor (EcoFlow/Jackery 32-113°F, BLUETTI/Anker 32-104°F); EcoFlow says bring it inside before charging (https://www.ecoflow.com/us/blog/portable-power-stations-cold-weather). Related unconfirmed pattern: stations refusing generator power (https://www.4wdtalk.com/forum/threads/champion-2000-watt-portable-inverter-generator-to-charge-jackery-1000.2961, https://diysolarforum.com/threads/help-i-dont-kno-what-im-doing-wrong.75461).
 - What we do: `charge_min_f` and `discharge_min_f` fields in products.json; say "charge it indoors" in every winter guide.
 
 ## 20. Dual fuel generators that won't start on propane (added 2026-12-24)

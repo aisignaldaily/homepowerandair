@@ -382,3 +382,26 @@ Why no generator or home battery guide today: checked "whole house generator cos
 ### Runner-ups
 - "standby generator transfer switch explained" (home-backup, next generator slot), "mini split drain pan heater" (pain gap 18; partly in the cold-climate guide), "air purifier running cost", "net metering explained" (third Solar guide), "Pioneer Hyperformance vs MRCOOL Hyper Heat" (if autocomplete shows it), "how to charge a power station during an outage" (outage-prep how-to).
 - Data follow-ups: MRCOOL Easy Pro warranty (Sylvane 3/5 vs MRCOOL support 1/2: ask MRCOOL); Blueair 211i Max CADR 435 (Blueair) vs 410 (Sylvane); Coway Airmega 400 both colors sold out on cowaymega.com; several Sylvane pages served Dec 23 stored copies.
+
+## 2026-12-27 (daily run, Sunday: two new guides; 33 live before this run, no refresh slot on Sundays)
+Autocomplete refused again: WebFetch permission for suggestqueries.google.com and api.bing.com not answered (unattended run). Maker product pages also needed approval, so maker specs came via WebSearch result links (many served as stored copies; dates noted in the guides).
+STALE BANK 2026-12-27: last Google + Bing autocomplete pull for this site was 2026-12-11/12. Needs a pull from Raheel's browser ("my computer is ON") or a session with WebFetch approval.
+
+### Published: "Standby Generator Transfer Switch: Types, Sizes and Cost" (home-backup)
+- Why: the next generator slot named on Dec 26 ("standby generator transfer switch explained"); stored both-engine wording "standby generator transfer switch" (CLAUDE.md Standby generators section); Dec-Mar generator priority. Not a duplicate: the interlock guide covers portables only.
+- Top results read: Norwall ATS buyer guide (2017, no prices, no install cost, no cross-brand compatibility), Sears Home Services and Ferguson titles seen, HomeGuide and Angi cost pages (ranges only, no model-level data).
+- What they lack: dated switch prices by model, SE vs non-SE price (Generac's SE version was cheaper at Home Depot), brand lock-in in each maker's words, load-management counts and module prices, downsizing math, the "running but no power" failure with Generac's own causes.
+- Our information gain: 9-switch table with "works with (maker's words)" and warranty; installed-cost table with sources; downsizing worked example ($1,550 gap 22kW vs 14kW minus $306 modules); owner-complaint pattern; couldn't-verify line; price chart.
+- Pain gap: 6 (standby failure on the day; switch didn't transfer). Owner threads are Generac only (TractorByNet, Garage Journal), so not a new pain gap.
+
+### Published: "How to Charge a Power Station During a Power Outage" (outage-prep)
+- Why: daily topic list wording; winter outage season; feeds the power-stations hub and the runtime calculator; commissionable rows (EcoFlow and BLUETTI /go/).
+- Top results read: positioniseverything (Oct 2026), UC Denver CIDE (undated), Lowe's how-to (Apr 2026), Anker "three best ways" (Jan 2025), Jackery generator FAQs (Oct/Dec 2026).
+- What they lack: per-model input table, the 32°F charge floor, generator rating vs station input, fuel cost per refill, winter solar math.
+- Our information gain: 9-station input table (wall/generator, solar, 12V, alternator, charge temp); time-to-full by method; generator fuel cost per refill (Honda EU2200i 0.3 gal/h, AAA $3.34 Dec 27); December vs June solar math (PVWatts peak sun hours via TheGreenWatt, our 75% factor); owner pattern (stations refusing generator power); couldn't-verify line; hours chart.
+- Pain gap: 19 (won't charge below 32°F). New evidence noted for generator-charging refusals (Jackery 1000 + Champion inverter on 4WDTalk; BLUETTI AC300 + 10kW dual fuel on DIY Solar Forum; several BLUETTI community titles unreadable). Not added as a pain gap yet: causes unconfirmed.
+- Couldn't verify: car idling gal/hour (ANL page blocked), Anker C1000/C2000 Gen 2 prices, EcoFlow alternator charger prices, Elite 200 V2 US price.
+
+### Runner-ups
+- "mini split drain pan heater" (pain gap 18), "air purifier running cost", "net metering explained" (third Solar guide), "best sump pump battery backup system" (refresh angle), "whole house generator cost installed" (needs dated quotes), "best alternator charger for power station" (new; check autocomplete first; Jackery $269, EcoFlow, Anker, BLUETTI Charger 1).
+- First Tue/Sat refresh slot becomes possible Jan 10 (oldest guides dated Dec 11).

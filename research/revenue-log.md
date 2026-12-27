@@ -180,3 +180,7 @@ Watch next week:
 ## 2026-12-26 (daily run)
 - Added /go/alorair-cleanshield-550 (Awin, AlorAir mid 104549, same publisher id as the existing AlorAir links) for the AlorAir CleanShield HEPA 550 row in the new basement air purifier guide. Why: AlorAir is approved on Awin at about 10%, and basement/crawl readers already reach us through the dehumidifier hub. The guide recommends it only for unfinished-basement cleanup (213W, 73.7 dBA measured by HouseFresh), not as a living-space purifier.
 - New MRCOOL vs Pioneer vs Senville comparison links retailers untracked (Sylvane, HVACDirect, P.C. Richard, WebstaurantStore). MRCOOL DIY Direct (4%), HVACDirect and Sylvane programs still need applying for; that needs Raheel. Once approved, swap these rows to /go/ links.
+
+## 2026-12-27 (daily run)
+- New transfer switch guide: HVACDirect (already on our mini split program list) sells the Briggs & Stratton 071270 ($883, in stock) and 071257 ($2,171). Rows link HVACDirect untracked; if HVACDirect approves us, swap those two rows to /go/ links. Generac and Kohler switches are mostly sold through dealers and Home Depot (no program in our notes).
+- New charging guide links Jackery's $269 DC-DC Alternator Charger untracked. Jackery US is on Awin (merchant 59183) and still needs Raheel's join request; once approved, the 1000 v2, 2000 v2 and alternator charger rows can become /go/ links. Possible follow-up topic: "best alternator charger for power station" (check autocomplete).

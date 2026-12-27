@@ -110,7 +110,7 @@ For a few weeks, usually. All winter, no, unless the garage stays above freezing
 
 Jackery allows the Explorer 1000 v2 down to -4°F for a month, but 32°F is the floor for anything longer. BLUETTI's floor for the Elite 200 V2 is 14°F. EcoFlow tells DELTA Pro 3 owners not to store below 14°F.
 
-The bigger risk is leaving it empty. A flat battery can't be charged until it's warm, and BLUETTI wants a fully drained Elite 200 V2 kept between 41°F and 95°F for six hours before charging. Store it partly charged, and bring it up to 100% indoors when a storm is forecast.
+The bigger risk is leaving it empty. A flat battery can't be charged until it's warm, and BLUETTI wants a fully drained Elite 200 V2 kept between 41°F and 95°F for six hours before charging. Store it partly charged, and bring it up to 100% indoors when a storm is forecast. For refilling it mid-outage from a generator, car or solar, see [how to charge a power station during an outage](/guides/how-to-charge-a-power-station-during-an-outage/).
 
 ## How do you use one during a winter outage?
 

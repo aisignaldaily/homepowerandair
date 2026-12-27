@@ -112,7 +112,7 @@ Fit is the other trap. Home Depot's Q&A for the Homeline kit has several "not co
 
 When all you need is the fridge, some lights and the router. Run heavy-duty outdoor cords from the generator and spend nothing on the panel.
 
-A furnace alone doesn't need a 10-circuit box either. A [single-circuit furnace switch](/guides/best-power-station-for-gas-furnace/) starts around $91. And if you're planning a permanently installed standby unit, skip both, because it comes with or needs an automatic switch. Our [whole house generator guide](/guides/is-a-whole-house-generator-worth-it/) has that math, and the [battery vs generator calculator](/battery-vs-generator-cost-calculator/) runs your own numbers.
+A furnace alone doesn't need a 10-circuit box either. A [single-circuit furnace switch](/guides/best-power-station-for-gas-furnace/) starts around $91. And if you're planning a permanently installed standby unit, skip both, because it comes with or needs an automatic switch; our [standby generator transfer switch guide](/guides/standby-generator-transfer-switch/) covers sizes, service-entrance rating and load management. Our [whole house generator guide](/guides/is-a-whole-house-generator-worth-it/) has that math, and the [battery vs generator calculator](/battery-vs-generator-cost-calculator/) runs your own numbers.
 
 ## How do you use an interlock without overloading the generator?
 

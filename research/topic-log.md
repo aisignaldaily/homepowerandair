@@ -405,3 +405,27 @@ STALE BANK 2026-12-27: last Google + Bing autocomplete pull for this site was 20
 ### Runner-ups
 - "mini split drain pan heater" (pain gap 18), "air purifier running cost", "net metering explained" (third Solar guide), "best sump pump battery backup system" (refresh angle), "whole house generator cost installed" (needs dated quotes), "best alternator charger for power station" (new; check autocomplete first; Jackery $269, EcoFlow, Anker, BLUETTI Charger 1).
 - First Tue/Sat refresh slot becomes possible Jan 10 (oldest guides dated Dec 11).
+
+## 2026-12-28 (daily run, Monday: two new guides; 35 live before this run, no refresh slot on Mondays)
+Autocomplete refused again: WebFetch permission for suggestqueries.google.com and api.bing.com not answered (unattended run). Many retailer pages also needed approval until found through WebSearch first.
+STALE BANK 2026-12-28: last Google + Bing autocomplete pull for this site was 2026-12-11/12. Needs a pull from Raheel's browser ("my computer is ON") or a session with WebFetch approval.
+Why these two: both are stored wordings on the daily topic list. Last run was home-backup + outage-prep, so today went to mini-splits and power-stations (different hubs; no generator or solar in a row). Solar ("net metering explained", "is solar worth it") is next in line for a solar slot.
+
+### Published: "Mini Split Running Cost per Month: Heating vs Cooling" (mini-splits)
+- Why: topic list wording "mini split running cost per month"; heating season; links the mini split calculator and the hub's sizing/cold-climate guides; commissionable rows (MRCOOL DIY Direct, Sylvane, HVACDirect).
+- Not a duplicate: the cold-climate guide compares fuels per million BTU; this one gives monthly bills by city and unit.
+- Top results read: PickHVAC (Jun 2025: $0.13/kWh, no sources, arithmetic slip), Filterbuy (May/Oct 2026: cooling only, 18.05¢, BTU/SEER2 as fixed draw), The Furnace Outlet (Nov 2026: single COP 2.5 all year, no standby).
+- What they lack: heating by climate and state rate, COP falling in cold, Region V HSPF2, standby and pan heater draw, space heater comparison, sources.
+- Our information gain: 12-city January table (NOAA 1991-2020 normals, EIA Sep 2026 state rates) with rated vs cold-snap COP vs space heater; 10-unit table with Region V HSPF2 where published; worked Chicago example; standby/heater owner pattern; yearly cost; couldn't-verify line; chart.
+- Pain gaps: 12 (nameplate vs cold performance), 18 (pan heater), new 22 (standby and heater draw).
+
+### Published: "EcoFlow vs Anker SOLIX vs BLUETTI vs Jackery (2026)" (power-stations)
+- Why: topic list wording; brand-vs-brand buying intent; EcoFlow and BLUETTI rows use /go/ links (Awin).
+- Top results read: Nerdbot (Sep 2026: Anker-focused, no prices or warranty), Entropy Survival (retailer, Oct 2026 prices, unsourced return rates), Dupple (Nov 2026: prices and warranty years, no UPS, noise, idle, app terms).
+- What they lack: stock on the day, warranty conditions (EcoFlow app registration, Jackery authorized-seller rule), UPS times, measured vs claimed noise, idle draw, tested usable capacity.
+- Our information gain: 9-model table with tested-or-85% usable Wh and price per usable kWh, stock and warranty in each maker's words; "what each brand promises" table; owner-complaint pattern; idle-draw cost to own; couldn't-verify line; chart.
+- Pain gaps: 1 (fan noise), 3 (UPS switchover), 4 (app dependence), 14 (idle draw).
+- Data notes: Anker product pages showed no prices again; used 9to5Toys Dec 23 sale prices (Anker deals page: sale Dec 15-28). Re-check Anker prices at the next review: the sale ends today, so the C1000/C2000 Gen 2 rows may jump to $700/$1,200.
+
+### Runner-ups
+- "net metering explained" (third Solar guide), "is solar worth it" (by state rate; reuse today's EIA table), "DIY mini split 110v vs 220v" (now easy: Region V and price data in products.json), "best alternator charger for power station", "mini split drain pan heater" (pain gap 18/22), "air purifier running cost".

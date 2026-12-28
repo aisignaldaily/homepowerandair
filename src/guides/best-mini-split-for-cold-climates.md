@@ -68,7 +68,7 @@ Not everyone agrees you need one. In [another thread](https://greenbuildingadvis
 
 Daikin's case is the one to watch. A retailer's Aurora page says the unit heats above 5°F as shipped, and [adding the pan heater](https://www.totalhomesupply.com/p/daikin-ftxv12avju9-rxt12avju9-12000-btu-20-0-seer2-aurora-series-heat-cool-single-zone-mini-split-system-r32-refrigerant) lets it go to -13°F. Get that in the quote.
 
-The heater does use power. One owner [measured about 2.4 kWh a day](https://www.greenbuildingadvisor.com/article/base-pan-heaters-for-heat-pumps) on an idle Mitsubishi near 30°F. Over 90 days that's about $39. We didn't find a maker's wattage to check it against.
+The heater does use power. One owner [measured about 2.4 kWh a day](https://www.greenbuildingadvisor.com/article/base-pan-heaters-for-heat-pumps) on an idle Mitsubishi near 30°F. Over 90 days that's about $39. We didn't find a maker's wattage to check it against. The whole monthly bill, standby included, is worked out by city in [mini split running cost per month](/guides/mini-split-running-cost-per-month/).
 
 ## Is a mini split cheaper to run than oil, propane or gas?
 

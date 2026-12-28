@@ -100,7 +100,7 @@ Skip it if your heat is electric. A heat pump or electric furnace draws several 
 
 Also skip it, or plan on a generator alongside it, if you're on a well pump with a 240V motor and lose power for days at a time, or if your area's outages regularly run past 24 hours with no sun for solar recharging. A station is a battery. When it's empty, it's empty.
 
-Renters and small apartments can go much smaller: the [CPAP guide](/guides/best-portable-power-station-for-cpap/) and [what size power station runs a refrigerator](/guides/what-size-power-station-to-run-a-refrigerator/) cover the 300-1,000Wh range.
+Choosing between brands rather than sizes? We put the four big ones side by side in [EcoFlow vs Anker SOLIX vs BLUETTI vs Jackery](/guides/ecoflow-vs-anker-solix-vs-bluetti-vs-jackery/), including warranty fine print. Renters and small apartments can go much smaller: the [CPAP guide](/guides/best-portable-power-station-for-cpap/) and [what size power station runs a refrigerator](/guides/what-size-power-station-to-run-a-refrigerator/) cover the 300-1,000Wh range.
 
 ## Does switchover time matter for home backup?
 

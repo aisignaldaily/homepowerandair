@@ -18,6 +18,8 @@ Researched from specs, prices and owner feedback, checked December 18, 2026. We 
 
 Only if the water has to go up. A standard dehumidifier drains by gravity, so the outlet (usually about knee height or lower) must sit above the drain. (Shopping for dust or smell instead of damp? That's a different machine: see the [best air purifier for a basement](/guides/best-air-purifier-for-basement/).)
 
+Not sure how many pints you need? [What size dehumidifier do I need for a basement](/guides/what-size-dehumidifier-for-basement/) has a table by square feet and dampness.
+
 Measure from the floor to the highest point the hose will cross. These are typical heights, so check yours:
 
 | Where the water goes | Climb from the floor | Pump needed? |

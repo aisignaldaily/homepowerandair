@@ -184,3 +184,8 @@ Watch next week:
 ## 2026-12-27 (daily run)
 - New transfer switch guide: HVACDirect (already on our mini split program list) sells the Briggs & Stratton 071270 ($883, in stock) and 071257 ($2,171). Rows link HVACDirect untracked; if HVACDirect approves us, swap those two rows to /go/ links. Generac and Kohler switches are mostly sold through dealers and Home Depot (no program in our notes).
 - New charging guide links Jackery's $269 DC-DC Alternator Charger untracked. Jackery US is on Awin (merchant 59183) and still needs Raheel's join request; once approved, the 1000 v2, 2000 v2 and alternator charger rows can become /go/ links. Possible follow-up topic: "best alternator charger for power station" (check autocomplete).
+
+## 2026-12-29 (daily run)
+- Corrected the dehumidifier calculator's capacity note: it said an old 70-pint is "roughly a newer 50-pint"; ENERGY STAR says 40-45, retailers say 50. Now shows both and links the new sizing guide. Why: a wrong conversion pushes readers to undersize, and undersized units are the top owner complaint we found (pain gap 23).
+- New sizing guide sends whole-home buyers to /go/alorair-hdi65s (Awin) as the cheapest low-temperature pick. Portable rows (Home Depot, Best Buy, Staples) are untracked; no program in our notes for Midea, Frigidaire, GE or hOmeLabs. Worth checking Awin/Impact for Midea US and hOmeLabs at the next review.
+- New solar pillar "is solar worth it" carries the honest 3-quote steps; it's the page to put an installer-quote box on once Solar.com, EnergySage or Modernize approves us (needs Raheel to apply).

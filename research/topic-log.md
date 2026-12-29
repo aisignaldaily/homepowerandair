@@ -429,3 +429,26 @@ Why these two: both are stored wordings on the daily topic list. Last run was ho
 
 ### Runner-ups
 - "net metering explained" (third Solar guide), "is solar worth it" (by state rate; reuse today's EIA table), "DIY mini split 110v vs 220v" (now easy: Region V and price data in products.json), "best alternator charger for power station", "mini split drain pan heater" (pain gap 18/22), "air purifier running cost".
+
+## 2026-12-29 (daily run, Tuesday: two new guides; 37 live before this run. Tuesday refresh slot not used: the oldest guide is from Dec 11, 18 days old, and the refresh rule needs 30+ days)
+Autocomplete refused again: WebFetch permission for suggestqueries.google.com and api.bing.com not answered (unattended run).
+STALE BANK 2026-12-29: last Google + Bing autocomplete pull for this site was 2026-12-11/12. Needs a pull from Raheel's browser ("my computer is ON") or a session with WebFetch approval.
+Why these two: last run was mini-splits + power-stations, so today went to Solar and Dehumidifiers. "is solar worth it" is a stored wording on the daily topic list and CLAUDE.md's Solar starter topics (the solar pillar the hub lacked); "what size dehumidifier do I need for a basement" follows CLAUDE.md's "sized by sq ft and pints/day" dehumidifier brief, and the sizing question shows on every top result page (Home Depot, Bob Vila, Homedit, Midea, Consumer Reports titles). No generator or home battery guide today: last generator guide was Dec 27.
+
+### Published: "Is Solar Worth It? Payback by State Without the Tax Credit" (solar-generators)
+- Why: solar hub pillar; lead-gen topic (honest 3-quote steps, no form); links the solar payback calculator, how-many-panels and battery guides (both now link back).
+- Top results read: EnergySage "solar still pays for itself" (Nov 21, 2025: 7-to-9-year payback quote, no state export rules, no dealer fees), SolarReviews worth-it (Oct 10, 2025: lease vs bill, assumes 5%/yr rate rises, no payback by state, no dealer fees), EnergySage "are solar panels worth it" titles; Solar.com NY page title.
+- What they lack: payback by state using export rules, cautious flat-rate math with assumptions shown, cash vs dealer-fee loan payback, PPA escalator math, installer bankruptcy advice, NC Dec 31 deadline.
+- Our information gain: 12-row state table (EIA Oct 2026 prices, NREL classes, export rule, value per kWh, payback at $2.62 and $3.38/W, 25-year net); assumptions list; dealer-fee worked example; PPA escalator example; owner/consumer complaint pattern; couldn't-verify line; payback chart.
+- Pain gap: new 24 (solar sales, dealer fees, bankruptcies).
+- Data notes: eia.gov blocked from this session; prices from fedratecalc mirror of Table 5.6.A (matches ElectricRates.org). IRS FAQ read at the "...-big-beautiful-bill-obbb" URL variant. Not verified: Georgia Power buyback rate (2023 page), Colorado rules, LA/WA export crediting, Duke's 2027 Residential Solar Choice value, IRS page on 48E lease deadlines.
+
+### Published: "What Size Dehumidifier Do I Need for a Basement?" (dehumidifiers)
+- Why: dehumidifier hub had no sizing guide (only pump, crawl space and cost guides); links the dehumidifier calculator (calculator now links back, and its old-vs-new pint note was corrected to show ENERGY STAR's 40-45 vs retailers' 50).
+- Top results read: Bob Vila (modified Jul 2025: Home Depot-style +4 pints per 500 sq ft rule, no test-change explanation, no cold-basement capacity, no running cost), Homedit (Jul 2023: RH-based chart to 1,200 sq ft, no old-vs-new, no costs), Home Depot guide (no table), Consumer Reports (paywalled).
+- What they lack: maker coverage claims vs damp-basement reality, old-vs-new pints with sources disagreeing, running cost by efficiency, temperature limits, owner sizing complaints.
+- Our information gain: sizing grid chart (GE 22/35/50 chart read by sq ft and dampness); "what each source says" old-vs-new table; 10-unit table with maker claim vs our very-damp fit; monthly cost by L/kWh; owner-complaint pattern; couldn't-verify line.
+- Pain gaps: new 23 (pint ratings and coverage claims), 15 (pump lift not stated), 8 (units dying around 3 years).
+
+### Runner-ups
+- "net metering explained" (second Solar guide; not next to today's), "DIY mini split 110v vs 220v", "best alternator charger for power station", "mini split drain pan heater" (pain gaps 18/22), "air purifier running cost", "whole house generator cost installed" (needs dated quotes), "best dehumidifier for a cold basement" (new idea from today's research: low-temp whole-home units vs portables below 41°F; check autocomplete first).

@@ -109,6 +109,8 @@ Here's the simple payback with our assumptions shown:
 
 $19,600 ÷ $1,739 a year = **11.3 years**. Panels lose 0.25% to 0.4% of output a year, which stretches that a little. Rising power prices would shorten it.
 
+Payback by state, export rules and loan fees are in [is solar worth it](/guides/is-solar-worth-it/).
+
 When solar won't pay off: heavy shade, a roof that needs replacing in the next ten years (removing and reinstalling panels costs real money), cheap power (Louisiana's 2024 average was 11.7 cents, which pushes our example past 15 years), low export credits, or a plan to move within a few years.
 
 ## Who shouldn't bother counting panels yet?

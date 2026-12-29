@@ -83,7 +83,7 @@ gtag('js',new Date());gtag('config','G-TJW17R570G');
 <script>
 (function(){
 var DB={
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": "Figures from each maker's own product page on the date checked. null = the page did not state it. Prices change often; show them 'as of' the date checked.",
   "products": [
     {
@@ -1143,14 +1143,16 @@ var DB={
       "min_temp_f": 40,
       "noise": "53 dB",
       "watts": 696,
-      "l_per_kwh": null,
+      "l_per_kwh": 2.1,
       "warranty": "5-year replacement, 1-year parts",
-      "url": "https://www.sylvane.com/collections/large-room-dehumidifiers/products/aprilaire-e070-70-pint-dehumidifier",
+      "url": "https://www.sylvane.com/products/aprilaire-e070-70-pint-dehumidifier",
       "sources": [
-        "https://www.sylvane.com/collections/large-room-dehumidifiers/products/aprilaire-e070-70-pint-dehumidifier"
+        "https://www.sylvane.com/products/aprilaire-e070-70-pint-dehumidifier",
+        "https://cdn.shopify.com/s/files/1/0271/2770/9753/files/aprilaire-e070-dehumidifier-specification-sheet-960.pdf"
       ],
-      "checked": "2026-12-22",
-      "status": "backordered (Sylvane)"
+      "checked": "2026-12-29",
+      "status": "backordered (Sylvane, Dec 29)",
+      "pints_73f": 53
     },
     {
       "id": "aprilaire-e080",
@@ -1192,12 +1194,13 @@ var DB={
       "watts": 580,
       "l_per_kwh": 1.96,
       "warranty": "5 yr complete + 6 yr component",
-      "url": "https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/santa-fe-compact70-dehumidifier",
+      "url": "https://www.sylvane.com/products/santa-fe-compact70-dehumidifier",
       "sources": [
         "https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/santa-fe-compact70-dehumidifier"
       ],
-      "checked": "2026-12-22",
-      "status": "backordered (Sylvane)"
+      "checked": "2026-12-29",
+      "status": "backordered (Sylvane, Dec 29)",
+      "pints_65f": 43.7
     },
     {
       "id": "dri-eaz-phd-200",
@@ -1240,9 +1243,13 @@ var DB={
       "warranty": "AlorAir: 6-yr limited; Sylvane: 1/3/5 yr",
       "url": "https://alorair.com/product/alorair-sentinel-hdi65s",
       "sources": [
-        "https://alorair.com/product/alorair-sentinel-hdi65s"
+        "https://alorair.com/product/alorair-sentinel-hdi65s",
+        "https://www.sylvane.com/collections/dehumidifiers/products/alorair-sentinel-55-pint-crawl-space-basement-dehumidifier-pump-1300-square-feet-black",
+        "https://www.energystar.gov/productfinder/product/certified-dehumidifiers/details/4005597/export/pdf"
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-29",
+      "energy_star_ief": 2.08,
+      "price_note": "AlorAir store $604.53 (list $755.66); Sylvane $755, Dec 29"
     },
     {
       "id": "alorair-sentinel-hd55s",
@@ -3009,24 +3016,28 @@ var DB={
       "id": "midea-cube-50-pump",
       "brand": "Midea",
       "model": "Cube 50 with pump (MAD50PS1QWT)",
-      "price": 269.99,
-      "price_note": "\"from\" price at Sylvane, pump optional",
-      "coverage_sqft": null,
+      "price": null,
+      "price_note": "Home Depot shows price only in cart, Dec 29",
+      "coverage_sqft": 4500,
       "pump": "built in, lift not stated",
       "url": "https://www.midea.com/us/store/cooling-and-heating/dehumidifiers/midea-cube-50-pt-dehumidifier-for-basement--room--or-garage---co.mad50ps1qwt",
       "sources": [
-        "https://www.sylvane.com/products/danby-white-50-pint-energy-star-dehumidifier"
+        "https://www.homedepot.com/p/Midea-50-pt-4500-sq-ft-Cube-Smart-Dehumidifier-in-White-with-Pump-3X-More-Water-Capacity-Energy-Star-Most-Efficient-MAD50PS1QWT/326885726",
+        "https://www.energystar.gov/productfinder/product/certified-dehumidifiers/details/4512371/export/pdf",
+        "https://www.midea.com/us/store/cooling-and-heating/dehumidifiers/midea-cube-50-pt-dehumidifier-for-basement--room--or-garage---co.MAD50PS1QWT"
       ],
       "category": "dehumidifier",
-      "pints_day": 50,
+      "pints_day": 49.67,
       "pints_rating": "65°F DOE portable test",
       "min_temp_f": null,
-      "noise": null,
+      "noise": "as low as 42 dB",
       "watts": null,
       "l_per_kwh": null,
       "warranty": "1 yr",
       "regular_price": null,
-      "checked": "2026-12-18"
+      "checked": "2026-12-29",
+      "energy_star_ief": 2.01,
+      "coverage_note": "Midea page also says 1,500 sq ft"
     },
     {
       "id": "midea-easydry-50-pump",
@@ -4400,6 +4411,149 @@ var DB={
         "https://www.jackery.com/products/jackery-dc-dc-alternator-charger"
       ],
       "checked": "2026-12-27"
+    },
+    {
+      "id": "frigidaire-fhdp5033w1",
+      "brand": "Frigidaire",
+      "model": "FHDP5033W1",
+      "category": "dehumidifier",
+      "price": 279,
+      "regular_price": null,
+      "pints_day": 50,
+      "pints_rating": "65°F DOE portable test (not stated on page)",
+      "coverage_sqft": 4500,
+      "pump": "built in, lift not stated",
+      "min_temp_f": null,
+      "noise": "49/51.5 dB",
+      "watts": 593,
+      "l_per_kwh": 1.8,
+      "warranty": "1 yr parts and labor",
+      "url": "https://www.homedepot.com/p/Frigidaire-50-pt-4500-sq-ft-Dehumidifier-in-White-with-Pump-and-Bucket-FHDP5033W1/332606261",
+      "sources": [
+        "https://www.homedepot.com/p/Frigidaire-50-pt-4500-sq-ft-Dehumidifier-in-White-with-Pump-and-Bucket-FHDP5033W1/332606261",
+        "https://www.sylvane.com/cdn/shop/files/spec-sheet-frigidaire-high-humidity-50-pint-energy-star-dehumidifier-with-pump.pdf"
+      ],
+      "price_note": "Home Depot, stored copy of Dec 1",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "midea-cube-20",
+      "brand": "Midea",
+      "model": "Cube 20 (MAD20S1QWT)",
+      "category": "dehumidifier",
+      "price": 189.99,
+      "regular_price": null,
+      "pints_day": 20,
+      "pints_rating": "65°F DOE portable test",
+      "coverage_sqft": 500,
+      "coverage_note": "title 500 sq ft, specs 1,500",
+      "pump": "no (hose drain)",
+      "min_temp_f": 41,
+      "noise": "45 dB",
+      "watts": null,
+      "l_per_kwh": null,
+      "warranty": "2 yr limited",
+      "url": "https://www.homedepot.com/p/Midea-20-pt-Coverage-area-500-sq-ft-CUBE-Dehumidifier-in-White-with-Pump-ENERGY-STAR-MOST-EFFICIENT-for-basement-or-bedroom-MAD20S1QWT/320468284",
+      "sources": [
+        "https://www.homedepot.com/p/Midea-20-pt-Coverage-area-500-sq-ft-CUBE-Dehumidifier-in-White-with-Pump-ENERGY-STAR-MOST-EFFICIENT-for-basement-or-bedroom-MAD20S1QWT/320468284"
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ge-apel50lz",
+      "brand": "GE",
+      "model": "APEL50LZ",
+      "category": "dehumidifier",
+      "price": 306.9,
+      "regular_price": null,
+      "pints_day": 50,
+      "pints_rating": "65°F DOE portable test",
+      "coverage_sqft": 4500,
+      "coverage_note": "Home Depot URL says up to 1,500 sq ft",
+      "pump": "built in, lift not stated",
+      "min_temp_f": 41,
+      "noise": null,
+      "watts": null,
+      "l_per_kwh": null,
+      "warranty": null,
+      "url": "https://www.homedepot.com/p/GE-50-pt-per-Day-Dehumidifier-for-Wet-Rooms-up-to-1500-sq-ft-with-Pump-ENERGY-STAR-APEL50LZ/312405825",
+      "sources": [
+        "https://www.homedepot.com/p/GE-50-pt-per-Day-Dehumidifier-for-Wet-Rooms-up-to-1500-sq-ft-with-Pump-ENERGY-STAR-APEL50LZ/312405825",
+        "https://www.geappliances.com/appliance/GE-ENERGY-STAR-50-Pint-Portable-Dehumidifier-with-Built-in-Pump-for-Wet-Spaces-APEL50LZ",
+        "https://products.geappliances.com/appliance/gea-support-search-content?contentId=54"
+      ],
+      "status": "GE says no longer manufactured; GE.com clearance $130",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "homelabs-hme021006n",
+      "brand": "hOmeLabs",
+      "model": "HME021006N 50-pint with pump",
+      "category": "dehumidifier",
+      "price": 299.99,
+      "regular_price": null,
+      "pints_day": 50,
+      "pints_rating": "not stated",
+      "coverage_sqft": 4000,
+      "coverage_note": "page also says 3,500",
+      "pump": "built in, 16.4 ft hose",
+      "min_temp_f": null,
+      "noise": "53 dB",
+      "watts": null,
+      "l_per_kwh": null,
+      "energy_star": false,
+      "warranty": "1 yr parts",
+      "url": "https://www.bestbuy.com/product/homelabs-50-pint-dehumidifier-with-pump-for-up-to-4000-sq-ft-rooms-white/J3GTVCGX95",
+      "sources": [
+        "https://www.bestbuy.com/product/homelabs-50-pint-dehumidifier-with-pump-for-up-to-4000-sq-ft-rooms-white/J3GTVCGX95"
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "honeywell-tpfit50pwk",
+      "brand": "Honeywell",
+      "model": "TPFIT50PWK",
+      "category": "dehumidifier",
+      "price": 389.99,
+      "regular_price": null,
+      "pints_day": 50,
+      "pints_rating": "65°F DOE portable test",
+      "coverage_sqft": 4000,
+      "pump": "built in, 15 ft",
+      "min_temp_f": null,
+      "noise": "51 dB",
+      "watts": null,
+      "l_per_kwh": null,
+      "energy_star": true,
+      "warranty": "1 yr limited",
+      "url": "https://staples.com/honeywell-energy-star-50-pint-portable-dehumidifier-2-speed-covers-up-to-4-000-sq-ft-white-tpfit50pwk/product_IM1NU5883",
+      "sources": [
+        "https://staples.com/honeywell-energy-star-50-pint-portable-dehumidifier-2-speed-covers-up-to-4-000-sq-ft-white-tpfit50pwk/product_IM1NU5883"
+      ],
+      "status": "out of stock at Staples, Dec 29",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "black-decker-bd50pmwsa",
+      "brand": "BLACK+DECKER",
+      "model": "BD50PMWSA",
+      "category": "dehumidifier",
+      "price": 329.99,
+      "regular_price": null,
+      "pints_day": 50,
+      "pints_rating": "not stated",
+      "coverage_sqft": null,
+      "pump": "built in, 16 ft hose",
+      "min_temp_f": null,
+      "noise": null,
+      "watts": null,
+      "l_per_kwh": null,
+      "warranty": null,
+      "url": "https://www.homedepot.com/p/BLACK-DECKER-50-Pint-Portable-Dehumidifier-With-Bucket-and-Built-in-Pump-BD50PMWSA/316379089",
+      "sources": [
+        "https://www.homedepot.com/p/BLACK-DECKER-50-Pint-Portable-Dehumidifier-With-Bucket-and-Built-in-Pump-BD50PMWSA/316379089"
+      ],
+      "checked": "2026-12-29"
     }
   ]
 };var $=function(i){return document.getElementById(i)};

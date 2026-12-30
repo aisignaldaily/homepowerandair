@@ -66,7 +66,7 @@ gtag('js',new Date());gtag('config','G-TJW17R570G');
 <p class="calc-note" id="ps-note"></p>
 </div>
 <h2>Power stations that fit this load</h2>
-<p>From our product database (prices and specs checked on the date shown). A model is listed when its continuous AC output covers your running watts and its surge rating (or continuous output, when no surge is published) covers the start-up peak.</p>
+<p>From our product database (prices and specs checked on the date shown). A model is listed when its continuous AC output covers your running watts and its surge rating (or continuous output, when no surge is published) covers the start-up peak. The small line under each name is the stock note from the maker's page on the date we read it; many models are on pre-order this winter, so check the ship date before you count on one for a storm. EcoFlow and BLUETTI links are affiliate links (we may earn a commission at no cost to you); the rest go straight to the maker.</p>
 <div class="table-wrap"><table id="ps-table"><thead><tr><th>Model</th><th>Battery (Wh)</th><th>AC output / surge (W)</th><th>Hours at your load</th><th>Price checked</th></tr></thead><tbody></tbody></table></div>
 <h2>How the calculator works</h2>
 <ul>
@@ -113,14 +113,16 @@ var DB={
       "url": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station",
       "sources": [
         "https://us.ecoflow.com/products/delta-3-plus-portable-power-station",
-        "https://hvacdirect.com/media/pdf/EcoFlow_DELTA_3_Plus_User_Manual.pdf"
+        "https://hvacdirect.com/media/pdf/EcoFlow_DELTA_3_Plus_User_Manual.pdf",
+        "https://us.ecoflow.com/collections/delta-series?view=new-filters-26"
       ],
-      "checked": "2026-12-28",
+      "checked": "2026-12-30",
       "delivered_wh": 910,
       "delivered_source": "https://www.storagereview.com/review/ecoflow-delta-3-plus-review",
       "discharge_min_f": 14,
       "charge_min_f": 32,
-      "car_port": "no 12V input; 800W Alternator Charger add-on, full in 1.3 h"
+      "car_port": "no 12V input; 800W Alternator Charger add-on, full in 1.3 h",
+      "go": "/go/ecoflow-delta-3-plus"
     },
     {
       "id": "anker-solix-c1000",
@@ -168,12 +170,12 @@ var DB={
       "weight_lb": 23.8,
       "warranty_yr": 5,
       "warranty_note": "page says both 5 years and 3+2",
-      "status": "in stock (maker, Dec 28 copy)",
+      "status": "add to cart live, Dune White marked in stock (maker, Dec 30)",
       "url": "https://www.jackery.com/products/jackery-explorer-1000-v2",
       "sources": [
         "https://www.jackery.com/products/jackery-explorer-1000-v2"
       ],
-      "checked": "2026-12-28",
+      "checked": "2026-12-30",
       "delivered_wh": 910,
       "delivered_source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-delta-3",
       "discharge_min_f": 14,
@@ -210,7 +212,8 @@ var DB={
       "delivered_source": "https://www.storagereview.com/review/bluetti-ac180-portable-power-station-review",
       "discharge_min_f": -4,
       "charge_min_f": 32,
-      "car_port": "12/24V, 12-12.5 h at 100W"
+      "car_port": "12/24V, 12-12.5 h at 100W",
+      "go": "/go/bluetti-ac180"
     },
     {
       "id": "bluetti-ac70",
@@ -241,7 +244,8 @@ var DB={
       "delivered_wh": 690,
       "delivered_source": "https://www.storagereview.com/review/bluetti-ac70-and-ac2a-portable-power-station-review",
       "charge_min_f": 32,
-      "discharge_min_f": -4
+      "discharge_min_f": -4,
+      "go": "/go/bluetti-ac70"
     },
     {
       "id": "bluetti-ac200l",
@@ -352,7 +356,8 @@ var DB={
         "https://us.ecoflow.com/products/delta-pro-3-portable-power-station"
       ],
       "checked": "2026-12-23",
-      "v240": "NEMA 6-20R and L14-30R; 120V and 240V can't run at the same time (maker FAQ)"
+      "v240": "NEMA 6-20R and L14-30R; 120V and 240V can't run at the same time (maker FAQ)",
+      "go": "/go/ecoflow-delta-pro-3"
     },
     {
       "id": "ecoflow-delta-pro-ultra",
@@ -393,7 +398,8 @@ var DB={
       "discharge_min_f": -4,
       "charge_min_f": -4,
       "battery_heater": "automatic below 32F; charging heat needs 250W+ input",
-      "v240": "one 120/240V 30A port"
+      "v240": "one 120/240V 30A port",
+      "go": "/go/ecoflow-delta-pro-ultra"
     },
     {
       "id": "anker-solix-f3800-plus",
@@ -484,7 +490,8 @@ var DB={
         "https://bluettipower.com/products/elite-30-v2-portable-power-station"
       ],
       "checked": "2026-12-25",
-      "idle_w": 4.5
+      "idle_w": 4.5,
+      "go": "/go/bluetti-elite-30-v2"
     },
     {
       "id": "ecoflow-river-520-gen4",
@@ -514,7 +521,8 @@ var DB={
       ],
       "checked": "2026-12-25",
       "idle_w": 1,
-      "surge_note": "X-Boost 1,000W lowers voltage; not motor surge (maker)"
+      "surge_note": "X-Boost 1,000W lowers voltage; not motor surge (maker)",
+      "go": "/go/ecoflow-river-520-gen4"
     },
     {
       "id": "mrcool-diy-select-12k-115v",
@@ -1038,7 +1046,8 @@ var DB={
       "delivered_wh": 1910,
       "delivered_source": "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review",
       "discharge_min_f": -4,
-      "charge_min_f": 32
+      "charge_min_f": 32,
+      "go": "/go/bluetti-elite-200-v2"
     },
     {
       "id": "bluetti-apex-300",
@@ -1064,7 +1073,8 @@ var DB={
         "https://www.bluettipower.com/pages/Apex300-home-backup-power"
       ],
       "checked": "2026-12-23",
-      "v240": "one unit, 120V and 240V at once (maker)"
+      "v240": "one unit, 120V and 240V at once (maker)",
+      "go": "/go/bluetti-apex-300"
     },
     {
       "id": "jackery-explorer-3000-v2",
@@ -1259,7 +1269,8 @@ var DB={
       ],
       "checked": "2026-12-29",
       "energy_star_ief": 2.08,
-      "price_note": "AlorAir store $604.53 (list $755.66); Sylvane $755, Dec 29"
+      "price_note": "AlorAir store $604.53 (list $755.66); Sylvane $755, Dec 29",
+      "go": "/go/alorair-hdi65s"
     },
     {
       "id": "alorair-sentinel-hd55s",
@@ -2409,9 +2420,11 @@ var DB={
       "solar_w": null,
       "ac_charge": null,
       "sources": [
-        "https://us.ecoflow.com/products/delta-3000-gen4"
+        "https://us.ecoflow.com/products/delta-3000-gen4",
+        "https://us.ecoflow.com/collections/delta-series?view=new-filters-26"
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-30",
+      "go": "/go/ecoflow-delta-3000-gen4"
     },
     {
       "id": "bluetti-elite-400",
@@ -2438,7 +2451,8 @@ var DB={
       "sources": [
         "https://www.bluettipower.com/products/elite-400-portable-power-station"
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-16",
+      "go": "/go/bluetti-elite-400"
     },
     {
       "id": "jackery-homepower-3600-pro-max",
@@ -2858,7 +2872,8 @@ var DB={
       "model": "DELTA 3 Classic",
       "url": "https://us.ecoflow.com/products/delta-3-classic-portable-power-station",
       "sources": [
-        "https://us.ecoflow.com/products/delta-3-classic-portable-power-station"
+        "https://us.ecoflow.com/products/delta-3-classic-portable-power-station",
+        "https://us.ecoflow.com/collections/delta-series?view=new-filters-26"
       ],
       "category": "power-station",
       "volts": "120V",
@@ -2877,7 +2892,8 @@ var DB={
       "warranty_yr": 5,
       "warranty_note": "3 standard + 2 with app registration",
       "status": "pre-order on product page; $529 on category page",
-      "checked": "2026-12-23"
+      "checked": "2026-12-30",
+      "go": "/go/ecoflow-delta-3-classic"
     },
     {
       "id": "ecoflow-delta-3",
@@ -2885,7 +2901,8 @@ var DB={
       "model": "DELTA 3",
       "url": "https://us.ecoflow.com/products/delta-3-portable-power-station",
       "sources": [
-        "https://us.ecoflow.com/products/delta-3-portable-power-station"
+        "https://us.ecoflow.com/products/delta-3-portable-power-station",
+        "https://us.ecoflow.com/collections/delta-series?view=new-filters-26"
       ],
       "category": "power-station",
       "volts": "120V",
@@ -2902,10 +2919,10 @@ var DB={
       "noise": "<30 dB at 600W, <40 dB at 1,200W",
       "weight_lb": 27.6,
       "warranty_yr": 5,
-      "status": "pre-order, mid to late December",
+      "status": "orders from Dec 28 ship mid-January (EcoFlow category page, Dec 30)",
       "delivered_wh": 870,
       "delivered_source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-delta-3",
-      "checked": "2026-12-19"
+      "checked": "2026-12-30"
     },
     {
       "id": "ecoflow-delta-3-max",
@@ -2913,7 +2930,8 @@ var DB={
       "model": "DELTA 3 Max",
       "url": "https://us.ecoflow.com/products/ecoflow-delta-3-max-portable-power-station-2048wh",
       "sources": [
-        "https://us.ecoflow.com/collections/all/products/delta-3-max-series-portable-power-station"
+        "https://us.ecoflow.com/collections/all/products/delta-3-max-series-portable-power-station",
+        "https://us.ecoflow.com/collections/delta-series?view=new-filters-26"
       ],
       "category": "power-station",
       "volts": "120V",
@@ -2932,9 +2950,10 @@ var DB={
       "warranty_yr": 5,
       "warranty_note": "3 standard + 2 with app registration",
       "status": "pre-order, no ship date; banner also says in stock (maker, Dec 28 copy)",
-      "checked": "2026-12-28",
+      "checked": "2026-12-30",
       "car_port": "no 12V input; 500W Alternator Charger",
-      "charge_min_f": 32
+      "charge_min_f": 32,
+      "go": "/go/ecoflow-delta-3-max"
     },
     {
       "id": "bluetti-elite-100-v2",
@@ -2961,7 +2980,8 @@ var DB={
       "weight_lb": 25,
       "warranty_yr": null,
       "status": "out of stock; ships Jan 20 for orders from Dec 22 (maker, Dec 28)",
-      "checked": "2026-12-28"
+      "checked": "2026-12-28",
+      "go": "/go/bluetti-elite-100-v2"
     },
     {
       "id": "jackery-explorer-1500-v2",
@@ -3354,7 +3374,8 @@ var DB={
         "https://www.bluettipower.com/products/sodium-ion-battery-pioneer-na",
         "https://en.best-batteries.com/reviews/bluetti-pioneer-na/"
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-20",
+      "go": "/go/bluetti-pioneer-na"
     },
     {
       "id": "goal-zero-yeti-1500-6g",
@@ -4235,7 +4256,8 @@ var DB={
         "https://www.alorair.com/product-details/alorair-cleanshield-hepa-550-hot-sale",
         "https://housefresh.com/air-purifiers-for-large-spaces/"
       ],
-      "checked": "2026-12-26"
+      "checked": "2026-12-26",
+      "go": "/go/alorair-cleanshield-550"
     },
     {
       "id": "generac-rxsw100a3",
@@ -4685,6 +4707,7 @@ r.innerHTML='<div><label>'+d[0]+'</label><input type="number" min="0" step="1" v
 '<div><label>&nbsp;</label><input type="number" min="0" step="0.25" value="'+d[3]+'" data-k="h" aria-label="Hours per day"><div class="hint">hours running per day</div></div>';
 rows.appendChild(r)});
 function num(x){return Math.round(x).toLocaleString()}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function calc(){var run=0,wh=0,maxs=0;
  Array.prototype.forEach.call(rows.children,function(r){var g=function(k){return parseFloat(r.querySelector('[data-k="'+k+'"]').value)||0};
  var q=g("q");if(q<=0)return;run+=g("w")*q;wh+=g("w")*q*g("h");if(g("s")>maxs)maxs=g("s")});
@@ -4692,10 +4715,10 @@ function calc(){var run=0,wh=0,maxs=0;
  $("ps-run").textContent=num(run)+" W";$("ps-surge").textContent=num(peak)+" W";$("ps-wh").textContent=num(wh)+" Wh";$("ps-cap").textContent=num(cap)+" Wh";
  $("ps-note").textContent=run>7200?"That load is beyond any single power station in our database; look at whole-home systems with a transfer switch, or trim the list to essentials.":"Estimate only. Hours at your load assume everything runs continuously at the running watts shown.";
  var tb=$("ps-table").querySelector("tbody");tb.innerHTML="";
- var fit=DB.products.filter(function(p){return p.ac_w>=run&&(p.surge_w||p.ac_w)>=peak}).sort(function(a,b){return a.wh-b.wh});
+ var fit=DB.products.filter(function(p){return p.wh&&p.ac_w>=run&&(p.surge_w||p.ac_w)>=peak&&!/discontinued/i.test(p.status||"")}).sort(function(a,b){return a.wh-b.wh});
  if(!fit.length){tb.innerHTML='<tr><td colspan="5">No model in our database covers this load. Trim it to essentials or see whole-home backup.</td></tr>';return}
  fit.forEach(function(p){var hrs=run>0?(p.wh*0.85/run):0;var tr=document.createElement("tr");
- tr.innerHTML='<td><a href="'+p.url+'" rel="nofollow">'+p.brand+' '+p.model+'</a></td><td>'+num(p.wh)+'</td><td>'+num(p.ac_w)+' / '+(p.surge_w?num(p.surge_w):'not stated')+'</td><td>'+(run>0?hrs.toFixed(1):'–')+'</td><td>'+(p.price?'$'+p.price.toLocaleString():'see brand page')+' ('+p.checked+')</td>';tb.appendChild(tr)});
+ tr.innerHTML='<td><a href="'+esc(p.go||p.url)+'" rel="'+(p.go?'sponsored nofollow':'nofollow')+'">'+esc(p.brand+' '+p.model)+'</a>'+(p.status?'<div class="hint">'+esc(p.status)+'</div>':'')+'</td><td>'+num(p.wh)+'</td><td>'+num(p.ac_w)+' / '+(p.surge_w?num(p.surge_w):'not stated')+'</td><td>'+(run>0?hrs.toFixed(1):'–')+'</td><td>'+(p.price?'$'+p.price.toLocaleString():'see brand page')+' ('+p.checked+')</td>';tb.appendChild(tr)});
 }
 rows.addEventListener("input",calc);calc();
 })();

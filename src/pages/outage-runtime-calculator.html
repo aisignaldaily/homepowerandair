@@ -22,6 +22,7 @@ description: Estimate how many hours a power station or home battery will run yo
 <div><b id="rt-ds">–</b><span>days with daily solar</span></div>
 </div>
 <p class="calc-note" id="rt-note"></p>
+<p class="calc-note" id="rt-buy"></p>
 </div>
 <h2>The math</h2>
 <p>Hours = battery Wh × usable share ÷ average watts. For example, 1,024 Wh × 0.85 ÷ 150 W ≈ 5.8 hours. A fridge does not draw its running watts all day; it cycles on and off, so its average draw is far lower than the number on a wattage chart. Your fridge's yearly kWh on its yellow EnergyGuide label ÷ 8,760 hours gives a good average (for example, 570 kWh a year ≈ 65 W).</p>
@@ -36,16 +37,21 @@ description: Estimate how many hours a power station or home battery will run yo
 <script>
 (function(){
 var DB={{products_json}};var $=function(i){return document.getElementById(i)};
-var s=$("rt-model");DB.products.filter(function(p){return p.wh}).sort(function(a,b){return a.wh-b.wh}).forEach(function(p){var o=document.createElement("option");o.value=p.wh;o.textContent=p.brand+" "+p.model+": "+p.wh.toLocaleString()+" Wh";s.appendChild(o)});
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var L=DB.products.filter(function(p){return p.wh&&!/discontinued/i.test(p.status||"")}).sort(function(a,b){return a.wh-b.wh}),M={};
+var s=$("rt-model");L.forEach(function(p){M[p.id]=p;var o=document.createElement("option");o.value=p.id;o.textContent=p.brand+" "+p.model+": "+p.wh.toLocaleString()+" Wh";s.appendChild(o)});
 var c=document.createElement("option");c.value="custom";c.textContent="Enter my own";s.appendChild(c);
-var first=DB.products.filter(function(p){return p.id==="ecoflow-delta-3-plus"})[0];if(first){s.value=first.wh}
+if(M["ecoflow-delta-3-plus"]){s.value="ecoflow-delta-3-plus"}
+function buy(){var p=M[s.value],b=$("rt-buy");if(!p){b.textContent="";return}
+b.innerHTML='<a href="'+esc(p.go||p.url)+'" rel="'+(p.go?"sponsored nofollow":"nofollow")+'">'+esc(p.brand+" "+p.model)+'</a>: '+(p.price?"$"+p.price.toLocaleString()+" on "+esc(p.checked):"price not shown on the maker page on "+esc(p.checked))+(p.status?". Stock note: "+esc(p.status):"")+"."+(p.go?" Affiliate link.":"")}
 function v(i){return parseFloat($(i).value)||0}
 function calc(){var usable=v("rt-wh")*v("rt-eff")/100,w=v("rt-w");if(w<=0)return;var h=usable/w;
 $("rt-h").textContent=h.toFixed(1);$("rt-d").textContent=(h/24).toFixed(1);
 var need=w*24,sol=v("rt-solar");
 if(sol<=0){$("rt-ds").textContent="–"}else if(sol>=need){$("rt-ds").textContent="Indefinite"}else{$("rt-ds").textContent=(usable/(need-sol)).toFixed(1)}
 $("rt-note").textContent="Estimate: "+v("rt-wh").toLocaleString()+" Wh × "+v("rt-eff")+"% ÷ "+w+" W = "+h.toFixed(1)+" hours.";}
-s.addEventListener("change",function(){if(this.value!=="custom"){$("rt-wh").value=this.value}calc()});
+s.addEventListener("change",function(){if(M[this.value]){$("rt-wh").value=M[this.value].wh}buy();calc()});buy();
+$("rt-wh").addEventListener("input",function(){var p=M[s.value];if(p&&v("rt-wh")!==p.wh){s.value="custom";buy()}});
 ["rt-wh","rt-w","rt-eff","rt-solar"].forEach(function(i){$(i).addEventListener("input",calc)});calc();
 })();
 </script>

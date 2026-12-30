@@ -18,7 +18,7 @@ Money: affiliate commission on products sold online, plus installer-quote lead g
 - Cloudflare Pages serves `public/` (no build command). Pushing to `main` deploys in ~1 minute.
 - `src/pages/*.html`: page bodies with front matter (title, description). `{{guides:<hub>}}`, `{{guides:all}}`, `{{latest:N}}` insert guide cards.
 - `src/guides/<slug>.md`: articles. Front matter: title, description, hub (power-stations|home-backup|solar-generators|outage-prep|mini-splits|dehumidifiers|air-purifiers), type (Buying guide|Comparison|How-to|Deals|Review), date, updated (YYYY-MM-DD), minutes, optional `draft: true`.
-- `data/products.json`: the product database (brand, model, price, specs, official URL, source URLs, date checked). Guide tables and the tools use these numbers. Update a product's entry when you re-check it.
+- `data/products.json`: the product database (brand, model, price, specs, official URL, source URLs, date checked). Guide tables and the tools use these numbers. Update a product's entry when you re-check it. A product with an approved `/go/` redirect carries a `go` field (added 2026-12-30); the calculators link `go` when present, so add it whenever a new redirect is created.
 - `static/`: style.css, favicon, robots.txt, `_redirects` (affiliate short links `/go/<name>`). `ga_id.txt` holds the Google Analytics ID.
 - `social/<slug>.md`: social kit per guide (not published). `research/`: not published.
 - Commit as "Home Power and Air" <aisignaldaily.news@gmail.com>; push with `git -c push.negotiate=true push origin HEAD:main`.

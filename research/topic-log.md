@@ -474,3 +474,17 @@ Why these two: last run was Solar + Dehumidifiers, so today went to home-backup 
 ### Runner-ups
 - "best sump pump battery backup system" (outage-prep; research started today: Wayne WSS30VN $549.99 Home Depot Dec 7 copy, Liberty 441-10A $503.25 Home Depot Oct 28 copy (no battery), Basepump RB750-EZ water-powered $331.59 Home Depot Dec 8 copy; PowerOutage.us best-of page lacks battery cost, runtime by duty cycle and a "needs city water pressure" column. Most retail pages don't list GPH at 10 ft, so plan maker spec sheets).
 - "net metering explained" (Solar), "best alternator charger for power station", "mini split drain pan heater", "air purifier running cost", "best dehumidifier for a cold basement".
+
+## 2026-12-30 (weekly revenue review)
+Autocomplete: suggestqueries.google.com and api.bing.com both refused again (HTTP 403 from the shell; WebFetch approval not answered). STALE BANK 2026-12-30 already logged above by the daily run; last real pull 2026-12-11/12.
+
+### PRIORITY 2026-12-30 (order for the daily task, Dec 31 to Jan 13)
+1. "best sump pump battery backup system" (outage-prep; research started Dec 30; winter-storm and thaw season; link the sump vs power station guide and the size calculator).
+2. "best alternator charger for power station" (power-stations; EcoFlow and BLUETTI chargers have /go/ parents; follows the charging guide).
+3. "net metering explained" (Solar; not next to another solar guide).
+4. "best dehumidifier for a cold basement" (AlorAir /go/ links; check wording first).
+5. "air purifier running cost" and "mini split drain pan heater" as fillers.
+- CES rule (Jan 6-9): no guide or table row for a CES model until the maker page shows one clear US price. Candidates once priced: "BLUETTI Elite 200 mini vs Elite 200 V2" (page showed $849 and $0.00 on Dec 30, so wait), "BLUETTI Apex 300 V2 vs Apex 300", "EcoFlow DELTA 4 vs DELTA 3 Plus" (DELTA 4 from $1,699 per StationArena, maker page not read).
+- From Jan 10 the Tuesday/Saturday refresh slot opens (fridge and CPAP guides turn 30 days old Jan 10). Refresh in this order: fridge, CPAP, sump, winter checklist, gas furnace. Each refresh re-reads every row and uses the `go` field in products.json for link targets.
+- New rule of thumb for tables: when a model has `go` in data/products.json, the row links /go/, not the maker URL.
+- Idea, not started: a dated "power stations in stock this week" block on the power-stations hub, built from the status field (our stock notes are the one thing the brand calculators and StationArena's tracker lack). Only worth it if statuses are re-read at least weekly.

@@ -19,7 +19,7 @@ description: Pick the appliances you want to run in an outage and get running wa
 <p class="calc-note" id="ps-note"></p>
 </div>
 <h2>Power stations that fit this load</h2>
-<p>From our product database (prices and specs checked on the date shown). A model is listed when its continuous AC output covers your running watts and its surge rating (or continuous output, when no surge is published) covers the start-up peak.</p>
+<p>From our product database (prices and specs checked on the date shown). A model is listed when its continuous AC output covers your running watts and its surge rating (or continuous output, when no surge is published) covers the start-up peak. The small line under each name is the stock note from the maker's page on the date we read it; many models are on pre-order this winter, so check the ship date before you count on one for a storm. EcoFlow and BLUETTI links are affiliate links (we may earn a commission at no cost to you); the rest go straight to the maker.</p>
 <div class="table-wrap"><table id="ps-table"><thead><tr><th>Model</th><th>Battery (Wh)</th><th>AC output / surge (W)</th><th>Hours at your load</th><th>Price checked</th></tr></thead><tbody></tbody></table></div>
 <h2>How the calculator works</h2>
 <ul>
@@ -50,6 +50,7 @@ r.innerHTML='<div><label>'+d[0]+'</label><input type="number" min="0" step="1" v
 '<div><label>&nbsp;</label><input type="number" min="0" step="0.25" value="'+d[3]+'" data-k="h" aria-label="Hours per day"><div class="hint">hours running per day</div></div>';
 rows.appendChild(r)});
 function num(x){return Math.round(x).toLocaleString()}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function calc(){var run=0,wh=0,maxs=0;
  Array.prototype.forEach.call(rows.children,function(r){var g=function(k){return parseFloat(r.querySelector('[data-k="'+k+'"]').value)||0};
  var q=g("q");if(q<=0)return;run+=g("w")*q;wh+=g("w")*q*g("h");if(g("s")>maxs)maxs=g("s")});
@@ -57,10 +58,10 @@ function calc(){var run=0,wh=0,maxs=0;
  $("ps-run").textContent=num(run)+" W";$("ps-surge").textContent=num(peak)+" W";$("ps-wh").textContent=num(wh)+" Wh";$("ps-cap").textContent=num(cap)+" Wh";
  $("ps-note").textContent=run>7200?"That load is beyond any single power station in our database; look at whole-home systems with a transfer switch, or trim the list to essentials.":"Estimate only. Hours at your load assume everything runs continuously at the running watts shown.";
  var tb=$("ps-table").querySelector("tbody");tb.innerHTML="";
- var fit=DB.products.filter(function(p){return p.ac_w>=run&&(p.surge_w||p.ac_w)>=peak}).sort(function(a,b){return a.wh-b.wh});
+ var fit=DB.products.filter(function(p){return p.wh&&p.ac_w>=run&&(p.surge_w||p.ac_w)>=peak&&!/discontinued/i.test(p.status||"")}).sort(function(a,b){return a.wh-b.wh});
  if(!fit.length){tb.innerHTML='<tr><td colspan="5">No model in our database covers this load. Trim it to essentials or see whole-home backup.</td></tr>';return}
  fit.forEach(function(p){var hrs=run>0?(p.wh*0.85/run):0;var tr=document.createElement("tr");
- tr.innerHTML='<td><a href="'+p.url+'" rel="nofollow">'+p.brand+' '+p.model+'</a></td><td>'+num(p.wh)+'</td><td>'+num(p.ac_w)+' / '+(p.surge_w?num(p.surge_w):'not stated')+'</td><td>'+(run>0?hrs.toFixed(1):'–')+'</td><td>'+(p.price?'$'+p.price.toLocaleString():'see brand page')+' ('+p.checked+')</td>';tb.appendChild(tr)});
+ tr.innerHTML='<td><a href="'+esc(p.go||p.url)+'" rel="'+(p.go?'sponsored nofollow':'nofollow')+'">'+esc(p.brand+' '+p.model)+'</a>'+(p.status?'<div class="hint">'+esc(p.status)+'</div>':'')+'</td><td>'+num(p.wh)+'</td><td>'+num(p.ac_w)+' / '+(p.surge_w?num(p.surge_w):'not stated')+'</td><td>'+(run>0?hrs.toFixed(1):'–')+'</td><td>'+(p.price?'$'+p.price.toLocaleString():'see brand page')+' ('+p.checked+')</td>';tb.appendChild(tr)});
 }
 rows.addEventListener("input",calc);calc();
 })();

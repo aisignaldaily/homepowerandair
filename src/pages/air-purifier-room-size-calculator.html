@@ -79,7 +79,7 @@ $("ap-note").textContent=!sq?"Enter the room's area to get a CADR.":(smoke?"Wild
 var tb=$("ap-table").querySelector("tbody"),rows="",n=0;
 P.forEach(function(p){var c=p.cadr_checked.cfm;if(!sq||c<need)return;n++;
 var fr=p.filter_cost_year||[],fc=fr.length?(Math.round(fr[0])===Math.round(fr[1])?usd(fr[0]):usd(fr[0])+"–"+usd(fr[1])):"n/a";
-rows+='<tr><td><a href="'+esc(p.url)+'" rel="nofollow noopener">'+esc(p.brand+" "+p.model)+'</a></td><td>'+c+'</td><td>up to '+Math.floor(c/f).toLocaleString()+' sq ft</td><td>'+fc+'</td><td>$'+p.price.toFixed(2)+' ('+day(p.checked)+')</td></tr>'});
+rows+='<tr><td><a href="'+esc(p.go||p.url)+'" rel="'+(p.go?"sponsored nofollow":"nofollow noopener")+'">'+esc(p.brand+" "+p.model)+'</a></td><td>'+c+'</td><td>up to '+Math.floor(c/f).toLocaleString()+' sq ft</td><td>'+fc+'</td><td>$'+p.price.toFixed(2)+' ('+day(p.checked)+')</td></tr>'});
 tb.innerHTML=rows||'<tr><td colspan="5">'+(sq?"None of the "+P.length+" models we track reaches "+need.toLocaleString()+" cfm. Look for a larger machine, or split the space and size each part.":"Enter a room area above.")+'</td></tr>';
 var big=P.length?P[P.length-1]:null;
 $("ap-tnote").textContent=n?"Smallest first. A bigger CADR than you need lets you run a lower, quieter speed.":(big&&sq?"The largest we track is the "+big.brand+" "+big.model+" at "+big.cadr_checked.cfm+" cfm.":"");

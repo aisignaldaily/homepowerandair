@@ -123,7 +123,7 @@ Heating a garage instead? The doors and slab change the answer, so use our [gara
 
 **How much does a mini split for 500 sq ft cost?** The units here run from $770 to $2,532. Add roughly $300 to $2,000 for installation labor and about $250 for a new circuit, going by Angi's ranges.
 
-**Is a 115V or 230V mini split better for 500 sq ft?** 115V is fine for mild and moderate winters. All of the strongest cold-weather units in our table are 230V.
+**Is a 115V or 230V mini split better for 500 sq ft?** 115V is fine for mild and moderate winters. All of the strongest cold-weather units in our table are 230V; see [DIY mini split 110V vs 220V](/guides/diy-mini-split-110v-vs-220v/) for the matched pairs.
 
 ## Sources
 

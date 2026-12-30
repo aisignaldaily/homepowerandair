@@ -20,7 +20,7 @@ The upfront part is the hard number to pin down, because the sources don't agree
 
 - Generator: $6,119, Generac's starting MSRP for the [Guardian 22kW](https://www.generac.com/residential-products/standby-generators/gaseous/22kw-standby-generator-wifi-enabled-7042/). That price doesn't include a transfer switch.
 - Automatic transfer switch: $900, the middle of the [$600 to $1,200 range Cummins gives](https://selfscreening.cummins.com/na/generators/home-standby/how-much-does-it-cost).
-- Installation: $6,000, toward the low end of the [$5,000 to $10,000 Generac's support page quotes](https://support.generac.com/s/article/How-Much-Does-the-Installation-of-a-Home-Standby-Generator-Typically-Cost) for labor, gas and electrical work, not counting the generator.
+- Installation: $6,000, toward the low end of the [$5,000 to $10,000 Generac's support page quotes](https://support.generac.com/s/article/How-Much-Does-the-Installation-of-a-Home-Standby-Generator-Typically-Cost) for labor, gas and electrical work, not counting the generator. Our [whole house generator cost installed guide](/guides/whole-house-generator-cost-installed/) prices 11 units and the add-ons that push quotes higher.
 
 That's $13,019 before the first outage. Then add the running costs:
 

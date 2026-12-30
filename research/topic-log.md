@@ -452,3 +452,25 @@ Why these two: last run was mini-splits + power-stations, so today went to Solar
 
 ### Runner-ups
 - "net metering explained" (second Solar guide; not next to today's), "DIY mini split 110v vs 220v", "best alternator charger for power station", "mini split drain pan heater" (pain gaps 18/22), "air purifier running cost", "whole house generator cost installed" (needs dated quotes), "best dehumidifier for a cold basement" (new idea from today's research: low-temp whole-home units vs portables below 41°F; check autocomplete first).
+
+## 2026-12-30 (daily run, Wednesday: two new guides; 39 live before this run, no refresh slot on Wednesdays)
+Autocomplete refused again: WebFetch permission for suggestqueries.google.com not answered (unattended run). Several maker and retailer pages also needed approval until found through WebSearch first.
+STALE BANK 2026-12-30: last Google + Bing autocomplete pull for this site was 2026-12-11/12. Needs a pull from Raheel's browser ("my computer is ON") or a session with WebFetch approval.
+Why these two: last run was Solar + Dehumidifiers, so today went to home-backup (last generator guide Dec 27; Dec-Mar generator priority) and mini-splits (last Dec 28). Both are stored wordings from the daily topic list and the Dec 28/29 runner-ups.
+
+### Published: "Whole House Generator Cost Installed: 11 Units Priced" (home-backup)
+- Wording: "whole house generator cost installed" (CLAUDE.md Standby generators section, Google). Not a duplicate: the worth-it guide is 10-year math for one unit; this one is upfront cost by size and line item.
+- Top results read: PowerOutage.us cost page (Jul 2025: brand ranges, no sources, inconsistent totals), ConsumerAffairs installation cost (no date; line items from one electrician, no gas-line per foot, no meter figures), Home Depot cost page ($6,897 install & materials, $5,000-$8,000 propane tank), Generac support ($5,000-$10,000 install), Cummins ($2,000-$4,000 install, tank ranges). EcoFlow/Anker cost blogs seen as titles.
+- What they lack: dated model-level unit+switch prices, installed cost per kW, the "bigger size costs little more" point, what each source says side by side, and the gas meter upgrade bill.
+- Our information gain: 11-unit table (unit + 200A switch, low/typical/high installed, installed per NG kW, warranty); "what each source says" line-item table; three worked examples; owner-complaint pattern (meter upgrades, service); couldn't-verify line; stacked cost chart.
+- Pain gaps: new 25 (gas meter upgrade bills), 6 (service and failure to start).
+
+### Published: "DIY Mini Split 110V vs 220V: Which Should You Buy?" (mini-splits)
+- Wording: "DIY mini split 110v vs 220v" (daily topic list). Not a duplicate: the garage guide has one 115V/230V section; this compares matched pairs across brands.
+- Top results: not read in full this run (search tool returned cost pages; the garage guide's Dec 11 notes covered voltage). Gap noted from our own database: no page we've seen pairs same-brand 115V and 230V units by heat at 5°F and amps.
+- Our information gain: 8-unit table with each maker's electrical spec in its own words, heat at 5°F, lowest heating temp, installer rule; matched-pair finding (230V = 35-39% more heat at 5°F for $163-$246 more); circuit cost (HomeGuide); 5-year cost with assumptions; couldn't-verify line; heat chart.
+- Pain gaps: 5 (DIY install surprises), 12 (nameplate vs 5°F heat).
+
+### Runner-ups
+- "best sump pump battery backup system" (outage-prep; research started today: Wayne WSS30VN $549.99 Home Depot Dec 7 copy, Liberty 441-10A $503.25 Home Depot Oct 28 copy (no battery), Basepump RB750-EZ water-powered $331.59 Home Depot Dec 8 copy; PowerOutage.us best-of page lacks battery cost, runtime by duty cycle and a "needs city water pressure" column. Most retail pages don't list GPH at 10 ft, so plan maker spec sheets).
+- "net metering explained" (Solar), "best alternator charger for power station", "mini split drain pan heater", "air purifier running cost", "best dehumidifier for a cold basement".

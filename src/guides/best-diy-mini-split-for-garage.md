@@ -43,7 +43,7 @@ Notes from the listings:
 
 ## Should I get a 115V or 230V mini split for a garage?
 
-Get **115V if your garage only has standard outlets nearby and you want 12,000 BTU or less**; get 230V for 18,000 BTU and up, or for the best cold-weather model (the Hyper Heat 12K is 230V only). Either way, a mini split needs its own dedicated circuit; you don't plug it into an existing garage outlet. The Easy Pro 12K listing calls for a 20-amp breaker on the outdoor unit. A 230V circuit usually costs more to run from the panel, so get an electrician's quote before you choose.
+Get **115V if your garage only has standard outlets nearby and you want 12,000 BTU or less**; get 230V for 18,000 BTU and up, or for the best cold-weather model (the Hyper Heat 12K is 230V only). Either way, a mini split needs its own dedicated circuit; you don't plug it into an existing garage outlet. The Easy Pro 12K listing calls for a 20-amp breaker on the outdoor unit. A 230V circuit usually costs more to run from the panel, so get an electrician's quote before you choose. Our [110V vs 220V mini split guide](/guides/diy-mini-split-110v-vs-220v/) compares matched pairs by heat at 5°F and amps.
 
 ## Can I really install a DIY mini split in my garage myself?
 

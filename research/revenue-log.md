@@ -189,3 +189,8 @@ Watch next week:
 - Corrected the dehumidifier calculator's capacity note: it said an old 70-pint is "roughly a newer 50-pint"; ENERGY STAR says 40-45, retailers say 50. Now shows both and links the new sizing guide. Why: a wrong conversion pushes readers to undersize, and undersized units are the top owner complaint we found (pain gap 23).
 - New sizing guide sends whole-home buyers to /go/alorair-hdi65s (Awin) as the cheapest low-temperature pick. Portable rows (Home Depot, Best Buy, Staples) are untracked; no program in our notes for Midea, Frigidaire, GE or hOmeLabs. Worth checking Awin/Impact for Midea US and hOmeLabs at the next review.
 - New solar pillar "is solar worth it" carries the honest 3-quote steps; it's the page to put an installer-quote box on once Solar.com, EnergySage or Modernize approves us (needs Raheel to apply).
+
+## 2026-12-30
+- Published "whole house generator cost installed" (home-backup, Dec-Mar priority, installer lead-gen topic; honest 3-quote steps, no form) and "DIY mini split 110V vs 220V" (mini-splits; rows link Sylvane, where MRCOOL/Pioneer/Senville sell). Why: both stored buying-intent wordings; generator cost pages rank with undated, unsourced ranges, so dated unit-level prices plus the meter-upgrade warning is our edge.
+- Linked the new guides from the generator size calculator, the mini split calculator, the worth-it and size guides, and the 500 sq ft and garage mini split guides (keeps readers moving toward the buying pages).
+- Lead-gen note: the installed-cost guide is the natural home for an installer-quote box once a network (Modernize, EnergySage, Home Depot Installation on Impact) approves us.

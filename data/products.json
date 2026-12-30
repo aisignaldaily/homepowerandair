@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": "Figures from each maker's own product page on the date checked. null = the page did not state it. Prices change often; show them 'as of' the date checked.",
   "products": [
     {
@@ -477,7 +477,7 @@
       "noise": "indoor 17.5-44.5 dB; outdoor 54 dB",
       "breaker": "20A",
       "warranty": "3-year parts, 5-year compressor",
-      "status": "page shows both sold out and in stock (maker, Dec 28)",
+      "status": "backordered (Sylvane, Dec 30)",
       "retailer": "Sylvane",
       "url": "https://www.sylvane.com/products/mrcool-diy-easy-pro-12-000-btu-ductless-mini-split-heat-pump-115v",
       "sources": [
@@ -486,7 +486,7 @@
         "https://support.mrcool.com/hc/en-us/articles/35298783124884-What-is-my-Warranty-Coverage",
         "https://mrcooldiydirect.com/products/mrcool-diy-easy-pro-12k-btu-115v-mini-split-11-5ft-ezpro"
       ],
-      "checked": "2026-12-28",
+      "checked": "2026-12-30",
       "input_cool_w": 1333,
       "input_heat_w": 1082,
       "input_heat_range_w": "235-1120",
@@ -496,7 +496,8 @@
       "mca_a": 19.5,
       "submittal_model": "EZ-12W-HP115B / EZ-12Z-HP115B",
       "warranty_note": "Sylvane: 3-year parts, 5-year compressor; MRCOOL support page: Easy Pro 1-year parts, 2-year compressor (sources disagree)",
-      "hspf2_region5": 7.0
+      "hspf2_region5": 7.0,
+      "max_amps": 20.0
     },
     {
       "id": "mrcool-diy-5th-gen-12k-115v",
@@ -517,7 +518,7 @@
       "noise": "indoor max 43 dB",
       "breaker": "18A max amps",
       "warranty": "5-year parts, 7-year compressor; register within 60 days; DIY claims need no install invoice (MRCOOL support)",
-      "status": "backordered (Sylvane, Dec 28)",
+      "status": "backordered (Sylvane copy Dec 28, read Dec 30)",
       "retailer": "P.C. Richard",
       "url": "https://www.sylvane.com/products/mrcool-diy12-12000-btu-5th-gen-diy-mini-split",
       "sources": [
@@ -530,8 +531,9 @@
         "https://support.mrcool.com/hc/en-us/articles/35173218846356",
         "https://www.sylvane.com/products/mrcool-diy12-12000-btu-5th-gen-diy-mini-split"
       ],
-      "checked": "2026-12-28",
-      "heat_5f": 8400
+      "checked": "2026-12-30",
+      "heat_5f": 8400,
+      "max_amps": 18.0
     },
     {
       "id": "mrcool-diy-5th-gen-hyper-heat-12k-230v",
@@ -552,7 +554,7 @@
       "noise": "indoor as low as 18 dB",
       "breaker": "15A",
       "warranty": "5-year parts, 7-year compressor with registration",
-      "status": "add to cart, stock not stated",
+      "status": "add to cart, stock not stated (Sylvane, Dec 30)",
       "retailer": "Sylvane",
       "url": "https://www.sylvane.com/collections/mrcool-mini-split-air-conditioners/products/mrcool-diy-12-000-btu-5th-gen-hyper-heat-mini-split-w-25-ft-line-set",
       "sources": [
@@ -560,7 +562,7 @@
         "https://hvacdirect.com/mrcool-12000-btu-diy-5th-gen-hyper-heat-23-5-seer2-single-zone-wall-mount-mini-split-heat-pump-system-r454b-230v.html",
         "https://chillminisplits.com/blogs/ac-academy/best-diy-mini-split-for-cold-climates"
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-30",
       "heat_5f": 11700,
       "heat_5f_note": "MRCOOL chart, mostly simulated, via chillminisplits.com",
       "heat_5f_pct": 92,
@@ -614,7 +616,7 @@
       "noise": "indoor max 46 dB",
       "breaker": "25A single-pole",
       "warranty": "5-year parts and compressor with registration",
-      "status": "10 ft line set backordered (Sylvane copy dated Dec 23)",
+      "status": "10 ft kit backordered (Sylvane, Dec 30); breaker not on retail page",
       "retailer": "Sylvane",
       "url": "https://www.sylvane.com/products/pioneer-12000-btu-quantum-ultra-high-wall-series-ductless-mini-split-115v",
       "sources": [
@@ -623,7 +625,7 @@
         "https://compare.ac/guides/best-mini-split-for-cold-climates",
         "https://pioneerminisplit.com/pages/warranty"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-30",
       "heat_5f": 8900,
       "heat_range": "2,500-15,000",
       "heat_5f_pct": 74
@@ -647,7 +649,7 @@
       "noise": "indoor max 45 dB",
       "breaker": "13.2A max draw",
       "warranty": "5-year parts and compressor when professionally installed and registered; Senville terms require a state-certified or licensed HVAC contractor; labor excluded",
-      "status": "16 ft kit backordered (Sylvane, stored copy Dec 27)",
+      "status": "16 ft kit backordered (Sylvane copy Dec 29, read Dec 30)",
       "retailer": "HVACDirect",
       "url": "https://www.sylvane.com/products/senville-leto-12000-btu-115v-mini-split-heat-pump-wifi",
       "sources": [
@@ -657,8 +659,10 @@
         "https://senville.com/warranty-terms",
         "https://www.sylvane.com/products/senville-leto-12000-btu-115v-mini-split-heat-pump-wifi"
       ],
-      "checked": "2026-12-28",
-      "heat_range": "2,400-12,200"
+      "checked": "2026-12-30",
+      "heat_range": "2,400-12,200",
+      "max_amps_heat": 13.2,
+      "input_heat_w": 1230
     },
     {
       "id": "senville-leto-18k-230v",
@@ -693,7 +697,7 @@
       "model": "Guardian 22kW (7042, Wi-Fi)",
       "category": "standby-generator",
       "price": 6119,
-      "price_note": "MSRP starting at (Generac page, checked Dec 12; page unreachable Dec 14); SupplyHouse $7,050.87, ATS not included, backordered to Jan 19-Feb 18",
+      "price_note": "MSRP starting at (Generac page, Dec 30); ATS not included; Costco bundle with 200A ATS $6,299.99 (CostcoGuides copy of Nov 20 listing)",
       "kw_lp": 22,
       "kw_ng": 21,
       "fuel_50_ng_cfh": 221,
@@ -714,7 +718,7 @@
         "https://support.generac.com/articles/Knowledge/How-Do-I-Change-the-Oil-and-Oil-Filter-in-a-Generac-Air-Cooled-Home-Standby-Generator",
         "https://www.elliottelectric.com/P/Item/GNR/6485/Alternate"
       ],
-      "checked": "2026-12-21",
+      "checked": "2026-12-30",
       "motor_start": "5-ton AC (SupplyHouse)",
       "kw_ng_note": "Generac page 21 kW (Dec 21); SupplyHouse lists 19.5 kW",
       "warranty_note": "5 yr limited: parts/labor/travel yrs 1-2, parts yr 3, engine short block and alternator yrs 4-5 (Generac support article)",
@@ -733,7 +737,7 @@
       "model": "20RCAL-200SELS",
       "category": "standby-generator",
       "price": 6649,
-      "price_note": "Ferguson $6,649 (Dec 14, not reloaded Dec 21); Home Depot $6,848 (Nov 3 copy); AC Wholesalers $5,998 (undated copy); RXT 200A ATS included",
+      "price_note": "Ferguson Home $6,649, 3 in stock (stored copy read Dec 30); RXT 200A ATS included",
       "kw_lp": 20,
       "kw_ng": 18,
       "fuel_50_ng_cfh": 161,
@@ -752,7 +756,7 @@
         "https://techcomm.kohler.com/techcomm/pdf/tp7092.pdf",
         "https://norwall.com/products/kohler-generator-maintenance-kit-no-oil-17-20kw-res-rca-gm118295"
       ],
-      "checked": "2026-12-21",
+      "checked": "2026-12-30",
       "motor_start": null,
       "warranty_note": "5 yr / 2,000 h",
       "maint_schedule": "Oil and filter yearly or 150 h (TP-7092 rev 8/24)",
@@ -777,12 +781,14 @@
       "noise": "68 dB(A) normal operation",
       "warranty_yr": 7,
       "ats_included": false,
-      "url": "https://energy.briggsandstratton.com/na/en_us/product-catalog/standby-generators/powerprotect-22kw-standby-generator.html",
+      "url": "https://energy.briggsandstratton.com/en-us/products/powerprotect-22kw-standby-generator",
       "sources": [
+        "https://energy.briggsandstratton.com/en-us/products/powerprotect-22kw-standby-generator",
         "https://energy.briggsandstratton.com/na/en_us/product-catalog/standby-generators/powerprotect-22kw-standby-generator.html"
       ],
-      "checked": "2026-12-14",
-      "motor_start": "45 kVA"
+      "checked": "2026-12-30",
+      "motor_start": "45 kVA",
+      "warranty_note": "7-year comprehensive limited: parts, labor, service (maker page, Dec 30)"
     },
     {
       "id": "tesla-powerwall-3",
@@ -1255,7 +1261,7 @@
         "https://support.generac.com/articles/Knowledge/How-Do-I-Change-the-Oil-and-Oil-Filter-in-a-Generac-Air-Cooled-Home-Standby-Generator",
         "https://www.portlandiaelectric.supply/products/maintenance-kit-13kw-through-18kw-816cc-kit"
       ],
-      "checked": "2026-12-21",
+      "checked": "2026-12-30",
       "fuel_50_ng_cfh": 195,
       "fuel_100_ng_cfh": 256,
       "fuel_50_lp_gph": 1.81,
@@ -1352,22 +1358,23 @@
       "brand": "Kohler (Rehlko)",
       "model": "14RCAL-200SELS",
       "category": "standby-generator",
-      "price": 5839,
-      "price_note": "Ferguson Home, in stock; includes RXT 200A ATS; maker MSRP from $6,066",
+      "price": 5748,
+      "price_note": "AC Wholesalers $5,748, in stock (stored copy read Dec 30); RXT 200A SE ATS included; Ferguson $5,839 Dec 21",
       "kw_lp": 14,
       "kw_ng": 12,
       "motor_start": "33 kVA at 240V",
       "noise": "62-67 dB(A) at 7 m",
       "warranty_yr": 5,
       "ats_included": true,
-      "url": "https://www.fergusonhome.com/kohler-power-systems-14rcal-200sels/s2111067",
+      "url": "https://www.acwholesalers.com/Kohler-14RCAL-200SELS/p102504.html",
       "sources": [
+        "https://www.acwholesalers.com/Kohler-14RCAL-200SELS/p102504.html",
         "https://www.fergusonhome.com/kohler-power-systems-14rcal-200sels/s2111067",
         "https://www.kohlerhomeenergy.rehlko.com/products/home-generators/14rcal",
         "https://techcomm.kohler.com/techcomm/pdf/tp7092.pdf",
         "https://norwall.com/products/kohler-ch740-maintenance-kit-with-oil-gm118705"
       ],
-      "checked": "2026-12-21",
+      "checked": "2026-12-30",
       "warranty_note": "5 yr / 2,000 h",
       "fuel_50_ng_cfh": 124,
       "fuel_100_ng_cfh": 193,
@@ -2378,7 +2385,7 @@
       "id": "pioneer-quantum-hyperformance-12k-230v",
       "brand": "Pioneer",
       "model": "Quantum Hyperformance 12K (230V)",
-      "price": 1363,
+      "price": 1409,
       "btu": 12000,
       "volts": "208-230V",
       "seer2": 25.0,
@@ -2393,7 +2400,7 @@
       "noise": "indoor max 46 dB",
       "breaker": "20A double-pole",
       "warranty": "5-year parts and compressor if registered within 90 days of install; labor not covered",
-      "status": "Pioneer store $1,363 (stored copy Dec 28); Sylvane $1,409, 16 ft kit backordered",
+      "status": "Sylvane $1,409, 16 ft kit backordered (copy Dec 28, read Dec 30); Pioneer store $1,363 (Dec 28 copy)",
       "retailer": "WebstaurantStore",
       "url": "https://www.pioneerminisplit.com/products/pioneer-quantum-hyperformace-12-000-btu-24-seer2-230v-high-wall-ductless-mini-split-air-conditioner-inverter-heat-pump-full-set",
       "sources": [
@@ -2405,11 +2412,11 @@
       ],
       "category": "mini-split",
       "regular_price": 1949,
-      "checked": "2026-12-28",
+      "checked": "2026-12-30",
       "hspf2_region5": 9.0,
       "cop_5f": 1.8,
       "pan_heater": null,
-      "price_note": "Pioneer store $1,363 on Dec 20",
+      "price_note": "Sylvane $1,409 Dec 30; Pioneer store $1,363 Dec 28",
       "cop_47f": 4.0
     },
     {
@@ -2461,7 +2468,7 @@
       "noise": null,
       "breaker": "15A max fuse",
       "warranty": "10-year compressor, 5-year parts; licensed HVAC install required; registration per HVACDirect",
-      "status": "arrives 2-10 business days after shipment (Senville, Dec 28)",
+      "status": "16 ft kit backordered (Sylvane copy Dec 30)",
       "retailer": "Sylvane",
       "url": "https://senville.com/12000-btu-mini-split-air-conditioner-sena-12hf/",
       "category": "mini-split",
@@ -2473,11 +2480,13 @@
         "https://senville.com/warranty-terms",
         "https://senville.com/12000-btu-mini-split-air-conditioner-sena-12hf/"
       ],
-      "checked": "2026-12-28",
+      "checked": "2026-12-30",
       "hspf2_region5": 8.0,
       "heat_5f_pct": 99,
       "pan_heater": null,
-      "price_note": "HVACDirect $1,814.99 on Dec 26"
+      "price_note": "Sylvane $1,399.99 Dec 30; HVACDirect $1,814.99 on Dec 26",
+      "max_amps_heat": 4.2,
+      "input_heat_w": 975
     },
     {
       "id": "mrcool-diy-easy-pro-9k-115v",
@@ -4101,14 +4110,14 @@
       "noise": null,
       "breaker": "9.5A max draw",
       "warranty": "5-year limited",
-      "status": "stock not shown (Sylvane, Dec 28)",
+      "status": "stock not stated (Sylvane, Dec 30)",
       "retailer": "Sylvane",
       "url": "https://www.sylvane.com/collections/homepage-slider-staff-picks/products/pioneer-12000-btu-diamante-pro-high-wall-series-ductless-mini-split-115",
       "sources": [
         "https://www.sylvane.com/collections/homepage-slider-staff-picks/products/pioneer-12000-btu-diamante-pro-high-wall-series-ductless-mini-split-115",
         "https://pioneerminisplit.com/pages/warranty"
       ],
-      "checked": "2026-12-28",
+      "checked": "2026-12-30",
       "pan_heater": null
     },
     {
@@ -4470,6 +4479,110 @@
         "https://www.homedepot.com/p/BLACK-DECKER-50-Pint-Portable-Dehumidifier-With-Bucket-and-Built-in-Pump-BD50PMWSA/316379089"
       ],
       "checked": "2026-12-29"
+    },
+    {
+      "id": "generac-guardian-26kw-7291",
+      "brand": "Generac",
+      "model": "Guardian 26kW with whole house switch (7291, Wi-Fi)",
+      "category": "standby-generator",
+      "price": 7899,
+      "price_note": "MSRP starting at (Generac page, Dec 30); switch included; Tractor Supply $8,704.99 (Dec 25 copy)",
+      "kw_lp": 26,
+      "kw_ng": 22.5,
+      "warranty_yr": 5,
+      "ats_included": true,
+      "url": "https://www.generac.com/residential-products/standby-generators/26kw-standby-generator-with-whole-house-switch-wifi-enabled-7291/",
+      "sources": [
+        "https://www.generac.com/residential-products/standby-generators/26kw-standby-generator-with-whole-house-switch-wifi-enabled-7291/",
+        "https://www.tractorsupply.com/tsc/product/generac-guardian-26kw-whole-home-standby-generator-with-200a-transfer-switch-wi-fi-enabled-7291"
+      ],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "champion-100837",
+      "brand": "Champion",
+      "model": "14kW aXis standby with 200A ATS (100837)",
+      "category": "standby-generator",
+      "price": 4999,
+      "price_note": "Norwall $4,999, shows in stock but marked discontinued (Dec 30); Home Depot 100294 kit $4,365 (Nov 5 copy)",
+      "kw_lp": 14,
+      "kw_ng": 12.5,
+      "warranty_yr": 10,
+      "ats_included": true,
+      "url": "https://norwall.com/products/Champion-14kW-aXis-Home-Standby-Generator-with-200-Amp-Whole-House-Automatic-Transfer-Switch-100837",
+      "sources": [
+        "https://norwall.com/products/Champion-14kW-aXis-Home-Standby-Generator-with-200-Amp-Whole-House-Automatic-Transfer-Switch-100837",
+        "https://www.homedepot.com/p/Champion-Power-Equipment-14000-Watt-Air-Cooled-Home-Standby-Generator-with-200-Amp-Whole-House-Automatic-Transfer-Switch-100294/300869668"
+      ],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "generac-22kw-costco-200a",
+      "brand": "Generac",
+      "model": "Guardian 22kW with 200A ATS (Costco bundle)",
+      "category": "standby-generator",
+      "price": 6299.99,
+      "price_note": "Costco.com via CostcoGuides copy of Nov 20, 2026 listing; Costco page failed to load Dec 30; no installation",
+      "kw_lp": 22,
+      "kw_ng": 21,
+      "warranty_yr": 5,
+      "ats_included": true,
+      "url": "https://www.costco.com/p/-/guardian-by-generac-22kw-home-standby-generator-with-200a-automatic-transfer-switch-included/4201046849",
+      "sources": [
+        "https://costcoguides.com/costco-generators/"
+      ],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "kohler-26kw-costco-200a",
+      "brand": "Kohler (Rehlko)",
+      "model": "26kW with 200A ATS (Costco bundle)",
+      "category": "standby-generator",
+      "price": 6999.99,
+      "price_note": "Costco.com via CostcoGuides copy of Nov 20, 2026 listing; no installation",
+      "kw_lp": 26.1,
+      "kw_ng": 24.5,
+      "warranty_yr": 3,
+      "ats_included": true,
+      "url": "https://costcoguides.com/costco-generators/",
+      "sources": [
+        "https://costcoguides.com/costco-generators/"
+      ],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "generac-14kw-200a-tsc",
+      "brand": "Generac",
+      "model": "Guardian 14kW with 200A switch (Tractor Supply listing)",
+      "category": "standby-generator",
+      "price": 6499.99,
+      "price_note": "Tractor Supply listing (Dec 25 stored copy), no stock shown",
+      "kw_lp": 14,
+      "kw_ng": 14,
+      "warranty_yr": 5,
+      "ats_included": true,
+      "url": "https://www.tractorsupply.com/tsc/product/generac-guardian-26kw-whole-home-standby-generator-with-200a-transfer-switch-wi-fi-enabled-7291",
+      "sources": [
+        "https://www.tractorsupply.com/tsc/product/generac-guardian-26kw-whole-home-standby-generator-with-200a-transfer-switch-wi-fi-enabled-7291"
+      ],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "generac-18kw-200a-tsc",
+      "brand": "Generac",
+      "model": "Guardian 18kW with 200A switch (Tractor Supply listing)",
+      "category": "standby-generator",
+      "price": 7079.99,
+      "price_note": "Tractor Supply listing (Dec 25 stored copy), no stock shown",
+      "kw_lp": 18,
+      "kw_ng": 17,
+      "warranty_yr": 5,
+      "ats_included": true,
+      "url": "https://www.tractorsupply.com/tsc/product/generac-guardian-26kw-whole-home-standby-generator-with-200a-transfer-switch-wi-fi-enabled-7291",
+      "sources": [
+        "https://www.tractorsupply.com/tsc/product/generac-guardian-26kw-whole-home-standby-generator-with-200a-transfer-switch-wi-fi-enabled-7291"
+      ],
+      "checked": "2026-12-30"
     }
   ]
 }

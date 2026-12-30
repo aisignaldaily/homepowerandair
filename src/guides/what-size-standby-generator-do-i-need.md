@@ -138,7 +138,7 @@ What we couldn't verify: motor-starting ratings for Generac's 10-22kW units and 
 
 **Is a bigger standby generator better?** No. It costs more, needs more gas, and runs lightly loaded most of the time. Size it to your load with some headroom.
 
-**How much does a standby generator cost installed?** Units run $4,460 to $8,249 in our table, and installation adds $5,000-10,000 by Generac's estimate. Our [worth-it guide](/guides/is-a-whole-house-generator-worth-it/) builds the full 10-year number.
+**How much does a standby generator cost installed?** Units run $4,460 to $8,249 in our table, and installation adds $5,000-10,000 by Generac's estimate. Our [installed cost guide](/guides/whole-house-generator-cost-installed/) adds up 11 units, and the [worth-it guide](/guides/is-a-whole-house-generator-worth-it/) builds the full 10-year number.
 
 ## Sources
 

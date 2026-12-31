@@ -65,7 +65,7 @@ Prices checked December 12, 2026, on the linked pages. Batteries for the 12V pum
 
 The sources don't agree on the Wayne ESP25's flow. Wayne's [2014 spec sheet](https://www.powerequipmentdirect.com/manuals/2014_ESP25_Spec.pdf) says 3,300 GPH at 0 ft and 2,300 at 10 ft; the retailer page today says 2,880 and 1,500. We used the lower retailer figure. Wayne and the retailer also don't publish a runtime claim.
 
-Our pick for most basements: the Basement Watchdog Emergency if your pit runs a few minutes an hour in heavy rain, or the Big Dog if water pours in fast. The Zoeller costs more mainly for the built-in Wi-Fi alerts; Basement Watchdog sells a separate Wi-Fi module.
+We've since priced ten backup systems, including combination and water-powered units, in [the best sump pump battery backup system](/guides/best-sump-pump-battery-backup-system/). Our pick here for most basements: the Basement Watchdog Emergency if your pit runs a few minutes an hour in heavy rain, or the Big Dog if water pours in fast. The Zoeller costs more mainly for the built-in Wi-Fi alerts; Basement Watchdog sells a separate Wi-Fi module.
 
 ## What does each option cost over 10 years?
 

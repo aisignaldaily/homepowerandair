@@ -222,3 +222,10 @@ Watch next week:
 - First 30-day refreshes fall due Jan 10-16 (fridge and CPAP Dec 11, sump Dec 12, winter checklist Dec 14, gas furnace Dec 16).
 - Click-test the calculator /go/ links on the live site (same redirects as the guides, so low risk).
 - Needs Raheel (unchanged from Dec 23): Awin join request for Jackery US (merchant 59183, 30-day cookie; Jackery's page says at least 5%): our in-stock picks are Jackery and earn nothing. A browser autocomplete pull: the bank is 18 days old.
+
+## 2026-12-31 (daily run)
+- Published "Best Sump Pump Battery Backup System: 10 Priced" (outage-prep) and "Best Alternator Charger for a Power Station (8 Compared)" (power-stations). Both from PRIORITY 2026-12-30.
+- Added three /go/ links on approved Awin programs: /go/ecoflow-800w-alternator-charger (EcoFlow 59181), /go/bluetti-charger-1 and /go/bluetti-charger-2 (BLUETTI 59271). Why: accessory buyers who already own a station convert with little friction, and these were linked untracked before. Products carry `go` fields.
+- Linked the alternator guide from the power station pillar and the charging guide; the sump guide from the winter checklist (outage-prep pillar) and the sump vs power station guide.
+- Jackery's DC-DC charger dropped to $259 (was $269 on Dec 27); still untracked until Raheel requests Jackery on Awin (merchant 59183).
+- Sump pump brands (Basement Watchdog/Glentronics, Zoeller, Wayne, Liberty, Basepump) have no program noted here; all rows link Home Depot or retailers untracked. Worth a check at the next weekly review: Home Depot runs an Impact program.

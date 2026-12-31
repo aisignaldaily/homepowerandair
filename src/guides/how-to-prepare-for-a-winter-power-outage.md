@@ -101,7 +101,7 @@ If your outages are short and rare, the free part of the checklist is enough. Un
 
 You can also skip it if you have a heat source that doesn't need electricity, like a wood stove, though a gas fireplace only counts if its manual says it runs without power. Same if you can go somewhere warm, or if you rent with electric heat, since no portable battery will run it.
 
-Buy something if outages in your area last a day or more, if you have a sump pump (see our [sump pump battery backup vs power station guide](/guides/sump-pump-battery-backup-vs-power-station/)), if someone in the house relies on powered medical equipment (our [CPAP power station guide](/guides/best-portable-power-station-for-cpap/) has the nights-per-charge math), or if a full freezer of food is worth more to you than the station. For the fridge alone, our [refrigerator sizing guide](/guides/what-size-power-station-to-run-a-refrigerator/) goes deeper.
+Buy something if outages in your area last a day or more, if you have a sump pump (see our [sump pump battery backup vs power station guide](/guides/sump-pump-battery-backup-vs-power-station/) and the [best sump pump battery backup systems](/guides/best-sump-pump-battery-backup-system/)), if someone in the house relies on powered medical equipment (our [CPAP power station guide](/guides/best-portable-power-station-for-cpap/) has the nights-per-charge math), or if a full freezer of food is worth more to you than the station. For the fridge alone, our [refrigerator sizing guide](/guides/what-size-power-station-to-run-a-refrigerator/) goes deeper.
 
 ## How do you keep pipes from freezing when the power is out?
 

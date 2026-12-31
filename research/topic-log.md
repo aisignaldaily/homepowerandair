@@ -488,3 +488,25 @@ Autocomplete: suggestqueries.google.com and api.bing.com both refused again (HTT
 - From Jan 10 the Tuesday/Saturday refresh slot opens (fridge and CPAP guides turn 30 days old Jan 10). Refresh in this order: fridge, CPAP, sump, winter checklist, gas furnace. Each refresh re-reads every row and uses the `go` field in products.json for link targets.
 - New rule of thumb for tables: when a model has `go` in data/products.json, the row links /go/, not the maker URL.
 - Idea, not started: a dated "power stations in stock this week" block on the power-stations hub, built from the status field (our stock notes are the one thing the brand calculators and StationArena's tracker lack). Only worth it if statuses are re-read at least weekly.
+
+## 2026-12-31 (daily run, Thursday: two new guides; 41 live before this run, no refresh slot on Thursdays)
+Autocomplete refused again: WebFetch permission for suggestqueries.google.com and api.bing.com not answered (unattended run). Abt and some BLUETTI/EcoFlow pages also needed approval; prices came from WebSearch-linked retailer pages, several as dated stored copies.
+STALE BANK 2026-12-31: last Google + Bing autocomplete pull for this site was 2026-12-11/12. Needs a pull from Raheel's browser ("my computer is ON") or a session with WebFetch approval.
+Why these two: PRIORITY 2026-12-30 items 1 and 2, different hubs (outage-prep, power-stations). Last run was home-backup + mini-splits. No generator or solar guide today.
+
+### Published: "Best Sump Pump Battery Backup System: 10 Priced" (outage-prep)
+- Wording: "best sump pump battery backup system" (CLAUDE.md Basement backup power, Google autocomplete Dec 12). Not a duplicate: the Dec 12 guide is backup pump vs power station with four pumps; this one prices ten systems including combos and water-powered units. Each links the other.
+- Top results read: PowerOutage.us (2026, five picks, price ranges, no table, partial battery cost, no 10-year cost, Basepump water cost not converted), Bob Vila (modified Mar 2023, no prices, no runtimes, no testing). Consumer Reports paywalled.
+- What they lack: dated model prices, gallons per charge, battery in the 10-year cost, water-powered running cost, seller runtime contradictions.
+- Our information gain: 10-row table with gallons per charge (our math from maker flow x runtime); 10-year cost table with batteries; water cost worked example (UNC EFC 2026 rates, Basepump 2:1); "what sellers get wrong" runtime contradictions; couldn't-verify line; gallons chart.
+- Pain gap: 7 (battery replacement and real runtime).
+
+### Published: "Best Alternator Charger for a Power Station (8 Compared)" (power-stations)
+- Wording: "best alternator charger for power station" (Dec 29/30 runner-up; topic appears as a title on the top results; no fresh autocomplete proof, see STALE BANK).
+- Top result read: Backup Power Hub (updated Jul 2026: four picks, price and watts, 2kWh theoretical times; no price per watt, no cross-brand compatibility, no smart-alternator problem, no install cost, no idle fuel math, vague owner feedback).
+- Our information gain: 8-row table with price per watt, "works with" and reverse-charge columns; idle fuel math (Argonne 0.3 gal/h, CleanTechnica 25-30% rule, AAA $3.36); owner-complaint pattern (new pain gap 26); couldn't-verify line; charge-time chart.
+- Pain gaps: new 26 (smart alternators/starter drain), 19 (32°F charge floor), 4 (app needed to raise DJI output / set Anker reverse charge).
+- Revenue: new /go/ links ecoflow-800w-alternator-charger, bluetti-charger-1, bluetti-charger-2 (Awin programs already approved).
+
+### Runner-ups
+- "net metering explained" (Solar; next solar slot), "best dehumidifier for a cold basement" (check wording), "air purifier running cost", "mini split drain pan heater", "best power station for well pump" (new idea: 240V well pumps came up in the pillar's skip section; check autocomplete first), "water powered backup sump pump" (possible narrow guide off today's Basepump section; check autocomplete).

@@ -110,7 +110,7 @@ Only for computers and network gear. A fridge or furnace doesn't care about 20 m
 
 **Price check (Dec 23, 2026):** cheapest station that passes our 3,600W start-up check is the EcoFlow DELTA 3 Plus at $719 (pre-order with no date, only 1,024Wh). Cheapest with 2kWh or more that passes it: the Jackery 3000 v2 at $1,499, sold out; the Anker C2000 Gen 2 was $1,498 on December 13 and Anker's page showed no price today. Cheapest that runs fridge and Wi-Fi and was in stock: Jackery Explorer 1000 v2 at $559 on Jackery's site.
 
-Will it live in a cold garage? Read [how power stations handle freezing weather](/guides/do-portable-power-stations-work-in-the-cold/) first, because most refuse to charge below 32°F.
+Will it live in a cold garage? Read [how power stations handle freezing weather](/guides/do-portable-power-stations-work-in-the-cold/) first, because most refuse to charge below 32°F. No generator for long outages? A car with an [alternator charger](/guides/best-alternator-charger-for-power-station/) refills about 1kWh in 1.3 to 3 hours of driving.
 
 ## Safety notes
 

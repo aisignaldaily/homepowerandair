@@ -63,7 +63,7 @@ The Anker SOLIX C2000 Gen 2 has the most complete set of inputs, including a lis
 
 Specs and stock from each maker's page, several of them stored copies from Dec 27; AC70 input from BLUETTI's page on Dec 25. Charging temperatures from the maker pages or manuals: EcoFlow and Jackery 32-113°F, BLUETTI and Anker 32-104°F.
 
-Look at the 12V column before you count on your car. On a 2kWh station, 100W from a lighter socket means a full day of idling for one refill. That's why the alternator chargers exist: Jackery's DC-DC unit is $269 and pushes up to 600W from the car's electrical system.
+Look at the 12V column before you count on your car. On a 2kWh station, 100W from a lighter socket means a full day of idling for one refill. That's why the alternator chargers exist: Jackery's DC-DC unit is $269 and pushes up to 600W from the car's electrical system. We compared eight of them, with brand compatibility and the smart-alternator catch, in [the best alternator charger for a power station](/guides/best-alternator-charger-for-power-station/).
 
 ## Why won't my power station charge in the cold?
 

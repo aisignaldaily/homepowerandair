@@ -510,3 +510,27 @@ Why these two: PRIORITY 2026-12-30 items 1 and 2, different hubs (outage-prep, p
 
 ### Runner-ups
 - "net metering explained" (Solar; next solar slot), "best dehumidifier for a cold basement" (check wording), "air purifier running cost", "mini split drain pan heater", "best power station for well pump" (new idea: 240V well pumps came up in the pillar's skip section; check autocomplete first), "water powered backup sump pump" (possible narrow guide off today's Basepump section; check autocomplete).
+
+## 2027-01-01 (daily run, Friday: two new guides; 43 live before this run, no refresh slot on Fridays)
+Autocomplete refused again: WebFetch permission for suggestqueries.google.com and api.bing.com not answered (unattended run). Several maker pages (AlorAir, TEP, Home Depot) also needed approval; used WebSearch-linked retailer and spec-sheet pages, some as dated stored copies.
+STALE BANK 2027-01-01: last Google + Bing autocomplete pull for this site was 2026-12-11/12. Needs a pull from Raheel's browser ("my computer is ON") or a session with WebFetch approval.
+Why these two: PRIORITY 2026-12-30 items 3 and 4, different hubs (Solar, Dehumidifiers). Last run was outage-prep + power-stations; last solar guide Dec 29, last generator guide Dec 30.
+
+### Published: "Best Dehumidifier for a Cold Basement (Below 60°F)" (dehumidifiers)
+- Wording: "best dehumidifier for cold basement" (Dec 29 runner-up; seen as titles on top results: "Best Dehumidifiers for Cold Basements", "best low temperature dehumidifier"; no fresh autocomplete proof, see STALE BANK).
+- Top results read: PopSci basement picks (Sep 2023: no prices, only two min temps, no low-temp capacity, no running cost, no warranty), Sylvane operating temperatures (Nov 2023: ranges by type, no capacity numbers, no models compared), Sylvane "not collecting water" (60-65°F advice). Bob Vila, RTINGS, Yahoo titles seen.
+- What they lack: published cold-air pint figures side by side, models sorted by lowest working temp, warranty fine print, the space-heater running cost, "do you even need one in winter" (hygrometer check).
+- Our information gain: 6-unit "label vs cooler figure" table and chart (Santa Fe data sheets, Aprilaire spec sheet, ENERGY STAR, AlorAir HD90 sheet); 11-model table by lowest temp incl. desiccant; monthly cost table incl. portable + heater; owner-complaint pattern; couldn't-verify line.
+- Pain gaps: 8 (low-temp limit and warranty columns), 23 (pint ratings vs reality).
+- Data notes: Santa Fe Advance90 shown as discontinued at SupplyHouse (data sheet still used for its 70°F figure). Aprilaire E070 floor conflict: Sylvane 40°F vs spec sheet 50°F inlet air (flagged in guide). US desiccant options are either small (Ivation 19-pint, $299.99) or restoration-grade ($3,399+).
+- Revenue: new /go/alorair-hdi90 (AlorAir Awin program already approved); HDi90 `go` field added.
+
+### Published: "Net Metering Explained: What Your Solar Exports Earn" (solar-generators)
+- Wording: "net metering explained" (daily topic list / CLAUDE.md Solar starter topics). Not a duplicate: is-solar-worth-it has payback by state; this one explains billing mechanics, netting intervals, year-end payouts, fixed charges and oversizing. Each links the other.
+- Top results read: SolarReviews net metering by state (Oct 2026: no worked bill, no true-up rates, rollover rules missing, internally inconsistent on VT/CT), EnergySage net metering vs net billing (Dec 3, 2026: one 300 kWh example, no count, few rates). NerdWallet page returned only navigation.
+- Our information gain: worked 900 kWh month under five rules (monthly vs instant netting); 12-utility table with netting interval, leftover credits and non-erasable charges; "what each source says" on how many states keep net metering; oversizing math (2 kW extra at PG&E NSC 2.74¢ = 68-year payback); Con Ed CBC and FPL minimum bill costs; battery shift math; couldn't-verify line; value chart.
+- Pain gap: 24 (solar sales savings built on the wrong export rule).
+
+### Runner-ups
+- "air purifier running cost", "mini split drain pan heater", "best power station for well pump" (check autocomplete), "water powered backup sump pump" (check autocomplete), "virtual net metering" / "community solar vs rooftop" (new idea from today's SolarReviews read; check wording), "crawl space encapsulation cost" (dehumidifier-adjacent; check whether it fits the site).
+- From Jan 10 the Tuesday/Saturday refresh slot opens (fridge and CPAP guides first).

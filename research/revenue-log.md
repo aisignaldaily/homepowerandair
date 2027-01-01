@@ -229,3 +229,8 @@ Watch next week:
 - Linked the alternator guide from the power station pillar and the charging guide; the sump guide from the winter checklist (outage-prep pillar) and the sump vs power station guide.
 - Jackery's DC-DC charger dropped to $259 (was $269 on Dec 27); still untracked until Raheel requests Jackery on Awin (merchant 59183).
 - Sump pump brands (Basement Watchdog/Glentronics, Zoeller, Wayne, Liberty, Basepump) have no program noted here; all rows link Home Depot or retailers untracked. Worth a check at the next weekly review: Home Depot runs an Impact program.
+
+## 2027-01-01 (daily run)
+- Added /go/alorair-hdi90 (Awin deep link to AlorAir's HDi90 page) and the `go` field in products.json, so the cold-basement guide's bigger pick and the dehumidifier calculator link through our approved AlorAir program. Why: the HDi90 is now a named pick and was linked untracked.
+- New cold-basement guide leads with the AlorAir HDi65S (/go/) as the pick on specs (33.8°F rating, pump, price), not on commission; Aprilaire and Santa Fe stay in the table untracked.
+- Net metering guide ends with honest 3-quote steps (no form), per the Solar section; it's a lead-gen candidate once an installer-quote network approves us.

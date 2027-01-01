@@ -80,7 +80,7 @@ Our math: one pint of water is 0.473 liters, and efficiency is liters per kWh. A
 
 Twenty pints a day is our assumption for a very damp basement in a humid summer month; a mildly damp one may need 10, and winter far less. Over a 5-month damp season at 20 pints a day, the gap between 1.8 and 2.35 L/kWh is about $35. So buy the right size first and the efficient model second. For costs by state, see [crawl space dehumidifier cost to run per month](/guides/crawl-space-dehumidifier-cost-to-run-per-month/); the math is the same for a basement.
 
-Temperature is the hidden factor. Refrigerant dehumidifiers [work best between 60°F and 85°F](https://www.sylvane.com/blogs/knowledge-center/dehumidifier-operating-temperatures) and lose capacity below 60°F. GE says its units won't operate well below 41°F, where the coils can freeze and defrost as often as once an hour. That's another reason a portable sized right on paper falls behind in a cold basement.
+Temperature is the hidden factor. Refrigerant dehumidifiers [work best between 60°F and 85°F](https://www.sylvane.com/blogs/knowledge-center/dehumidifier-operating-temperatures) and lose capacity below 60°F. GE says its units won't operate well below 41°F, where the coils can freeze and defrost as often as once an hour. That's another reason a portable sized right on paper falls behind in a cold basement. Our [best dehumidifier for a cold basement](/guides/best-dehumidifier-for-cold-basement/) guide compares units rated down to 33.8°F and what they remove in cooler air.
 
 ## What do owners get wrong when sizing?
 

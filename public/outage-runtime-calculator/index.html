@@ -84,7 +84,7 @@ gtag('js',new Date());gtag('config','G-TJW17R570G');
 <script>
 (function(){
 var DB={
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "notes": "Figures from each maker's own product page on the date checked. null = the page did not state it. Prices change often; show them 'as of' the date checked.",
   "products": [
     {
@@ -1151,7 +1151,10 @@ var DB={
         "https://www.alorair.com/product-details/alorair-sentinel-hdi90-build-in-pump"
       ],
       "checked": "2026-12-22",
-      "price_note": "alorair.com Wi-Fi model Dec 22; Sylvane $1,147 (page copy Dec 2)"
+      "price_note": "alorair.com Wi-Fi model Dec 22; Sylvane $1,147 (page copy Dec 2)",
+      "go": "/go/alorair-hdi90",
+      "pints_doe_hd90": 47.71,
+      "watts_note": "5.56 A at 115 V per HD90 spec sheet"
     },
     {
       "id": "aprilaire-e070",
@@ -1174,8 +1177,8 @@ var DB={
         "https://www.sylvane.com/products/aprilaire-e070-70-pint-dehumidifier",
         "https://cdn.shopify.com/s/files/1/0271/2770/9753/files/aprilaire-e070-dehumidifier-specification-sheet-960.pdf"
       ],
-      "checked": "2026-12-29",
-      "status": "backordered (Sylvane, Dec 29)",
+      "checked": "2026-12-31",
+      "status": "backordered (Sylvane, Dec 31)",
       "pints_73f": 53
     },
     {
@@ -1222,9 +1225,10 @@ var DB={
       "sources": [
         "https://www.sylvane.com/collections/crawl-space-dehumidifiers/products/santa-fe-compact70-dehumidifier"
       ],
-      "checked": "2026-12-29",
-      "status": "backordered (Sylvane, Dec 29)",
-      "pints_65f": 43.7
+      "checked": "2027-01-01",
+      "status": "backordered (Sylvane, Jan 1)",
+      "pints_65f": 43.7,
+      "pints_70f": 47
     },
     {
       "id": "dri-eaz-phd-200",
@@ -1271,10 +1275,12 @@ var DB={
         "https://www.sylvane.com/collections/dehumidifiers/products/alorair-sentinel-55-pint-crawl-space-basement-dehumidifier-pump-1300-square-feet-black",
         "https://www.energystar.gov/productfinder/product/certified-dehumidifiers/details/4005597/export/pdf"
       ],
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "energy_star_ief": 2.08,
-      "price_note": "AlorAir store $604.53 (list $755.66); Sylvane $755, Dec 29",
-      "go": "/go/alorair-hdi65s"
+      "price_note": "Sylvane $755 on Jan 1, 2027; AlorAir store $604.53 (list $755.66) on Dec 29 (AlorAir page not readable Jan 1)",
+      "go": "/go/alorair-hdi65s",
+      "watts_note": "Sylvane lists 4.1 A max at 110-120 V (about 492 W)",
+      "pints_65f": 36.3
     },
     {
       "id": "alorair-sentinel-hd55s",
@@ -4972,6 +4978,79 @@ var DB={
         "https://www.adorama.com/ecoflow-500w-3-in-1-alternator-smart-charger/p/ecefalternat"
       ],
       "checked": "2026-12-31"
+    },
+    {
+      "id": "ebac-dd200",
+      "brand": "Ebac",
+      "model": "DD200 (desiccant)",
+      "category": "dehumidifier",
+      "price": 3399,
+      "regular_price": null,
+      "pints_day": 36,
+      "pints_rating": "36 pints (spec table); up to 40 at AHAM per page",
+      "coverage_sqft": 400,
+      "pump": "no (hose)",
+      "min_temp_f": -4,
+      "noise": null,
+      "watts": 800,
+      "l_per_kwh": null,
+      "warranty": "1 yr limited",
+      "type": "desiccant",
+      "url": "https://www.sylvane.com/products/ebac-dd200-desiccant-dehumidifier",
+      "sources": [
+        "https://www.sylvane.com/products/ebac-dd200-desiccant-dehumidifier",
+        "https://build.com/ebac-dd200/s1279850"
+      ],
+      "checked": "2027-01-01",
+      "price_note": "Sylvane page copy Dec 30"
+    },
+    {
+      "id": "ecor-pro-epd200",
+      "brand": "Ecor Pro",
+      "model": "EPD200 DryFan (desiccant)",
+      "category": "dehumidifier",
+      "price": 3599,
+      "regular_price": null,
+      "pints_day": 74,
+      "pints_rating": "80°F/60% (AHAM); up to 95 at saturation",
+      "coverage_sqft": null,
+      "pump": "no (ducted wet air out)",
+      "min_temp_f": -4,
+      "noise": null,
+      "watts": 1400,
+      "l_per_kwh": null,
+      "warranty": "1 yr",
+      "type": "desiccant",
+      "url": "https://www.sylvane.com/ecor-pro-epd200-dryfan-200-pint-desiccant-dehumidifier.html",
+      "sources": [
+        "https://www.sylvane.com/ecor-pro-epd200-dryfan-200-pint-desiccant-dehumidifier.html"
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "ivation-19-desiccant",
+      "brand": "Ivation",
+      "model": "19-pint small area desiccant",
+      "category": "dehumidifier",
+      "price": 299.99,
+      "regular_price": null,
+      "pints_day": 19,
+      "pints_rating": "conditions not stated (Newegg lists 19 at 68°F/60% and also 13)",
+      "coverage_sqft": 410,
+      "pump": "no (tank or hose)",
+      "min_temp_f": 33,
+      "noise": null,
+      "watts": null,
+      "l_per_kwh": null,
+      "warranty": null,
+      "type": "desiccant",
+      "url": "https://www.bestbuy.com/product/ivation-19-pint-small-area-desiccant-dehumidifier-with-drain-hose-for-spaces-up-to-410-sq-ft-white/J3688Y7GWC",
+      "sources": [
+        "https://www.bestbuy.com/product/ivation-19-pint-small-area-desiccant-dehumidifier-with-drain-hose-for-spaces-up-to-410-sq-ft-white/J3688Y7GWC",
+        "https://www.newegg.com/ivation-19-pint-small-area-desiccant-dehumidifier/p/0NP-004T-00028"
+      ],
+      "checked": "2027-01-01",
+      "price_note": "Best Buy page copy Dec 3; Newegg $299.99 page copy Dec 15"
     }
   ]
 };var $=function(i){return document.getElementById(i)};
@@ -5008,7 +5087,7 @@ $("rt-wh").addEventListener("input",function(){var p=M[s.value];if(p&&v("rt-wh")
 <div class="col"><span class="foot-title">About</span><a href="/about/">About us</a><a href="/how-we-review/">How we review</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></div>
 </div>
 </div>
-<p class="copy">© 2026 Home Power and Air · Information only. Never backfeed a home without a transfer switch or interlock installed by a licensed electrician.</p>
+<p class="copy">© 2027 Home Power and Air · Information only. Never backfeed a home without a transfer switch or interlock installed by a licensed electrician.</p>
 </div>
 </footer>
 <div id="consent" class="consent" hidden>
